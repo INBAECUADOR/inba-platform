@@ -1,9 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { Dumbbell, Eye, EyeOff, Loader2, AlertCircle, Mail, Lock } from 'lucide-react'
+import { Eye, EyeOff, Loader2, AlertCircle, Mail, Lock } from 'lucide-react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { loginSchema } from '@/validations/schemas'
@@ -19,7 +19,13 @@ export default function LoginPage() {
   const router = useRouter()
   const [showPassword, setShowPassword] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [notice, setNotice] = useState<string | null>(null)
   const [loading, setLoading] = useState(false)
+
+  useEffect(() => {
+    const message = new URLSearchParams(window.location.search).get('message')
+    if (message) setNotice(message)
+  }, [])
 
   const {
     register,
@@ -45,7 +51,14 @@ export default function LoginPage() {
       return
     }
 
-    router.push('/app')
+    const params = new URLSearchParams(window.location.search)
+    const redirectTo = params.get('redirect')
+    const target =
+      redirectTo && redirectTo.startsWith('/app') && !redirectTo.startsWith('//')
+        ? redirectTo
+        : '/app'
+
+    router.push(target)
     router.refresh()
   }
 
@@ -63,6 +76,12 @@ export default function LoginPage() {
         </div>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-6" noValidate>
+          {notice && (
+            <div role="status" className="rounded-lg border border-primary/30 bg-primary/10 p-4 text-sm text-foreground">
+              {notice}
+            </div>
+          )}
+
           {error && (
             <Alert variant="destructive" className="gap-2">
               <AlertCircle className="h-4 w-4" />
