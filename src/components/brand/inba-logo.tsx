@@ -43,7 +43,7 @@ export function InbaEmblem({ className, priority = false }: LogoProps) {
 export function InbaLogo({
   className,
   priority = false,
-  heightClass = 'h-11 sm:h-12',
+  heightClass = 'h-12 sm:h-14',
 }: LogoProps & { heightClass?: string }) {
   return (
     <span
