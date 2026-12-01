@@ -22,6 +22,7 @@ const footerLinks = {
     { name: 'Programas', href: '/formacion/programas' },
     { name: 'Certificación Entrenadores', href: '/formacion/certificacion' },
     { name: 'Metodología', href: '/formacion/metodologia' },
+    { name: 'Biblioteca y lecturas', href: '/biblioteca' },
     { name: 'Docentes', href: '/formacion/docentes' },
     { name: 'Inscripciones', href: '/formacion/inscripcion' },
   ],
@@ -56,7 +57,7 @@ export function Footer() {
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2 space-y-4">
             <Link href="/" aria-label="INBA Ecuador - Inicio" className="block w-28 text-foreground">
-              <InbaEmblem />
+              <InbaEmblem className="w-28" />
             </Link>
             <p className="text-muted-foreground text-sm max-w-xs">
               Federación Ecuatoriana de Culturismo Natural. Promovemos el deporte limpio, la ciencia del entrenamiento y la formación profesional de entrenadores.

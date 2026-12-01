@@ -29,6 +29,7 @@ export function Header() {
     { name: 'INBA', href: '/asociacion', description: 'Historia, misión, equipo, reglamentos' },
     { name: 'Competencias', href: '/competencias', description: 'Calendario, categorías, inscripciones' },
     { name: 'Formación', href: '/formacion', description: 'Programas, cursos, certificación' },
+    { name: 'Biblioteca', href: '/biblioteca', description: 'Lecturas y fuentes por módulo' },
     { name: 'Afiliación', href: '/afiliacion', description: 'Tipos, requisitos, beneficios' },
     { name: 'Contacto', href: '/contacto', description: 'Formulario, redes, información' },
   ]
