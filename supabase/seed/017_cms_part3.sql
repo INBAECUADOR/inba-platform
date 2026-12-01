@@ -3,11 +3,7 @@
 INSERT INTO paginas_contenido (slug, titulo, contenido_json, seo_json, estado, version, created_by, published_at)
 VALUES
 ('competencias/calendario', 'Calendario de Competencias', jsonb_build_object(
-  'eventos_proximos', jsonb_build_array(
-    jsonb_build_object('nombre', 'Campeonato Nacional INBA 2026', 'fecha_inicio', '2026-11-15', 'fecha_fin', '2026-11-16', 'sede', 'Quito', 'estado', 'inscripciones_abiertas', 'categoria', 'nacional'),
-    jsonb_build_object('nombre', 'Copa Andes Natural', 'fecha_inicio', '2026-09-20', 'fecha_fin', '2026-09-20', 'sede', 'Guayaquil', 'estado', 'proximamente', 'categoria', 'regional'),
-    jsonb_build_object('nombre', 'Sudamericano Natural 2026', 'fecha_inicio', '2026-12-05', 'fecha_fin', '2026-12-07', 'sede', 'Cuenca', 'estado', 'planificacion', 'categoria', 'internacional')
-  )
+  'eventos_proximos', '[]'::jsonb
 ), jsonb_build_object('title', 'Calendario Competencias - INBA Ecuador', 'description', 'Calendario oficial de competencias INBA Ecuador 2026'), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW()),
 
 ('formacion/programas', 'Programas de Formación', jsonb_build_object(
