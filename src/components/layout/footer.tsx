@@ -74,7 +74,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4">Institución</h3>
+            <h2 className="font-semibold mb-4">Institución</h2>
             <nav aria-label="Enlaces institucionales">
               <ul className="space-y-2">
                 {footerLinks.institucion.map((link) => (
@@ -92,7 +92,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4">Competencias</h3>
+            <h2 className="font-semibold mb-4">Competencias</h2>
             <nav aria-label="Enlaces de competencias">
               <ul className="space-y-2">
                 {footerLinks.competencias.map((link) => (
@@ -110,7 +110,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4">Formación</h3>
+            <h2 className="font-semibold mb-4">Formación</h2>
             <nav aria-label="Enlaces de formación">
               <ul className="space-y-2">
                 {footerLinks.formacion.map((link) => (
@@ -128,7 +128,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4">Afiliación</h3>
+            <h2 className="font-semibold mb-4">Afiliación</h2>
             <nav aria-label="Enlaces de afiliación">
               <ul className="space-y-2">
                 {footerLinks.afiliacion.map((link) => (
@@ -146,7 +146,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4">Contacto</h3>
+            <h2 className="font-semibold mb-4">Contacto</h2>
             <address className="not-italic space-y-3 text-sm text-muted-foreground">
               <div className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" aria-hidden="true" />
