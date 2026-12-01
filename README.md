@@ -1,6 +1,6 @@
 # INBA Ecuador - Plataforma Digital Oficial
 
-Plataforma digital integral para la Federación Ecuatoriana de Culturismo Natural (INBA Ecuador).
+Plataforma digital integral de la Asociación Internacional de Fisicoculturismo Natural (INBA Ecuador).
 
 ## 🏗️ Arquitectura
 
@@ -222,5 +222,5 @@ Proyecto privado - INBA Ecuador. Todos los derechos reservados.
 
 ---
 
-**INBA Ecuador** - Federación Ecuatoriana de Culturismo Natural
+**INBA Ecuador** - Asociación Internacional de Fisicoculturismo Natural
 *Formando entrenadores con ciencia, ética y pasión*
