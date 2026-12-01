@@ -73,7 +73,7 @@ export default async function HomePage() {
         <div className="container-inba relative z-10 py-20">
           <div className="max-w-4xl mx-auto text-center space-y-8">
             <div className="animate-in fade-in duration-500">
-              <InbaEmblem className="mx-auto w-28 text-foreground sm:w-32" />
+              <InbaEmblem className="mx-auto w-36 sm:w-44" priority />
             </div>
             <div className="animate-in slide-in-from-bottom">
               <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">

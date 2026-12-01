@@ -34,7 +34,7 @@ export function InbaLogo({ className, priority = false }: LogoProps) {
       height={152}
       unoptimized
       priority={priority}
-      className={cn('h-10 w-auto select-none', className)}
+      className={cn('h-11 w-auto select-none', className)}
     />
   )
 }

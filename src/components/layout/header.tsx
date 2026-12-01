@@ -46,7 +46,7 @@ export function Header() {
       <nav className="container-inba" aria-label="Navegación principal">
         <div className="flex h-16 items-center justify-between">
           <Link href="/" className="flex items-center gap-2" aria-label="INBA Ecuador - Inicio">
-            <InbaLogo />
+            <InbaLogo priority />
           </Link>
 
           <div className="hidden md:flex md:items-center md:gap-8">
