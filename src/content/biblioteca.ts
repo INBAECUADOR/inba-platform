@@ -37,7 +37,7 @@ export const biblioteca: Record<number, GuiaModulo> = {
       {
         titulo: 'Reglamento oficial INBA/PNBA (edición vigente)',
         tipo: 'guia',
-        nota: 'Categorías, criterios de juzgamiento, elegibilidad y política antidopaje de la federación.',
+        nota: 'Categorías, criterios de juzgamiento, elegibilidad y política antidopaje de la asociación internacional.',
       },
       {
         titulo: 'Progression Models in Resistance Training for Healthy Adults',

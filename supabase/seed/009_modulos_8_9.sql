@@ -84,7 +84,7 @@ Mitos creatina: "ciclar", "retención subcutánea" (es intracelular), "solo homb
 1. ¿Existe evidencia fiable de que sea útil para ese objetivo?
 2. ¿Hay riesgos, contraindicaciones o interacciones?
 3. ¿El producto cuenta con certificación de un tercero independiente (Informed Sport / NSF Certified for Sport / Cologne List)?
-4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la federación?
+4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la asociación?
 5. ¿Existe una necesidad real que la alimentación no cubre?
 
 La etiqueta no garantiza que un producto esté libre de contaminantes o sustancias no declaradas. "Natural" en etiqueta NO garantiza seguridad.

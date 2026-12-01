@@ -6,7 +6,7 @@ INSERT INTO paginas_contenido (slug, titulo, contenido_json, seo_json, estado, v
 VALUES
 ('inicio', 'Inicio', jsonb_build_object(
   'hero', jsonb_build_object(
-    'titulo', 'Federación Ecuatoriana de Culturismo Natural',
+    'titulo', 'Asociación Internacional de Fisicoculturismo Natural',
     'subtitulo', 'Formamos entrenadores con base científica, promovemos el juego limpio y organizamos competencias de alto nivel.',
     'cta_principal', jsonb_build_object('texto', 'Explorar Certificación', 'href', '/formacion/certificacion'),
     'cta_secundario', jsonb_build_object('texto', 'Próximas Competencias', 'href', '/competencias')
@@ -18,8 +18,8 @@ VALUES
     jsonb_build_object('valor', '50+', 'etiqueta', 'Entrenadores formados')
   )
 ), jsonb_build_object(
-  'title', 'INBA Ecuador - Federación de Culturismo Natural',
-  'description', 'Federación Ecuatoriana de Culturismo Natural - Formación de entrenadores, competencias, afiliaciones y certificaciones oficiales.'
+  'title', 'INBA Ecuador - Asociación Internacional de Fisicoculturismo Natural',
+  'description', 'Asociación Internacional de Fisicoculturismo Natural - Formación de entrenadores, competencias, afiliaciones y certificaciones oficiales.'
 ), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW())
 ON CONFLICT (slug) DO UPDATE SET
   titulo = EXCLUDED.titulo,

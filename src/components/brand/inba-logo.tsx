@@ -7,49 +7,75 @@ interface LogoProps {
 }
 
 /**
- * Emblema oficial: INBA + globo con la bandera y el escudo del Ecuador +
- * leyenda circular + ECUADOR. Se usa como imagen para no reinterpretar la marca.
+ * Logo oficial entregado por INBA Ecuador (public/brand/inba-logo.png).
+ * Se sirve el archivo original sin recortes, retoques ni reinterpretaciones.
+ * El emblema tiene fondo blanco, por eso se presenta sobre una placa clara.
  */
+const LOGO_SRC = '/brand/inba-logo.png'
+const LOGO_WIDTH = 1200
+const LOGO_HEIGHT = 1500
+const LOGO_ALT =
+  'INBA Ecuador — Asociación Internacional de Fisicoculturismo Natural'
+
+/** Emblema completo, para portada, pie de página y pantallas de acceso. */
 export function InbaEmblem({ className, priority = false }: LogoProps) {
   return (
-    <Image
-      src="/brand/inba-logo.svg"
-      alt="INBA Ecuador — International Natural Bodybuilding Association"
-      width={900}
-      height={1120}
-      unoptimized
-      priority={priority}
-      className={cn('h-auto select-none', className)}
-    />
+    <span
+      className={cn(
+        'inline-block rounded-2xl bg-white p-1.5 shadow-sm ring-1 ring-black/5',
+        className
+      )}
+    >
+      <Image
+        src={LOGO_SRC}
+        alt={LOGO_ALT}
+        width={LOGO_WIDTH}
+        height={LOGO_HEIGHT}
+        unoptimized
+        priority={priority}
+        className="h-auto w-full select-none"
+      />
+    </span>
   )
 }
 
-/** Versión horizontal para barras de navegación. */
-export function InbaLogo({ className, priority = false }: LogoProps) {
+/** Versión compacta para barras de navegación. Mismo archivo original. */
+export function InbaLogo({
+  className,
+  priority = false,
+  heightClass = 'h-11 sm:h-12',
+}: LogoProps & { heightClass?: string }) {
   return (
-    <Image
-      src="/brand/inba-logo-horizontal.svg"
-      alt="INBA Ecuador"
-      width={560}
-      height={152}
-      unoptimized
-      priority={priority}
-      className={cn('h-11 w-auto select-none', className)}
-    />
+    <span
+      className={cn(
+        'inline-flex shrink-0 items-center justify-center rounded-md bg-white p-0.5 shadow-sm ring-1 ring-black/5',
+        className
+      )}
+    >
+      <Image
+        src={LOGO_SRC}
+        alt="INBA Ecuador"
+        width={LOGO_WIDTH}
+        height={LOGO_HEIGHT}
+        unoptimized
+        priority={priority}
+        className={cn('w-auto select-none', heightClass)}
+      />
+    </span>
   )
 }
 
-/** Globo suelto, para favicon, avatares y fondos. */
+/** El mismo logo para avatares y espacios cuadrados. */
 export function InbaIcon({ className, priority = false }: LogoProps) {
   return (
     <Image
-      src="/brand/inba-icon.svg"
+      src={LOGO_SRC}
       alt="INBA Ecuador"
-      width={660}
-      height={660}
+      width={LOGO_WIDTH}
+      height={LOGO_HEIGHT}
       unoptimized
       priority={priority}
-      className={cn('h-10 w-10 select-none', className)}
+      className={cn('h-10 w-auto select-none', className)}
     />
   )
 }

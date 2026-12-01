@@ -87,8 +87,8 @@ export default async function HomePage() {
 
             <div className="animate-in slide-in-from-bottom duration-300 delay-100 space-y-4">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-foreground">
-                Federación Ecuatoriana de{' '}
-                <span className="text-gradient-gold">Culturismo Natural</span>
+                Asociación Internacional de{' '}
+                <span className="text-gradient-gold">Fisicoculturismo Natural</span>
               </h1>
               <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">
                 Formamos entrenadores con base científica, promovemos el juego limpio y organizamos competencias de alto nivel.

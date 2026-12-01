@@ -1740,7 +1740,7 @@ Mitos creatina: "ciclar", "retención subcutánea" (es intracelular), "solo homb
 1. ¿Existe evidencia fiable de que sea útil para ese objetivo?
 2. ¿Hay riesgos, contraindicaciones o interacciones?
 3. ¿El producto cuenta con certificación de un tercero independiente (Informed Sport / NSF Certified for Sport / Cologne List)?
-4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la federación?
+4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la asociación?
 5. ¿Existe una necesidad real que la alimentación no cubre?
 
 La etiqueta no garantiza que un producto esté libre de contaminantes o sustancias no declaradas. "Natural" en etiqueta NO garantiza seguridad.
@@ -1889,7 +1889,7 @@ BEGIN
   INSERT INTO temas (modulo_id, orden, titulo, descripcion, objetivos, duracion_minutos) VALUES
   (v_modulo_id, 1, 'Qué es un suplemento', 'No sustituyen alimentación/entrenamiento. Etiqueta no garantiza pureza.', '["Definir suplemento y límites"]', 45),
   (v_modulo_id, 2, 'Evaluación crítica', '5 preguntas: evidencia, riesgos, certificación, WADA, necesidad real. Creatina Grado A.', '["Evaluar suplementos críticamente"]', 60),
-  (v_modulo_id, 3, 'Normas antidopaje', 'Lista WADA vigente + reglas federación. Certificación reduce riesgo, no garantiza.', '["Conocer normas antidopaje"]', 60),
+  (v_modulo_id, 3, 'Normas antidopaje', 'Lista WADA vigente + reglas de la asociación. Certificación reduce riesgo, no garantiza.', '["Conocer normas antidopaje"]', 60),
   (v_modulo_id, 4, 'Integridad deportiva', 'Rechazar sustancias prohibidas, no facilitar ocultación, no prometer seguridad sin fundamento.', '["Aplicar integridad deportiva"]', 45);
 
   INSERT INTO lecciones (tema_id, orden, titulo, descripcion, tipo, contenido_json, es_obligatoria, duracion_minutos)
@@ -1912,7 +1912,7 @@ La etiqueta no garantiza que un producto esté libre de contaminantes o sustanci
 1. ¿Existe evidencia fiable de que sea útil para ese objetivo?
 2. ¿Hay riesgos, contraindicaciones o interacciones?
 3. ¿El producto cuenta con certificación de un tercero independiente (Informed Sport / NSF Certified for Sport / Cologne List)?
-4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la federación?
+4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la asociación?
 5. ¿Existe una necesidad real que la alimentación no cubre?
 
 Creatina monohidrato: 3-5 g/d crónica (carga opcional). Mecanismo: fosfocreatina → resíntesis ATP rápida. Beneficios: fuerza, potencia, hipertrofia, recuperación, cognitivo. Segura en sanos (renal hepática normal). Mitos: "ciclar", "retención subcutánea" (es intracelular), "solo hombres".',
@@ -1922,8 +1922,8 @@ Creatina monohidrato: 3-5 g/d crónica (carga opcional). Mecanismo: fosfocreatin
   FROM temas t WHERE t.modulo_id = (SELECT id FROM modulos WHERE curso_id = (SELECT id FROM cursos WHERE codigo = 'CERT-ENT-2026') AND orden = 10) AND t.orden = 2;
 
   INSERT INTO lecciones (tema_id, orden, titulo, descripcion, tipo, contenido_json, es_obligatoria, duracion_minutos)
-  SELECT t.id, 1, 'Normas antidopaje: WADA y federaciones',
-    'Lista WADA vigente + reglas federación. Certificación reduce riesgo, no garantiza. Responsabilidad estricta (strict liability).',
+  SELECT t.id, 1, 'Normas antidopaje: WADA y asociaciones',
+    'Lista WADA vigente + reglas de la asociación. Certificación reduce riesgo, no garantiza. Responsabilidad estricta (strict liability).',
     'texto', jsonb_build_object(
       'contenido', 'Las sustancias y métodos prohibidos pueden cambiar con el tiempo. Los atletas y entrenadores deben consultar la lista vigente de la autoridad antidopaje pertinente y las reglas de la organización en la que competirán.
 
@@ -1943,7 +1943,7 @@ Responsabilidad estricta (strict liability): el atleta es responsable de toda su
 
 Si un cliente usa sustancias: no facilitar, no normalizar, explicar riesgos salud y sanciones, no entrenar para competición mientras use, derivar a médico para monitorización.
 
-Si cliente pide "algo para crecer más rápido" sin etiquetas claras: no recomendar productos no verificables, explicar riesgo antidopaje, derivar a federación y profesional de salud.',
+Si cliente pide "algo para crecer más rápido" sin etiquetas claras: no recomendar productos no verificables, explicar riesgo antidopaje, derivar a la asociación y profesional de salud.',
       'objetivos', '["Aplicar integridad deportiva"]'
     ),
     TRUE, 45
@@ -1992,7 +1992,7 @@ BEGIN
     'texto', jsonb_build_object(
       'contenido', 'Las categorías pueden diferir en los criterios de muscularidad, proporción, condición física y presentación. El estudiante debe aprender a leer el reglamento oficial de cada evento antes de orientar al atleta.
 
-No debe asumir que todas las federaciones emplean las mismas categorías o los mismos criterios.',
+No debe asumir que todas las asociaciones emplean las mismas categorías o los mismos criterios.',
       'objetivos', '["Leer y aplicar reglamento categorías"]'
     ),
     TRUE, 60
@@ -2250,7 +2250,7 @@ INSERT INTO paginas_contenido (slug, titulo, contenido_json, seo_json, estado, v
 VALUES
 ('inicio', 'Inicio', jsonb_build_object(
   'hero', jsonb_build_object(
-    'titulo', 'Federación Ecuatoriana de Culturismo Natural',
+    'titulo', 'Asociación Internacional de Fisicoculturismo Natural',
     'subtitulo', 'Formamos entrenadores con base científica, promovemos el juego limpio y organizamos competencias de alto nivel.',
     'cta_principal', jsonb_build_object('texto', 'Explorar Certificación', 'href', '/formacion/certificacion'),
     'cta_secundario', jsonb_build_object('texto', 'Próximas Competencias', 'href', '/competencias')
@@ -2262,8 +2262,8 @@ VALUES
     jsonb_build_object('valor', '50+', 'etiqueta', 'Entrenadores formados')
   )
 ), jsonb_build_object(
-  'title', 'INBA Ecuador - Federación de Culturismo Natural',
-  'description', 'Federación Ecuatoriana de Culturismo Natural - Formación de entrenadores, competencias, afiliaciones y certificaciones oficiales.'
+  'title', 'INBA Ecuador - Asociación Internacional de Fisicoculturismo Natural',
+  'description', 'Asociación Internacional de Fisicoculturismo Natural - Formación de entrenadores, competencias, afiliaciones y certificaciones oficiales.'
 ), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW())
 ON CONFLICT (slug) DO UPDATE SET
   titulo = EXCLUDED.titulo,
@@ -2278,14 +2278,14 @@ INSERT INTO paginas_contenido (slug, titulo, contenido_json, seo_json, estado, v
 VALUES
 ('asociacion/historia', 'Historia de INBA Ecuador', jsonb_build_object(
   'secciones', jsonb_build_array(
-    jsonb_build_object('titulo', 'Nuestros Inicios', 'contenido', 'INBA Ecuador nace como respuesta a la necesidad de una federación que promueva el culturismo natural con rigor científico y ética profesional en Ecuador.'),
+    jsonb_build_object('titulo', 'Nuestros Inicios', 'contenido', 'INBA Ecuador nace como respuesta a la necesidad de una asociación que promueva el culturismo natural con rigor científico y ética profesional en Ecuador.'),
     jsonb_build_object('titulo', 'Hitos Importantes', 'contenido', 'Primer campeonato nacional 2010. Primera certificación de entrenadores 2012. Afiliación internacional 2015.')
   )
-), jsonb_build_object('title', 'Historia - INBA Ecuador', 'description', 'Historia de la Federación Ecuatoriana de Culturismo Natural'), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW()),
+), jsonb_build_object('title', 'Historia - INBA Ecuador', 'description', 'Historia de la Asociación Internacional de Fisicoculturismo Natural'), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW()),
 
 ('asociacion/mision-vision', 'Misión y Visión', jsonb_build_object(
   'mision', 'Promover, regular y desarrollar el culturismo natural en Ecuador mediante la formación científica de entrenadores, la organización de competencias transparentes y la defensa del juego limpio.',
-  'vision', 'Ser la federación de referencia en Latinoamérica por la excelencia en formación, la integridad competitiva y la promoción de la salud a través del culturismo natural.',
+  'vision', 'Ser la asociación de referencia en Latinoamérica por la excelencia en formación, la integridad competitiva y la promoción de la salud a través del culturismo natural.',
   'valores', jsonb_build_array(
     jsonb_build_object('nombre', 'Integridad', 'descripcion', 'Cero tolerancia al dopaje y la corrupción.'),
     jsonb_build_object('nombre', 'Ciencia', 'descripcion', 'Decisiones basadas en evidencia, no en modas.'),
@@ -2305,7 +2305,7 @@ VALUES
 
 ('asociacion/reglamentos', 'Reglamentos y Documentos', jsonb_build_object(
   'documentos', jsonb_build_array(
-    jsonb_build_object('titulo', 'Estatutos INBA Ecuador', 'descripcion', 'Estatutos oficiales de la federación.', 'archivo_url', '/documentos/estatutos-inba.pdf', 'categoria', 'estatutos'),
+    jsonb_build_object('titulo', 'Estatutos INBA Ecuador', 'descripcion', 'Estatutos oficiales de la asociación.', 'archivo_url', '/documentos/estatutos-inba.pdf', 'categoria', 'estatutos'),
     jsonb_build_object('titulo', 'Reglamento Competencias', 'descripcion', 'Reglas oficiales para competencias INBA Ecuador.', 'archivo_url', '/documentos/reglamento-competencias.pdf', 'categoria', 'competencias'),
     jsonb_build_object('titulo', 'Reglamento Afiliación', 'descripcion', 'Normas para afiliación de entrenadores, atletas e instituciones.', 'archivo_url', '/documentos/reglamento-afiliacion.pdf', 'categoria', 'afiliacion'),
     jsonb_build_object('titulo', 'Código Ética', 'descripcion', 'Código de conducta para entrenadores, atletas y jueces.', 'archivo_url', '/documentos/codigo-etica.pdf', 'categoria', 'etica'),

@@ -28,7 +28,7 @@ BEGIN
     'texto', jsonb_build_object(
       'contenido', 'Las categorías pueden diferir en los criterios de muscularidad, proporción, condición física y presentación. El estudiante debe aprender a leer el reglamento oficial de cada evento antes de orientar al atleta.
 
-No debe asumir que todas las federaciones emplean las mismas categorías o los mismos criterios.',
+No debe asumir que todas las asociaciones emplean las mismas categorías o los mismos criterios.',
       'objetivos', '["Leer y aplicar reglamento categorías"]'
     ),
     TRUE, 60

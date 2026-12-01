@@ -207,7 +207,7 @@ export default async function VerificarCertificadoPage({ params }: PageProps) {
       </div>
 
       <div className="text-center text-sm text-muted-foreground border-t border-border pt-8">
-        <p>INBA Ecuador - Federación Ecuatoriana de Culturismo Natural</p>
+        <p>INBA Ecuador — Asociación Internacional de Fisicoculturismo Natural</p>
         <p>Verificación realizada el {new Date().toLocaleDateString('es-EC', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
         <p className="mt-2">
           <Link href="/contacto" className="text-primary hover:underline">

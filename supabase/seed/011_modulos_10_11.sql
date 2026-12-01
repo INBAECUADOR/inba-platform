@@ -19,7 +19,7 @@ BEGIN
   INSERT INTO temas (modulo_id, orden, titulo, descripcion, objetivos, duracion_minutos) VALUES
   (v_modulo_id, 1, 'Qué es un suplemento', 'No sustituyen alimentación/entrenamiento. Etiqueta no garantiza pureza.', '["Definir suplemento y límites"]', 45),
   (v_modulo_id, 2, 'Evaluación crítica', '5 preguntas: evidencia, riesgos, certificación, WADA, necesidad real. Creatina Grado A.', '["Evaluar suplementos críticamente"]', 60),
-  (v_modulo_id, 3, 'Normas antidopaje', 'Lista WADA vigente + reglas federación. Certificación reduce riesgo, no garantiza.', '["Conocer normas antidopaje"]', 60),
+  (v_modulo_id, 3, 'Normas antidopaje', 'Lista WADA vigente + reglas de la asociación. Certificación reduce riesgo, no garantiza.', '["Conocer normas antidopaje"]', 60),
   (v_modulo_id, 4, 'Integridad deportiva', 'Rechazar sustancias prohibidas, no facilitar ocultación, no prometer seguridad sin fundamento.', '["Aplicar integridad deportiva"]', 45);
 
   INSERT INTO lecciones (tema_id, orden, titulo, descripcion, tipo, contenido_json, es_obligatoria, duracion_minutos)
@@ -42,7 +42,7 @@ La etiqueta no garantiza que un producto esté libre de contaminantes o sustanci
 1. ¿Existe evidencia fiable de que sea útil para ese objetivo?
 2. ¿Hay riesgos, contraindicaciones o interacciones?
 3. ¿El producto cuenta con certificación de un tercero independiente (Informed Sport / NSF Certified for Sport / Cologne List)?
-4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la federación?
+4. ¿He revisado los ingredientes frente a la lista de WADA y las reglas de la asociación?
 5. ¿Existe una necesidad real que la alimentación no cubre?
 
 Creatina monohidrato: 3-5 g/d crónica (carga opcional). Mecanismo: fosfocreatina → resíntesis ATP rápida. Beneficios: fuerza, potencia, hipertrofia, recuperación, cognitivo. Segura en sanos (renal hepática normal). Mitos: "ciclar", "retención subcutánea" (es intracelular), "solo hombres".',
@@ -52,8 +52,8 @@ Creatina monohidrato: 3-5 g/d crónica (carga opcional). Mecanismo: fosfocreatin
   FROM temas t WHERE t.modulo_id = (SELECT id FROM modulos WHERE curso_id = (SELECT id FROM cursos WHERE codigo = 'CERT-ENT-2026') AND orden = 10) AND t.orden = 2;
 
   INSERT INTO lecciones (tema_id, orden, titulo, descripcion, tipo, contenido_json, es_obligatoria, duracion_minutos)
-  SELECT t.id, 1, 'Normas antidopaje: WADA y federaciones',
-    'Lista WADA vigente + reglas federación. Certificación reduce riesgo, no garantiza. Responsabilidad estricta (strict liability).',
+  SELECT t.id, 1, 'Normas antidopaje: WADA y asociaciones',
+    'Lista WADA vigente + reglas de la asociación. Certificación reduce riesgo, no garantiza. Responsabilidad estricta (strict liability).',
     'texto', jsonb_build_object(
       'contenido', 'Las sustancias y métodos prohibidos pueden cambiar con el tiempo. Los atletas y entrenadores deben consultar la lista vigente de la autoridad antidopaje pertinente y las reglas de la organización en la que competirán.
 
@@ -73,7 +73,7 @@ Responsabilidad estricta (strict liability): el atleta es responsable de toda su
 
 Si un cliente usa sustancias: no facilitar, no normalizar, explicar riesgos salud y sanciones, no entrenar para competición mientras use, derivar a médico para monitorización.
 
-Si cliente pide "algo para crecer más rápido" sin etiquetas claras: no recomendar productos no verificables, explicar riesgo antidopaje, derivar a federación y profesional de salud.',
+Si cliente pide "algo para crecer más rápido" sin etiquetas claras: no recomendar productos no verificables, explicar riesgo antidopaje, derivar a la asociación y profesional de salud.',
       'objetivos', '["Aplicar integridad deportiva"]'
     ),
     TRUE, 45

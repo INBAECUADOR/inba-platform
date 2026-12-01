@@ -56,11 +56,11 @@ export function Footer() {
       <div className="container-inba section-inba">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2 space-y-4">
-            <Link href="/" aria-label="INBA Ecuador - Inicio" className="block w-28 text-foreground">
-              <InbaEmblem className="w-28" />
+            <Link href="/" aria-label="INBA Ecuador - Inicio" className="block w-32 text-foreground">
+              <InbaEmblem className="w-full" />
             </Link>
             <p className="text-muted-foreground text-sm max-w-xs">
-              Federación Ecuatoriana de Culturismo Natural. Promovemos el deporte limpio, la ciencia del entrenamiento y la formación profesional de entrenadores.
+              Asociación Internacional de Fisicoculturismo Natural (INBA) en Ecuador. Promovemos el deporte limpio, la ciencia del entrenamiento y la formación profesional de entrenadores.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social) => (

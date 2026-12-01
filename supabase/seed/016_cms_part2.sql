@@ -4,14 +4,14 @@ INSERT INTO paginas_contenido (slug, titulo, contenido_json, seo_json, estado, v
 VALUES
 ('asociacion/historia', 'Historia de INBA Ecuador', jsonb_build_object(
   'secciones', jsonb_build_array(
-    jsonb_build_object('titulo', 'Nuestros Inicios', 'contenido', 'INBA Ecuador nace como respuesta a la necesidad de una federación que promueva el culturismo natural con rigor científico y ética profesional en Ecuador.'),
+    jsonb_build_object('titulo', 'Nuestros Inicios', 'contenido', 'INBA Ecuador nace como respuesta a la necesidad de una asociación que promueva el culturismo natural con rigor científico y ética profesional en Ecuador.'),
     jsonb_build_object('titulo', 'Hitos Importantes', 'contenido', 'Primer campeonato nacional 2010. Primera certificación de entrenadores 2012. Afiliación internacional 2015.')
   )
-), jsonb_build_object('title', 'Historia - INBA Ecuador', 'description', 'Historia de la Federación Ecuatoriana de Culturismo Natural'), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW()),
+), jsonb_build_object('title', 'Historia - INBA Ecuador', 'description', 'Historia de la Asociación Internacional de Fisicoculturismo Natural'), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW()),
 
 ('asociacion/mision-vision', 'Misión y Visión', jsonb_build_object(
   'mision', 'Promover, regular y desarrollar el culturismo natural en Ecuador mediante la formación científica de entrenadores, la organización de competencias transparentes y la defensa del juego limpio.',
-  'vision', 'Ser la federación de referencia en Latinoamérica por la excelencia en formación, la integridad competitiva y la promoción de la salud a través del culturismo natural.',
+  'vision', 'Ser la asociación de referencia en Latinoamérica por la excelencia en formación, la integridad competitiva y la promoción de la salud a través del culturismo natural.',
   'valores', jsonb_build_array(
     jsonb_build_object('nombre', 'Integridad', 'descripcion', 'Cero tolerancia al dopaje y la corrupción.'),
     jsonb_build_object('nombre', 'Ciencia', 'descripcion', 'Decisiones basadas en evidencia, no en modas.'),
@@ -31,7 +31,7 @@ VALUES
 
 ('asociacion/reglamentos', 'Reglamentos y Documentos', jsonb_build_object(
   'documentos', jsonb_build_array(
-    jsonb_build_object('titulo', 'Estatutos INBA Ecuador', 'descripcion', 'Estatutos oficiales de la federación.', 'archivo_url', '/documentos/estatutos-inba.pdf', 'categoria', 'estatutos'),
+    jsonb_build_object('titulo', 'Estatutos INBA Ecuador', 'descripcion', 'Estatutos oficiales de la asociación.', 'archivo_url', '/documentos/estatutos-inba.pdf', 'categoria', 'estatutos'),
     jsonb_build_object('titulo', 'Reglamento Competencias', 'descripcion', 'Reglas oficiales para competencias INBA Ecuador.', 'archivo_url', '/documentos/reglamento-competencias.pdf', 'categoria', 'competencias'),
     jsonb_build_object('titulo', 'Reglamento Afiliación', 'descripcion', 'Normas para afiliación de entrenadores, atletas e instituciones.', 'archivo_url', '/documentos/reglamento-afiliacion.pdf', 'categoria', 'afiliacion'),
     jsonb_build_object('titulo', 'Código Ética', 'descripcion', 'Código de conducta para entrenadores, atletas y jueces.', 'archivo_url', '/documentos/codigo-etica.pdf', 'categoria', 'etica'),
