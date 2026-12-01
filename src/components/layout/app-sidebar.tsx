@@ -101,7 +101,7 @@ export function AppSidebar() {
         <div className="flex h-16 items-center justify-between px-4 border-b border-border">
           {!collapsed && (
             <Link href="/app" className="flex items-center gap-2" aria-label="INBA Ecuador - Inicio">
-              <InbaLogo heightClass="h-9" />
+              <InbaLogo heightClass="h-11" />
             </Link>
           )}
           <Button
