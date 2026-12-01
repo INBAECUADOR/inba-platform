@@ -79,11 +79,12 @@ export function AppSidebar() {
   return (
     <>
       <Button
-        className="lg:hidden fixed top-4 left-4 z-50"
+        className={cn('lg:hidden fixed top-4 left-4 z-50', mobileOpen && 'hidden')}
         variant="outline"
         size="icon"
         onClick={() => setMobileOpen(true)}
         aria-label="Abrir menú"
+        aria-expanded={mobileOpen}
       >
         <Menu className="h-5 w-5" />
       </Button>
@@ -107,7 +108,7 @@ export function AppSidebar() {
             variant="ghost"
             size="icon"
             onClick={toggleSidebar}
-            className={cn('h-8 w-8', collapsed && 'justify-center')}
+            className={cn('hidden lg:inline-flex h-8 w-8', collapsed && 'justify-center')}
             aria-label={collapsed ? 'Expandir barra lateral' : 'Colapsar barra lateral'}
             aria-expanded={!collapsed}
           >
