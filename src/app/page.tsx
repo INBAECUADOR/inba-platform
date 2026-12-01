@@ -274,7 +274,7 @@ export default async function HomePage() {
                   </Button>
                 </Link>
               </div>
-              <p className="text-sm text-primary-foreground/60 mt-4">
+              <p className="text-sm text-primary-foreground/80 mt-4">
                 Próximo inicio: enero 2027 · Cupos limitados · Modalidad híbrida
               </p>
             </div>
