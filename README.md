@@ -216,7 +216,7 @@ Proyecto privado - INBA Ecuador. Todos los derechos reservados.
 
 ## 📞 Soporte
 
-- **Email**: dev@inbaecuador.org
+- **Teléfono / WhatsApp**: 0979191468
 - **Issues**: GitHub Issues
 - **Documentación**: `/docs`
 

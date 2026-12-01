@@ -29,17 +29,12 @@ VALUES
 
 ('contacto', 'Contacto', jsonb_build_object(
   'info_contacto', jsonb_build_object(
-    'direccion', 'Av. 10 de Agosto y Colón, Edificio INBA, Piso 3',
+    'direccion', 'Quito, Ecuador',
     'ciudad', 'Quito, Ecuador',
-    'telefono', '+593 2 123 4567',
-    'email', 'info@inbaecuador.org',
-    'horario', 'Lunes a Viernes 08:00 - 17:00'
+    'telefono', '0979191468'
   ),
   'redes_sociales', jsonb_build_array(
-    jsonb_build_object('nombre', 'Facebook', 'url', 'https://facebook.com/inbaecuador', 'icono', 'facebook'),
-    jsonb_build_object('nombre', 'Instagram', 'url', 'https://instagram.com/inbaecuador', 'icono', 'instagram'),
-    jsonb_build_object('nombre', 'YouTube', 'url', 'https://youtube.com/@inbaecuador', 'icono', 'youtube'),
-    jsonb_build_object('nombre', 'Twitter', 'url', 'https://twitter.com/inbaecuador', 'icono', 'twitter')
+    jsonb_build_object('nombre', 'Facebook', 'url', 'https://facebook.com/inbaecuador', 'icono', 'facebook')
   )
 ), jsonb_build_object('title', 'Contacto - INBA Ecuador', 'description', 'Contacta con INBA Ecuador'), 'publicado', 1, (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1), NOW())
 ON CONFLICT (slug) DO UPDATE SET

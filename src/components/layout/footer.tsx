@@ -1,6 +1,5 @@
 import Link from 'next/link'
-import { Facebook, Instagram, Twitter, Mail, MapPin, Phone, Video } from 'lucide-react'
-import { cn } from '@/utils/cn'
+import { Facebook, MapPin, Phone } from 'lucide-react'
 import { InbaEmblem } from '@/components/brand/inba-logo'
 
 const footerLinks = {
@@ -37,15 +36,11 @@ const footerLinks = {
 
 const socialLinks = [
   { name: 'Facebook', href: 'https://facebook.com/inbaecuador', icon: Facebook },
-  { name: 'Instagram', href: 'https://instagram.com/inbaecuador', icon: Instagram },
-  { name: 'YouTube', href: 'https://youtube.com/@inbaecuador', icon: Video },
-  { name: 'Twitter', href: 'https://twitter.com/inbaecuador', icon: Twitter },
 ]
 
 const contactInfo = {
   city: 'Quito, Ecuador',
   phone: '0979191468',
-  email: 'info@inbaecuador.org',
 }
 
 export function Footer() {
@@ -161,12 +156,6 @@ export function Footer() {
                 <Phone className="h-4 w-4 flex-shrink-0" aria-hidden="true" />
                 <a href={`tel:${contactInfo.phone}`} className="hover:text-primary transition-colors">
                   {contactInfo.phone}
-                </a>
-              </div>
-              <div className="flex items-center gap-2">
-                <Mail className="h-4 w-4 flex-shrink-0" aria-hidden="true" />
-                <a href={`mailto:${contactInfo.email}`} className="hover:text-primary transition-colors">
-                  {contactInfo.email}
                 </a>
               </div>
             </address>

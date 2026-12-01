@@ -81,37 +81,49 @@ export default function MisCursosPage() {
 
       const enrollmentsWithProgress = await Promise.all(
         (data || []).map(async (enrollment: any) => {
-          const { data: progress } = await createClient()
-            .from('progreso_lecciones')
-            .select('estado, lecciones!inner(modulo_id)')
-            .eq('matricula_id', enrollment.id)
+          const supabaseProgress = createClient()
+          const [{ data: modulos }, { data: progreso }] = await Promise.all([
+            supabaseProgress
+              .from('modulos')
+              .select('id, temas ( id, lecciones ( id ) )')
+              .eq('curso_id', enrollment.cursos.id),
+            supabaseProgress
+              .from('progreso_lecciones')
+              .select('leccion_id, estado')
+              .eq('matricula_id', enrollment.id),
+          ])
 
-          const totalLecciones = progress?.length || 0
-          const completadas = progress?.filter((p: any) => p.estado === 'completada').length || 0
-          const progreso = totalLecciones > 0 ? Math.round((completadas / totalLecciones) * 100) : 0
-
-          const { data: modulos } = await createClient()
-            .from('modulos')
-            .select('id')
-            .eq('curso_id', enrollment.cursos.id)
-
-          const { data: modulosCompletados } = await createClient()
-            .from('progreso_lecciones')
-            .select('lecciones!inner(modulo_id)')
-            .eq('matricula_id', enrollment.id)
-            .eq('estado', 'completada')
-
-          const modulosIdsCompletados = new Set(
-            (modulosCompletados || []).map((p: any) => p.lecciones?.modulo_id)
+          const completadas = new Set(
+            (progreso ?? [])
+              .filter((p: any) => p.estado === 'completada')
+              .map((p: any) => p.leccion_id)
           )
-          const modulosCompletadosCount = modulosIdsCompletados.size
+
+          const modulosRows = (modulos ?? []) as Array<{
+            id: string
+            temas: Array<{ lecciones: Array<{ id: string }> }> | null
+          }>
+
+          const lecciones = modulosRows.flatMap((modulo) =>
+            (modulo.temas ?? []).flatMap((tema) => tema.lecciones ?? [])
+          )
+
+          const totalLecciones = lecciones.length
+          const completadasCount = lecciones.filter((leccion) => completadas.has(leccion.id)).length
+          const progresoCurso =
+            totalLecciones > 0 ? Math.round((completadasCount / totalLecciones) * 100) : 0
+
+          const modulosCompletadosCount = modulosRows.filter((modulo) => {
+            const delModulo = (modulo.temas ?? []).flatMap((tema) => tema.lecciones ?? [])
+            return delModulo.length > 0 && delModulo.every((leccion) => completadas.has(leccion.id))
+          }).length
 
           return {
             ...enrollment,
             curso: enrollment.cursos,
-            progreso,
+            progreso: progresoCurso,
             modulos_completados: modulosCompletadosCount,
-            total_modulos: modulos?.length || 0,
+            total_modulos: modulosRows.length,
           }
         })
       )

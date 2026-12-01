@@ -101,7 +101,7 @@ Actividad: resolver caso - atleta pide estrategia extrema perder peso rápido. R
   SELECT c.id, m.id, 'Práctica integradora: Análisis de casos y evaluación técnica',
     'Análisis de casos reales (estancamiento, dolor, adherencia). Evaluación técnica: sentadilla, PMR, press, jalón, curl. Feedback con rúbrica.',
     CURRENT_DATE + INTERVAL '30 days', CURRENT_DATE + INTERVAL '30 days' + INTERVAL '4 hours',
-    'Sede INBA Quito', 'Av. 10 de Agosto y Colón, Edificio INBA, Piso 3',
+    'Sede por confirmar', 'Quito, Ecuador',
     (SELECT id FROM profiles WHERE email = 'admin@inbaecuador.org' LIMIT 1),
     20, 'programada'
   FROM cursos c JOIN modulos m ON m.curso_id = c.id WHERE c.codigo = 'CERT-ENT-2026' AND m.orden = 12;
