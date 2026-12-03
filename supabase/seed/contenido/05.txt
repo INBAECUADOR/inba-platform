@@ -1,0 +1,211 @@
+@@MODULO 5
+@@LECCION
+modulo: 5
+tema: 1
+orden: 1
+titulo: Carga y repeticiones: evidencia
+duracion: 60
+objetivos: Definir 1RM, porcentaje de 1RM, RIR y RPE | Explicar por qué distintos rangos de repeticiones pueden hipertrofiar | Elegir carga y repeticiones según el objetivo
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás usar con precisión los términos de carga y esfuerzo, y elegir un rango de repeticiones con criterio en lugar de repetir fórmulas vacías.
+
+## Desarrollo
+### Definiciones que conviene fijar
+La repetición máxima (1RM) es la carga máxima que se puede levantar una vez con técnica aceptable. El porcentaje de 1RM expresa la carga relativa a esa marca. Las repeticiones en reserva (RIR) indican cuántas repeticiones quedaban antes del fallo técnico. El esfuerzo percibido (RPE) es una escala subjetiva de 1 a 10, donde 10 corresponde al esfuerzo máximo.
+
+Una serie con RIR 2 deja dos repeticiones posibles. En la escala RPE de 10 puntos, un RIR 2 suele equivaler a un RPE 8. La relación es aproximada y mejora con la práctica.
+
+### Qué dice la evidencia
+La hipertrofia puede lograrse en un rango amplio de cargas, aproximadamente entre 5 y 30 repeticiones, siempre que el esfuerzo sea suficiente. Un meta-análisis de Schoenfeld y colaboradores (J Sports Sci, 2017; PMID 27433992) encontró que el volumen semanal se relaciona con la hipertrofia, con rendimientos decrecientes. Otro meta-análisis (J Strength Cond Res, 2017; PMID 28834797) mostró que cargas bajas y altas producen hipertrofia similar cuando el esfuerzo se iguala.
+
+La fuerza máxima, en cambio, responde mejor a cargas más altas. Por eso un programa de fuerza suele usar series de 1 a 6 repeticiones, mientras uno de hipertrofia puede moverse entre 6 y 20 o más.
+
+### Cómo elegir
+- Fuerza: 1 a 6 repeticiones, cargas altas, descansos largos.
+- Hipertrofia: 6 a 20 repeticiones, esfuerzo moderado a alto.
+- Resistencia muscular: 15 a 30 repeticiones con esfuerzo alto.
+- Aprendizaje técnico: cargas moderadas, repeticiones controladas, lejos del fallo.
+
+El rango no es una regla rígida. Un alumno con poco control puede hipertrofiar con 12 repeticiones y otro necesita 6 para tolerar mejor la sesión.
+
+### El error de copiar porcentajes
+Los porcentajes de 1RM solo son útiles si el 1RM está bien medido o estimado. En principiantes conviene trabajar por RIR y por calidad de ejecución antes que por tablas.
+
+## Ejemplo práctico
+Un alumno quiere ganar masa muscular y hace 4 series de 10 con un peso que podría levantar 20 veces. Está lejos del estímulo necesario. Se sube la carga para que termine cada serie con 2 repeticiones en reserva. La sesión se vuelve más exigente, pero el volumen total se mantiene. En ocho semanas gana masa y mejora la técnica, sin necesidad de cambiar el rango.
+
+## Cierre
+- 1RM, %1RM, RIR y RPE describen cosas distintas.
+- La hipertrofia ocurre en un rango amplio si el esfuerzo es suficiente.
+- La fuerza máxima prefiere cargas altas.
+- El rango se elige por objetivo y por tolerancia.
+- En principiantes, RIR y técnica valen más que los porcentajes.
+@@FIN
+@@LECCION
+modulo: 5
+tema: 2
+orden: 1
+titulo: Volumen semanal: Schoenfeld 2017
+duracion: 60
+objetivos: Explicar la relación entre volumen semanal e hipertrofia | Aplicar un rango práctico de series por grupo muscular | Ajustar el volumen según recuperación y respuesta
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás definir volumen de forma operativa, interpretar la relación dosis-respuesta y ajustar las series semanales sin copiar cifras absolutas.
+
+## Desarrollo
+### Qué cuenta como volumen
+En la práctica, el volumen se mide en series efectivas por grupo muscular por semana. Una serie efectiva es aquella que se acerca al esfuerzo suficiente para estimular el músculo. Calentar con poco peso no cuenta igual que una serie llevada cerca del fallo.
+
+También se usa el volumen como carga total (series por repeticiones por peso), pero para hipertrofia la cuenta por grupo muscular es más útil.
+
+### La relación dosis-respuesta
+El meta-análisis de Schoenfeld, Ogborn y Krieger (J Sports Sci, 2017; PMID 27433992) analizó la relación entre volumen semanal y aumento de masa muscular. El resultado muestra que más volumen se asocia con más hipertrofia, pero con rendimientos decrecientes: cada serie adicional aporta menos que la anterior y llega un punto en que la recuperación se vuelve el límite.
+
+### Un rango práctico
+Para la mayoría de personas, un rango de aproximadamente 10 a 20 series semanales por grupo muscular es un punto de partida razonable. Algunos progresan con 8 y otros toleran más de 20. La cifra no es una receta: es un rango para empezar y ajustar.
+
+### Cómo progresar el volumen
+Se empieza en la parte baja del rango y se sube si el alumno progresa, duerme bien y no acumula dolor. Si el rendimiento cae dos semanas seguidas, el volumen es demasiado alto para ese contexto. La descarga también forma parte de la gestión del volumen.
+
+### Volumen y calidad
+Más series con técnica deteriorada no equivalen a más estímulo. Una serie efectiva requiere tensión y control. Es mejor bajar el número y mantener la calidad que sumar series de relleno.
+
+## Ejemplo práctico
+Un alumno entrena pecho con 6 series semanales y se estanca. Se sube a 12 series repartidas en dos sesiones, manteniendo 1 o 2 repeticiones en reserva. Durante cuatro semanas progresa. Luego intenta 18 series y el rendimiento cae. Se queda en 14. El volumen óptimo no es el más alto: es el más alto que puede recuperar.
+
+## Cierre
+- El volumen se cuenta en series efectivas por grupo y semana.
+- Más volumen ayuda, con rendimientos decrecientes.
+- Un rango de 10 a 20 series es un punto de partida, no una ley.
+- La recuperación limita el volumen útil.
+- Calidad de serie antes que cantidad.
+@@FIN
+@@LECCION
+modulo: 5
+tema: 3
+orden: 1
+titulo: Proximidad al fallo: Refalo 2023
+duracion: 60
+objetivos: Definir fallo técnico y fallo muscular | Explicar qué dice la evidencia sobre entrenar cerca del fallo | Programar RIR de forma segura y sostenible
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás decidir cuán cerca del fallo entrenar cada serie y explicar por qué el fallo no es obligatorio para ganar masa muscular.
+
+## Desarrollo
+### Dos tipos de fallo
+El fallo muscular ocurre cuando ya no se puede completar una repetición con la técnica prevista. El fallo técnico aparece antes: la repetición sale, pero con compensaciones que cambian el ejercicio. Para programar, el fallo técnico es la referencia útil.
+
+### Qué dice la evidencia
+Una revisión sistemática con meta-análisis de Refalo y colaboradores (Sports Med, 2023; PMID 36334240) comparó entrenar al fallo con entrenar cerca del fallo. La hipertrofia fue similar cuando el esfuerzo se igualaba, y entrenar al fallo generó más fatiga. La conclusión práctica es que no hace falta llegar al fallo en todas las series.
+
+### RIR como herramienta
+Programar RIR 1 a 3 permite acumular volumen con menos fatiga. En ejercicios multiarticulares y con cargas altas, un RIR 2 o 3 suele ser suficiente. En aislamientos y en series finales, un RIR 0 o 1 puede ser razonable si la técnica se mantiene.
+
+### Cuándo el fallo puede servir
+- Para aprender a calibrar el esfuerzo.
+- En la última serie de un ejercicio seguro.
+- En máquinas o aislamientos con bajo riesgo.
+- En pruebas puntuales, no como norma diaria.
+
+### Cuándo evitarlo
+- En sentadilla, peso muerto y press con barra libre sin protección.
+- Cuando la técnica se deteriora antes que el músculo.
+- En semanas de alta acumulación o poco sueño.
+- En principiantes que aún no controlan el movimiento.
+
+## Ejemplo práctico
+Una alumna hace sentadilla y press de banca el mismo día. En sentadilla trabaja con RIR 2 y en press llega al fallo en la última serie. Al día siguiente no puede completar su sesión de espalda por fatiga general. Se cambia el press a RIR 1 y la sentadilla se mantiene en RIR 2. La calidad de la semana mejora y el volumen total sube. El fallo no era necesario para progresar.
+
+## Cierre
+- Fallo muscular y fallo técnico no son lo mismo.
+- La hipertrofia es similar cerca del fallo con menos fatiga.
+- RIR 1 a 3 es una zona práctica para la mayoría de series.
+- El fallo se usa con intención, no por costumbre.
+- La técnica manda sobre el número de repeticiones.
+@@FIN
+@@LECCION
+modulo: 5
+tema: 4
+orden: 1
+titulo: Descanso, frecuencia y progresión
+duracion: 60
+objetivos: Elegir descansos según ejercicio y objetivo | Distribuir la frecuencia semanal por grupo muscular | Diseñar una progresión medible
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás ajustar descansos, frecuencia y progresión para que el volumen planificado se convierta en estímulo real y no en fatiga.
+
+## Desarrollo
+### Descanso entre series
+El descanso determina cuánto se recupera la capacidad de producir fuerza. En ejercicios multiarticulares pesados, 2 a 3 minutos permiten mantener la carga y la técnica. En aislamientos, 60 a 90 segundos suelen ser suficientes. Descansos muy cortos acumulan fatiga y reducen las repeticiones de las series siguientes.
+
+No hay un descanso universal. Si la siguiente serie pierde muchas repeticiones o la técnica se rompe, el descanso fue corto para ese objetivo.
+
+### Frecuencia
+Repartir el volumen en dos sesiones por grupo muscular suele ser más eficiente que acumularlo en una sola. Con dos sesiones, cada una puede tener menos series y mejor calidad. La frecuencia no es un fin en sí mismo: es una forma de distribuir el volumen.
+
+Para la mayoría de alumnos, entrenar cada grupo dos veces por semana es un punto de partida sólido. Algunos avanzados necesitan más frecuencia para acumular volumen; otros progresan con menos.
+
+### Progresión medible
+La progresión puede ser por carga, repeticiones, series, rango o calidad técnica. Lo importante es registrar una variable y cambiarla de forma controlada. Sin registro, la memoria engaña.
+
+Un sistema simple: doble progresión. Se elige un rango de repeticiones, por ejemplo 8 a 12. Se sube el peso cuando se completan las 12 en todas las series con RIR 2. Si no se llega, se mantiene el peso y se suman repeticiones.
+
+### Cuándo no progresar
+Si el alumno duerme mal, está en déficit calórico agresivo o vuelve de una pausa, mantener la carga puede ser la decisión correcta. Progresar no es subir siempre: es adaptar el estímulo al contexto.
+
+## Ejemplo práctico
+Un alumno entrena espalda una vez por semana con 16 series. Las últimas series son de baja calidad y al día siguiente no puede rendir en pierna. Se reparte en dos sesiones de 8 series. La calidad mejora, el volumen semanal se mantiene y la fatiga baja. La frecuencia no añadió trabajo: lo distribuyó mejor.
+
+## Cierre
+- Descansos largos en multiarticulares pesados, más cortos en aislamientos.
+- Dos sesiones por grupo suelen distribuir mejor el volumen.
+- Progresa una variable a la vez y regístrala.
+- La doble progresión es simple y medible.
+- Adapta la progresión al contexto, no solo al calendario.
+@@FIN
+@@LECCION
+modulo: 5
+tema: 5
+orden: 1
+titulo: Periodización y caso práctico de estancamiento
+duracion: 90
+objetivos: Diferenciar periodización lineal, por bloques y autorregulada | Diagnosticar un estancamiento con datos | Aplicar una descarga y un ajuste de variables
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar los modelos de periodización más usados y resolver un estancamiento con un procedimiento ordenado, sin cambiar todo el plan a la vez.
+
+## Desarrollo
+### Qué es periodizar
+Periodizar es organizar el entrenamiento en el tiempo para que el estímulo cambie y la fatiga no se acumule sin control. No es un requisito exclusivo del atleta avanzado: cualquier plan con semanas de carga y descarga ya es una forma simple de periodización.
+
+### Modelos frecuentes
+- Lineal: la intensidad sube y el volumen baja a lo largo de las semanas.
+- Por bloques: se acumulan fases con objetivos distintos, por ejemplo hipertrofia, fuerza y puesta a punto.
+- Autorregulada: la carga del día se ajusta según RIR, RPE o rendimiento.
+
+Ninguno es superior en todos los casos. La elección depende del objetivo, del calendario y de la experiencia del alumno.
+
+### Descarga
+Una descarga reduce el volumen, la intensidad o ambos durante una semana. Sirve para disipar fatiga y permitir que la adaptación se exprese. No es una semana perdida: es parte del plan.
+
+### Diagnosticar un estancamiento
+Antes de cambiar el programa, revisa cinco cosas:
+1. ¿Está comiendo y durmiendo lo suficiente?
+2. ¿El volumen semanal es recuperable?
+3. ¿La técnica se deterioró?
+4. ¿La carga se estancó en todos los ejercicios o solo en uno?
+5. ¿Hubo un cambio de contexto, como estrés o viaje?
+
+Si el problema es recuperación, la solución no es más volumen. Si el problema es falta de estímulo, la solución no es descansar más.
+
+## Ejemplo práctico
+Un alumno lleva ocho semanas subiendo peso en sentadilla. En las últimas tres no supera 100 kg y llega cansado. Se revisan los datos: duerme seis horas, entrena cinco días y no ha hecho descarga. Se aplica una semana de descarga con 50 % del volumen y la misma técnica. A la vuelta, sube a 102,5 kg. Después se reduce un día de entrenamiento y se mantiene el volumen por sesión. El estancamiento no era falta de esfuerzo, era exceso de fatiga.
+
+## Cierre
+- Periodizar es organizar el estímulo y la fatiga en el tiempo.
+- Lineal, por bloques y autorregulada son herramientas, no dogmas.
+- La descarga forma parte del plan.
+- Antes de cambiar el programa, revisa sueño, volumen, técnica y contexto.
+- Un cambio a la vez permite saber qué funcionó.
+@@FIN

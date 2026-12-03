@@ -1,0 +1,136 @@
+@@MODULO 7
+@@LECCION
+modulo: 7
+tema: 1
+orden: 1
+titulo: Evaluación inicial completa
+duracion: 90
+objetivos: Seleccionar mediciones útiles para el objetivo del alumno | Explicar el error de cada método de composición corporal | Interpretar una evaluación sin sobreestimar su precisión
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás elegir qué medir al inicio, qué métodos son razonables y cómo interpretar los resultados sin convertirlos en verdades absolutas.
+
+## Desarrollo
+### Qué se evalúa
+Una evaluación inicial útil cubre cinco áreas: historial y salud, composición corporal, fuerza y capacidad física, movilidad y hábitos. No todo se mide con instrumentos. La entrevista y la observación también son evaluación.
+
+### Composición corporal
+La absorciometría de rayos X de doble energía (DEXA) se considera una referencia para medir masa grasa y masa libre de grasa, aunque también tiene error y supuestos. La bioimpedancia es accesible y rápida, pero depende de la hidratación y del equipo. Los pliegues cutáneos requieren técnica y experiencia. Los perímetros son simples y reproducibles si se miden siempre igual.
+
+Ningún método es perfecto. Lo importante es usar el mismo método, en las mismas condiciones, y mirar la tendencia.
+
+### Fuerza
+Se puede medir con un 1RM directo o estimar con tests submáximos. En principiantes, un test de 5 a 10 repeticiones con una carga conocida y una fórmula de estimación es más seguro que un 1RM máximo. También sirven pruebas funcionales como sentarse y levantarse de una silla o una flexión mantenida.
+
+### Movilidad
+La movilidad se evalúa con pruebas específicas: sentadilla profunda, elevación de brazos, rotación de cadera, tobillo. No se trata de aprobar un test, sino de detectar qué movimiento falta para el objetivo.
+
+### Hábitos
+Sueño, pasos, adherencia y estrés explican buena parte de los resultados. Medirlos ayuda a interpretar por qué el plan funciona o no.
+
+### Cómo registrar
+Una ficha simple con fecha, método, condiciones y resultado es suficiente. Sin condiciones estandarizadas, la comparación pierde valor.
+
+## Ejemplo práctico
+Un alumno quiere perder grasa. Se mide con bioimpedancia un lunes por la mañana, después de desayunar. A las cuatro semanas se mide un viernes por la tarde, después de entrenar. El resultado parece peor, pero las condiciones cambiaron. Se repite la medición con el mismo protocolo y se compara la tendencia de cuatro semanas. La diferencia era ruido, no fracaso.
+
+## Cierre
+- La evaluación cubre salud, composición, fuerza, movilidad y hábitos.
+- DEXA es referencia, no verdad absoluta.
+- Bioimpedancia y pliegues tienen error y requieren protocolo.
+- La tendencia vale más que una medición aislada.
+- Estandariza las condiciones antes de comparar.
+@@FIN
+@@LECCION
+modulo: 7
+tema: 2
+orden: 1
+titulo: Tests de movilidad y fuerza
+duracion: 60
+objetivos: Aplicar tests simples y reproducibles | Distinguir un test de cribado de un diagnóstico | Usar los resultados para elegir variantes y cargas
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás aplicar una batería breve de tests, interpretar sus resultados con cautela y convertir lo observado en decisiones de entrenamiento.
+
+## Desarrollo
+### Criterios de un buen test
+Un test útil es seguro, reproducible y relevante para el objetivo. Debe poder repetirse en las mismas condiciones y no depender del evaluador. Un test que produce dolor o riesgo no aporta información suficiente para justificarlo.
+
+### Movilidad
+- Sentadilla profunda con brazos arriba: observa tobillo, rodilla, cadera y columna.
+- Elevación activa de brazos contra pared: detecta falta de rotación escapular.
+- Rotación interna y externa de cadera: útil antes de sentadilla y peso muerto.
+- Dorsiflexión de tobillo contra pared: mide el rango necesario para sentadilla.
+
+Estos tests son cribados, no diagnósticos. Si hay dolor, se deriva.
+
+### Fuerza
+- 5RM o 10RM en un ejercicio principal, con estimación de 1RM.
+- Flexiones o dominadas en un tiempo o hasta el fallo técnico.
+- Prensión manual con dinamómetro, si se dispone.
+- Sentarse y levantarse de una silla en 30 segundos.
+
+La fuerza se compara consigo misma a lo largo del tiempo, no con tablas absolutas.
+
+### Capacidad aeróbica
+Un test de caminata de seis minutos o una prueba submáxima en bicicleta pueden dar una idea general. No sustituyen una prueba médica cuando hay síntomas o factores de riesgo.
+
+### Interpretación
+Un resultado bajo no es una etiqueta. Es una información para elegir la variante, la carga y la progresión. Si el tobillo no alcanza el rango, se eleva el talón o se trabaja movilidad. Si la fuerza de prensión es baja, se ajusta el agarre y se progresa.
+
+## Ejemplo práctico
+Una alumna quiere empezar peso muerto. En el test de bisagra pierde la columna neutra a mitad de recorrido. Se elige peso muerto desde bloques, se trabaja movilidad de isquiosurales y se progresa el rango durante cuatro semanas. Al repetir el test, completa el recorrido con control. No se cambió el objetivo: se cambió el punto de partida.
+
+## Cierre
+- Un buen test es seguro, reproducible y relevante.
+- Los tests de movilidad son cribados, no diagnósticos.
+- La fuerza se compara con uno mismo.
+- El resultado orienta la variante y la carga.
+- Ante dolor, se deriva.
+@@FIN
+@@LECCION
+modulo: 7
+tema: 3
+orden: 1
+titulo: Seguimiento semanal y banderas rojas
+duracion: 45
+objetivos: Diseñar un seguimiento semanal simple | Distinguir una variación normal de una señal de alarma | Decidir cuándo ajustar la carga y cuándo derivar
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás llevar un seguimiento semanal que informe decisiones y reconocer las señales que obligan a detener el plan y derivar.
+
+## Desarrollo
+### Qué seguir cada semana
+No hace falta medir todo. Con cuatro datos basta para empezar: sesiones completadas, calidad del sueño, molestias y una medida de rendimiento. Si el objetivo es composición corporal, se añade peso o perímetro con protocolo.
+
+El seguimiento debe tomar menos de cinco minutos. Si es pesado, se abandona.
+
+### Medidas de proceso y de resultado
+Las medidas de proceso son las que dependen del alumno: asistencia, pasos, sueño, adherencia. Las de resultado son las que dependen de la adaptación: carga, repeticiones, perímetros. Las primeras explican a las segundas. Si el resultado no cambia pero el proceso tampoco, el problema no es el programa.
+
+### Variación normal
+El peso puede variar uno o dos kilos en un día por hidratación, comida y sueño. Una sesión mala no es un estancamiento. Se decide con tendencias de dos a cuatro semanas, no con un día.
+
+### Banderas rojas
+- Dolor torácico, desmayo o mareo intenso durante el esfuerzo.
+- Dolor articular que aumenta y no mejora con el descanso.
+- Pérdida de peso no intencional.
+- Insomnio persistente o fatiga que no mejora.
+- Cambios en el ciclo menstrual sin explicación.
+- Lesión repetida en el mismo punto.
+
+Ante cualquiera de estas señales, se suspende la progresión y se deriva a un profesional de la salud.
+
+### Ajustar sin dramatizar
+Si el alumno durmió mal, se mantiene la carga. Si la molestia es leve y localizada, se cambia la variante. Si el dolor persiste, se deriva. La respuesta debe ser proporcional a la señal.
+
+## Ejemplo práctico
+Un alumno reporta tres semanas de sueño de cinco horas, entrenamientos completados al 60 % y una molestia en el hombro que aumenta con el press. No es un problema de programación: es una señal de sobrecarga y falta de recuperación. Se reduce el volumen, se cambia el press por una variante sin dolor y se recomienda consultar. El plan se retoma cuando el contexto mejora.
+
+## Cierre
+- Cuatro datos semanales son suficientes para empezar.
+- Proceso y resultado se interpretan juntos.
+- Decide con tendencias, no con un día.
+- Las banderas rojas se derivan, no se entrenan.
+- Ajusta de forma proporcional a la señal.
+@@FIN

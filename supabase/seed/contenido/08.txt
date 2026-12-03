@@ -1,0 +1,209 @@
+@@MODULO 8
+@@LECCION
+modulo: 8
+tema: 1
+orden: 1
+titulo: Balance energético y disponibilidad energética
+duracion: 60
+objetivos: Explicar el balance energético y sus límites | Calcular un déficit o superávit moderado | Reconocer los riesgos de una disponibilidad energética baja
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar cómo el balance energético influye en el peso corporal y por qué la velocidad del cambio importa tanto como la dirección.
+
+## Desarrollo
+### Qué es el balance energético
+El balance energético es la diferencia entre la energía que se consume y la que se gasta. Si el ingreso supera al gasto, el peso tiende a subir. Si ocurre lo contrario, tiende a bajar. Es un principio útil, pero no una calculadora exacta: el gasto cambia con la actividad, la masa corporal y la adaptación.
+
+### Déficit y superávit
+Para perder grasa se busca un déficit moderado, del orden de 300 a 500 kcal diarias para muchas personas. Para ganar masa muscular se busca un superávit pequeño, de 200 a 300 kcal. Cambios más agresivos aceleran la pérdida de peso, pero también la pérdida de masa magra, el hambre y la fatiga.
+
+Una referencia práctica es perder entre 0,5 % y 1 % del peso corporal por semana. Por encima de ese ritmo, el riesgo de perder músculo aumenta.
+
+### Disponibilidad energética
+La disponibilidad energética es la energía que queda para las funciones del cuerpo después de descontar el gasto del entrenamiento. Cuando es muy baja durante mucho tiempo, aparecen señales como fatiga persistente, pérdida de rendimiento, alteraciones del sueño y cambios hormonales. En deportistas, una disponibilidad baja sostenida es un problema de salud, no una estrategia.
+
+### Por qué el entrenador no prescribe dietas
+El entrenador puede educar sobre principios, ayudar a organizar comidas y detectar señales de riesgo. No puede prescribir una dieta clínica ni tratar un trastorno de la conducta alimentaria. Ese trabajo corresponde a un nutricionista o a un médico.
+
+### Medir sin obsesionarse
+El peso diario fluctúa. Se compara el promedio semanal y se ajusta cada dos o tres semanas. Si el alumno se pesa a diario y se angustia, se reduce la frecuencia.
+
+## Ejemplo práctico
+Una alumna quiere perder grasa para una competencia. Pesa 62 kg y entrena cuatro días. Se plantea un déficit de 350 kcal y una pérdida objetivo de 0,4 kg por semana. A las tres semanas baja 1,2 kg y mantiene fuerza. Se continúa. Si hubiera bajado 2 kg por semana con caída de fuerza, se habría reducido el déficit. El ritmo es parte del plan.
+
+## Cierre
+- El balance energético explica la dirección del cambio de peso.
+- El ritmo moderado protege la masa muscular.
+- La disponibilidad energética baja sostenida es un riesgo.
+- El entrenador educa y deriva; no prescribe dietas clínicas.
+- Decide con promedios, no con el peso de un día.
+@@FIN
+@@LECCION
+modulo: 8
+tema: 2
+orden: 1
+titulo: Macronutrientes: proteína, carbohidratos, grasas
+duracion: 90
+objetivos: Explicar la función de cada macronutriente | Aplicar rangos de referencia sin convertirlos en dogmas | Ajustar la distribución según objetivo y contexto
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar qué aporta cada macronutriente y usar rangos de referencia razonables para orientar, sin reemplazar el trabajo de un nutricionista.
+
+## Desarrollo
+### Proteína
+La proteína aporta aminoácidos para construir y reparar tejido. Para personas que entrenan fuerza, la evidencia apunta a un beneficio que se estabiliza alrededor de 1,6 g por kilogramo de peso corporal al día. Un meta-análisis de Morton y colaboradores (British Journal of Sports Medicine, 2018) encontró ese punto de estabilización. En déficit calórico, algunos autores recomiendan hasta 2,2 g/kg para preservar masa magra.
+
+La distribución importa menos que el total, pero repartir en tres o cuatro comidas con 25 a 40 g de proteína cada una es una práctica razonable.
+
+### Carbohidratos
+Los carbohidratos son la fuente principal de energía para el entrenamiento intenso. Se almacenan como glucógeno en músculo e hígado. Una persona que entrena fuerza tres o cuatro veces por semana puede cubrir sus necesidades con 3 a 5 g/kg al día. Volúmenes altos o dobles sesiones requieren más.
+
+No son obligatorios en una dieta, pero reducir mucho su ingesta en un atleta que entrena intenso suele empeorar el rendimiento.
+
+### Grasas
+Las grasas participan en la producción hormonal, en la absorción de vitaminas liposolubles y en la estructura celular. Un rango de 0,5 a 1 g/kg al día es una referencia habitual. Bajar demasiado durante mucho tiempo puede afectar la salud y el rendimiento.
+
+### Fibra y micronutrientes
+La fibra favorece la saciedad y la salud digestiva. Verduras, frutas, legumbres y cereales integrales aportan vitaminas y minerales. Ningún macronutriente sustituye una dieta variada.
+
+### Cómo orientar sin prescribir
+El entrenador puede ayudar a construir un plato equilibrado, revisar el total de proteína y detectar déficits evidentes. No calcula dietas clínicas ni ajusta insulina o patologías.
+
+## Ejemplo práctico
+Un alumno de 80 kg entrena cuatro días y quiere ganar masa muscular. Su ingesta actual ronda 90 g de proteína. Se le orienta hacia 130 a 160 g al día, repartidos en cuatro comidas, y se mantienen carbohidratos suficientes para entrenar. No se cambia todo de golpe: se añade proteína en el desayuno y en la merienda. En ocho semanas gana 1,5 kg y mejora la recuperación.
+
+## Cierre
+- La proteína se estabiliza alrededor de 1,6 g/kg al día.
+- Los carbohidratos sostienen el entrenamiento intenso.
+- Las grasas no deben bajar demasiado de forma sostenida.
+- La fibra y los micronutrientes vienen de una dieta variada.
+- Orienta con rangos; no prescribas dietas clínicas.
+@@FIN
+@@LECCION
+modulo: 8
+tema: 3
+orden: 1
+titulo: Hidratación, sueño y suplementos con evidencia
+duracion: 90
+objetivos: Evaluar el estado de hidratación con signos simples | Explicar la relación entre sueño y recuperación | Distinguir suplementos con evidencia de promesas comerciales
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás dar pautas básicas de hidratación y sueño, y evaluar un suplemento con criterios científicos antes de recomendarlo.
+
+## Desarrollo
+### Hidratación
+El agua representa una parte importante del peso corporal y participa en la temperatura, el transporte de nutrientes y el rendimiento. Una pérdida de líquido del 2 % del peso puede afectar el rendimiento y la percepción de esfuerzo.
+
+Signos simples para orientar: sed, color de la orina y cambios de peso antes y después de entrenar. Una orina muy oscura y una pérdida de más del 2 % del peso en una sesión sugieren reponer líquidos. No hace falta beber en exceso: el exceso también es peligroso.
+
+### Sueño
+Dormir entre 7 y 9 horas se asocia con mejor recuperación, regulación del apetito y rendimiento. La restricción crónica de sueño afecta la fuerza, la motivación y la sensibilidad a la insulina. El entrenador no trata el insomnio: puede dar pautas de higiene del sueño y derivar si persiste.
+
+### Suplementos con evidencia
+- Creatina monohidrato: 3 a 5 g al día, con evidencia sólida para fuerza y masa muscular.
+- Cafeína: 3 a 6 mg/kg antes del ejercicio, con evidencia para rendimiento y percepción de esfuerzo.
+- Proteína en polvo: útil cuando la dieta no cubre el total.
+- Beta-alanina: 3,2 a 6,4 g al día durante varias semanas, para esfuerzos de uno a cuatro minutos.
+
+Ninguno sustituye una dieta suficiente ni compensa falta de sueño.
+
+### Suplementos sin evidencia suficiente
+Los productos "quema grasa", los aminoácidos ramificados aislados y muchas mezclas propietarias no tienen respaldo consistente. Si una etiqueta promete resultados rápidos y no declara dosis, conviene desconfiar.
+
+### Cómo evaluar
+Antes de recomendar, revisa si hay estudios en personas similares, si la dosis es la del estudio y si el producto tiene certificación de análisis por lote. La evidencia no es una opinión de una tienda.
+
+## Ejemplo práctico
+Un alumno quiere "más energía" y compra un preentreno con una mezcla propietaria. La etiqueta no declara dosis y contiene estimulantes sin especificar. Se le propone cafeína sola, con dosis conocida, y una revisión del sueño. En dos semanas mejora la sesión y gasta menos. No era falta de suplemento: era falta de descanso y de una dosis clara.
+
+## Cierre
+- La hidratación se evalúa con sed, orina y cambios de peso.
+- Dormir 7 a 9 horas es parte de la recuperación.
+- Creatina, cafeína, proteína y beta-alanina tienen evidencia en contextos concretos.
+- Las mezclas propietarias suelen ocultar dosis.
+- Un suplemento no compensa una dieta o un sueño insuficientes.
+@@FIN
+@@LECCION
+modulo: 8
+tema: 4
+orden: 1
+titulo: Suplementación responsable: checklist y antidopaje
+duracion: 90
+objetivos: Aplicar una lista de verificación antes de recomendar un suplemento | Explicar el riesgo de contaminación y las certificaciones | Reconocer la responsabilidad del atleta frente al dopaje
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás revisar un suplemento con una lista de verificación y explicar por qué la certificación por lote importa en un deporte con controles.
+
+## Desarrollo
+### Lista de verificación
+1. ¿Qué problema concreto pretende resolver?
+2. ¿Existe evidencia en personas similares?
+3. ¿La dosis coincide con la estudiada?
+4. ¿El producto declara todos los ingredientes?
+5. ¿Tiene certificación de análisis por lote?
+6. ¿Está permitido en la lista de prohibiciones vigente?
+7. ¿El costo es proporcional al beneficio esperado?
+
+Si alguna respuesta es "no sé", no se recomienda.
+
+### Contaminación
+Los suplementos no están regulados igual que los medicamentos en todos los países. Un producto puede contener sustancias no declaradas, ya sea por contaminación de la cadena de producción o por fraude. En un deporte con controles, eso puede producir un positivo involuntario.
+
+Las certificaciones como Informed Sport, NSF Certified for Sport o Cologne List analizan lotes y reducen el riesgo, aunque no lo eliminan por completo.
+
+### Lista de prohibiciones
+La Agencia Mundial Antidopaje publica cada año la lista de sustancias y métodos prohibidos. La lista cambia y aplica en competencia y fuera de ella. Antes de recomendar cualquier producto, se consulta la versión vigente.
+
+### Responsabilidad del atleta
+El atleta es responsable de lo que entra a su cuerpo. "No lo sabía" no anula un positivo. El entrenador debe enseñar a verificar y a conservar los envases y certificados.
+
+### Lo que el entrenador no hace
+No recomienda sustancias prohibidas, no sugiere protocolos para ocultar su uso y no interpreta resultados de laboratorio. Si sospecha un problema de salud o de dopaje, deriva a la organización o a un profesional.
+
+## Ejemplo práctico
+Un alumno compra creatina de una marca sin certificación porque es más barata. Se revisa la etiqueta: no declara análisis por lote ni fabricante. Se le explica el riesgo y se elige una presentación con certificación. La creatina es la misma sustancia, pero el riesgo de contaminación no es el mismo. La decisión no fue "no tomar nada", fue reducir una incertidumbre evitable.
+
+## Cierre
+- Usa una lista de verificación antes de recomendar.
+- La contaminación es un riesgo real y puede causar un positivo.
+- Las certificaciones reducen el riesgo, no lo eliminan.
+- La lista de prohibiciones se consulta cada año.
+- El atleta es responsable de lo que consume.
+@@FIN
+@@LECCION
+modulo: 8
+tema: 5
+orden: 1
+titulo: Alimentación en preparación competitiva y alcance profesional
+duracion: 60
+objetivos: Describir los principios de una preparación con déficit moderado | Explicar los riesgos de las prácticas agresivas | Delimitar el alcance del entrenador en nutrición
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar cómo se organiza la alimentación en una preparación natural y por qué el entrenador debe trabajar junto a un nutricionista.
+
+## Desarrollo
+### El objetivo de la preparación
+En una preparación para competir se busca reducir grasa corporal y conservar la mayor cantidad posible de masa muscular. Eso exige un déficit moderado, proteína suficiente, entrenamiento de fuerza y un seguimiento cercano. La velocidad importa: perder muy rápido suele costar músculo y rendimiento.
+
+### Déficit y proteína
+Un déficit de 300 a 500 kcal al día es un punto de partida habitual. La proteína suele subir a 1,8 a 2,2 g/kg en déficit para proteger la masa magra. Los carbohidratos se ajustan según el entrenamiento y la energía disponible. Las grasas se mantienen en un mínimo razonable.
+
+### Riesgos de las prácticas agresivas
+Las dietas muy bajas en calorías, los ayunos prolongados sin supervisión, el uso de diuréticos y las "semanas de carga" extremas pueden causar deshidratación, pérdida de masa magra, alteraciones hormonales y problemas cardíacos. El entrenador no las recomienda ni las supervisa.
+
+### El alcance del entrenador
+El entrenador puede ayudar a organizar horarios de comida, revisar que la proteína esté cubierta y detectar señales de riesgo. No prescribe dietas clínicas, no ajusta medicación y no trata trastornos alimentarios. En competencia, el trabajo se coordina con un nutricionista y, si hay síntomas, con un médico.
+
+### Señales de alarma
+Obsesión con el peso, atracones, aislamiento social, pérdida de la menstruación, insomnio, caída del rendimiento y miedo intenso a comer son señales que requieren derivación inmediata.
+
+## Ejemplo práctico
+Una competidora quiere bajar 6 kg en seis semanas. El ritmo sería de 1 kg por semana, agresivo para su peso. Se propone un plan de diez semanas con déficit moderado, proteína alta y controles de fuerza cada dos semanas. Si la fuerza cae o aparecen señales de alarma, se detiene la preparación. El objetivo no es llegar a la fecha a cualquier costo: es llegar en condiciones de competir.
+
+## Cierre
+- La preparación busca perder grasa y conservar músculo.
+- El déficit moderado y la proteína alta son la base.
+- Las prácticas agresivas tienen riesgos serios.
+- El entrenador educa y deriva; no prescribe dietas clínicas.
+- Las señales de alarma detienen el plan.
+@@FIN

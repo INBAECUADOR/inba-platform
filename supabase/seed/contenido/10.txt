@@ -1,0 +1,170 @@
+@@MODULO 10
+@@LECCION
+modulo: 10
+tema: 1
+orden: 1
+titulo: Qué es un suplemento y sus límites
+duracion: 45
+objetivos: Definir qué es un suplemento dietético | Explicar por qué no sustituye una dieta | Reconocer las categorías de productos y sus riesgos
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás definir qué es un suplemento, qué lugar ocupa en la alimentación y por qué la mayoría de productos no son necesarios.
+
+## Desarrollo
+### Definición
+Un suplemento dietético es un producto que se consume además de la dieta para aportar nutrientes, hierbas, aminoácidos u otras sustancias. No es un medicamento y no está regulado igual en todos los países. Esa diferencia es importante: la aprobación para la venta no garantiza eficacia ni pureza.
+
+### Qué puede aportar
+Un suplemento puede cubrir un déficit concreto: proteína cuando no se alcanza el total, creatina para fuerza, cafeína para rendimiento, vitamina D en caso de déficit diagnosticado. También puede ser útil cuando hay una necesidad clínica, siempre con indicación profesional.
+
+### Qué no puede hacer
+No compensa una dieta insuficiente, no sustituye el sueño, no reemplaza el entrenamiento y no convierte a nadie en atleta. La mayoría de las mejoras en composición corporal vienen de la dieta, el entrenamiento y el descanso.
+
+### Categorías y riesgos
+- Proteína en polvo: alimento procesado, útil por comodidad.
+- Creatina: suplemento con evidencia sólida.
+- Estimulantes: riesgo de dosis altas y de interacción con medicamentos.
+- Mezclas propietarias: dosis ocultas y difícil evaluación.
+- Productos "naturales": no significa inocuos ni libres de contaminación.
+
+### El riesgo regulatorio
+En algunos mercados, un producto puede contener sustancias no declaradas o dosis distintas a las de la etiqueta. En deporte con controles, eso puede producir un positivo. La certificación por lote reduce el riesgo, pero no lo elimina.
+
+## Ejemplo práctico
+Un alumno gasta cada mes en tres productos: un quemador, un aminoácido y un multivitamínico. Su dieta cubre vitaminas, entrena cuatro días y duerme seis horas. Se revisa el gasto y se propone priorizar comida, sueño y una creatina certificada. En dos meses gasta menos y rinde mejor. El cambio no fue añadir algo nuevo: fue quitar lo que no aportaba.
+
+## Cierre
+- Un suplemento complementa la dieta, no la reemplaza.
+- No es un medicamento ni garantiza eficacia.
+- La mayoría de productos no son necesarios.
+- Las mezclas propietarias ocultan dosis.
+- La certificación reduce el riesgo de contaminación.
+@@FIN
+@@LECCION
+modulo: 10
+tema: 2
+orden: 1
+titulo: Evaluación crítica: cinco preguntas y creatina
+duracion: 60
+objetivos: Aplicar cinco preguntas a cualquier suplemento | Explicar la evidencia de la creatina monohidrato | Detectar promesas comerciales sin respaldo
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás evaluar un suplemento con cinco preguntas y explicar por qué la creatina monohidrato es uno de los pocos con evidencia consistente.
+
+## Desarrollo
+### Las cinco preguntas
+1. ¿Qué efecto concreto promete y en cuánto tiempo?
+2. ¿Hay estudios en personas como el alumno?
+3. ¿La dosis del estudio coincide con la del producto?
+4. ¿Están declarados todos los ingredientes y sus cantidades?
+5. ¿Tiene certificación de análisis por lote?
+
+Si la respuesta a alguna es vaga, el producto no pasa el filtro.
+
+### Creatina monohidrato
+La creatina aumenta las reservas de fosfocreatina y puede mejorar la fuerza y la masa muscular cuando se combina con entrenamiento. La dosis habitual es de 3 a 5 g al día. No requiere fase de carga, aunque una carga rápida puede saturar antes. Es uno de los suplementos con más estudios y con un perfil de seguridad razonable en personas sanas.
+
+No es un esteroide, no "daña los riñones" en personas sanas y no es necesario ciclarla. En personas con enfermedad renal, la indicación debe venir de un médico.
+
+### Promesas que deben alertar
+- "Resultados en una semana sin cambiar la dieta".
+- "Quema grasa mientras duermes".
+- "Aumenta la testosterona de forma natural" sin datos.
+- "Sin efectos secundarios" en un producto con estimulantes.
+- Testimonios sin método ni medición.
+
+### Cómo leer una etiqueta
+Busca la cantidad por porción, el número de porciones, la forma química y la certificación. Una etiqueta que no declara dosis no permite evaluar nada.
+
+## Ejemplo práctico
+Un alumno quiere "definir" y compra un producto con 12 ingredientes y una mezcla de 3 g. La etiqueta no dice cuánto hay de cada uno. Se descarta. Se mantiene la creatina certificada y se ajusta la dieta. En ocho semanas baja grasa y mantiene fuerza. El producto no era la solución; el déficit y el entrenamiento sí.
+
+## Cierre
+- Cinco preguntas filtran la mayoría de productos.
+- La creatina monohidrato tiene evidencia y dosis clara.
+- No es un esteroide ni requiere ciclo en personas sanas.
+- Las promesas rápidas y las mezclas ocultas son señales de alerta.
+- Si no hay dosis, no hay evaluación posible.
+@@FIN
+@@LECCION
+modulo: 10
+tema: 3
+orden: 1
+titulo: Normas antidopaje: WADA y asociaciones
+duracion: 60
+objetivos: Explicar qué es la lista de prohibiciones y cómo se actualiza | Describir el concepto de responsabilidad estricta | Reconocer el papel de la organización deportiva
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar el marco antidopaje, qué se considera prohibido y por qué el atleta responde por lo que consume.
+
+## Desarrollo
+### La lista de prohibiciones
+La Agencia Mundial Antidopaje publica una lista de sustancias y métodos prohibidos que se revisa cada año. Incluye estimulantes, hormonas, moduladores, diuréticos, manipulaciones de sangre y métodos que alteran el resultado de un control. La lista aplica en competencia y, en muchos casos, también fuera de ella.
+
+### Responsabilidad estricta
+El principio de responsabilidad estricta significa que el atleta es responsable de cualquier sustancia encontrada en su muestra, haya sido intencional o no. Por eso la verificación de suplementos y medicamentos es parte del trabajo profesional.
+
+### Autorizaciones terapéuticas
+Un atleta con una condición médica puede solicitar una autorización de uso terapéutico para un medicamento prohibido. Ese proceso lo gestiona el atleta con su médico y la organización; no es una decisión del entrenador.
+
+### El papel de la organización
+Cada federación establece sus reglas de elegibilidad, controles y sanciones. El entrenador debe conocer el reglamento de la organización para la que compite su atleta y consultar las actualizaciones.
+
+### Lo que no se debe hacer
+No se recomiendan sustancias prohibidas, no se sugieren métodos para ocultarlas y no se interpretan resultados de laboratorio. Si hay una duda, se consulta a la organización o a un profesional.
+
+## Ejemplo práctico
+Un alumno toma un medicamento para una condición diagnosticada y no sabe si está prohibido. El entrenador no decide: le pide consultar con su médico y con la organización, y revisar la lista vigente. Mientras tanto, se suspende la competición si el medicamento está en la lista y no hay autorización. La decisión correcta es la que protege al atleta y respeta el reglamento.
+
+## Cierre
+- La lista de prohibiciones se actualiza cada año.
+- La responsabilidad estricta recae en el atleta.
+- Las autorizaciones terapéuticas se gestionan con médico y organización.
+- Cada federación aplica sus reglas y sanciones.
+- Ante la duda, se consulta antes de competir.
+@@FIN
+@@LECCION
+modulo: 10
+tema: 4
+orden: 1
+titulo: Integridad deportiva y rol del entrenador
+duracion: 45
+objetivos: Definir integridad deportiva en el contexto del culturismo natural | Identificar conflictos de interés y presiones del entorno | Aplicar criterios éticos en la recomendación de productos
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar qué significa integridad deportiva y cómo actuar cuando la presión comercial choca con el reglamento y la salud del atleta.
+
+## Desarrollo
+### Qué es la integridad deportiva
+La integridad deportiva es el compromiso con reglas claras, competencia justa y respeto por la salud. En el culturismo natural incluye no recomendar sustancias prohibidas, no promover atajos y no vender resultados que no se pueden sostener.
+
+### Presiones frecuentes
+- Un patrocinador que pide promocionar un producto sin evidencia.
+- Un alumno que quiere "acelerar" y pregunta por sustancias.
+- Un gimnasio que compite con promesas de transformación rápida.
+- Redes sociales que premian el físico por encima del proceso.
+
+El entrenador no está fuera de esas presiones, pero sí puede decidir cómo responde.
+
+### Criterios de actuación
+- Si un producto no tiene evidencia, no se recomienda aunque lo pague un patrocinador.
+- Si un alumno pide sustancias prohibidas, se explica el riesgo y se deriva.
+- Si una promesa comercial es falsa, no se repite.
+- Si hay conflicto de interés, se declara.
+
+### Consecuencias de no cuidar la integridad
+Un positivo daña al atleta, al entrenador y a la organización. Una promesa incumplida daña la confianza. La reputación se construye con decisiones pequeñas y repetidas.
+
+### El ejemplo como método
+El entrenador enseña más con lo que hace que con lo que dice. Si predica el descanso y duerme cuatro horas, el mensaje pierde fuerza. La coherencia es parte del currículo.
+
+## Ejemplo práctico
+Una marca ofrece pagar a un entrenador por recomendar un "quemador" sin estudios. El entrenador declina la colaboración y explica a sus alumnos por qué. Pierde un ingreso puntual, pero conserva la confianza y evita un conflicto con su propio discurso. La decisión se registra en su código de conducta personal.
+
+## Cierre
+- La integridad une reglas, salud y competencia justa.
+- Las presiones comerciales existen y deben nombrarse.
+- No se recomienda lo que no tiene evidencia, aunque haya pago.
+- Los conflictos de interés se declaran.
+- La coherencia del entrenador es parte de la enseñanza.
+@@FIN

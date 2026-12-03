@@ -1,0 +1,160 @@
+@@MODULO 3
+@@LECCION
+modulo: 3
+tema: 1
+orden: 1
+titulo: Contracción muscular
+duracion: 60
+objetivos: Describir la secuencia de la contracción muscular | Explicar el papel del calcio, la actina, la miosina y el ATP | Relacionar el reclutamiento de unidades motoras con la producción de fuerza
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás describir cómo se produce una contracción muscular y por qué el sistema nervioso, y no solo el músculo, determina cuánta fuerza se genera.
+
+## Desarrollo
+### De la señal nerviosa al músculo
+El movimiento comienza en el sistema nervioso. Una motoneurona alfa conduce un impulso hasta las fibras que inerva. Ese conjunto, neurona y fibras, es una unidad motora. Cuando el impulso llega, se libera acetilcolina en la unión neuromuscular y se genera un potencial de acción en la fibra.
+
+### El papel del calcio
+El potencial de acción se propaga por la membrana y llega al retículo sarcoplásmico, donde se almacena calcio. El calcio se libera y se une a la troponina, lo que desplaza la tropomiosina y deja libres los sitios de unión de la actina. Sin calcio, la miosina no puede unirse y el músculo permanece relajado.
+
+### Puentes cruzados
+Con los sitios libres, las cabezas de miosina se unen a la actina y forman puentes cruzados. Cada puente gira y arrastra el filamento de actina hacia el centro del sarcómero. El sarcómero se acorta y el músculo genera tensión. Para que el ciclo continúe se necesita ATP: sin energía, los puentes quedan unidos y el músculo no puede relajarse.
+
+### Reclutamiento
+El sistema nervioso aumenta la fuerza de dos maneras: reclutando más unidades motoras y aumentando la frecuencia de descarga. Las unidades motoras se reclutan de menor a mayor tamaño. Por eso, para trabajar fibras de mayor umbral hace falta un esfuerzo considerable, no solo muchas repeticiones.
+
+### Tipos de fibras
+Las fibras tipo I son más resistentes a la fatiga y adecuadas para esfuerzos sostenidos. Las tipo II producen más fuerza y se fatigan antes. La proporción varía entre personas, pero el entrenamiento modifica la capacidad de cada fibra y la coordinación nerviosa.
+
+## Ejemplo práctico
+Un alumno hace curl con 10 kg y siente que "no le trabaja" el bíceps. El peso no es el problema principal: hace 20 repeticiones rápidas sin llegar cerca del esfuerzo necesario para reclutar fibras de mayor umbral. Se reduce el peso a 12 kg, se controla la bajada y se trabaja en un rango de 8 a 12 repeticiones con una o dos en reserva. La sensación cambia porque cambió el reclutamiento y la tensión, no porque apareciera un músculo nuevo.
+
+## Cierre
+- La unidad motora es la neurona y las fibras que inerva.
+- El calcio permite la unión de actina y miosina.
+- El ATP es necesario para el ciclo y para relajarse.
+- Más fuerza requiere más reclutamiento o más frecuencia.
+- El esfuerzo determina qué fibras participan.
+@@FIN
+@@LECCION
+modulo: 3
+tema: 2
+orden: 1
+titulo: Sistemas energéticos
+duracion: 60
+objetivos: Describir los tres sistemas energéticos y su predominio según la duración | Explicar por qué se activan de forma simultánea | Aplicar el concepto al diseño de series y descansos
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar cómo el organismo obtiene energía para entrenar y usar ese conocimiento para ajustar duración de series y descansos.
+
+## Desarrollo
+### ATP, la moneda común
+Todo movimiento consume ATP. El cuerpo tiene una cantidad pequeña almacenada y debe regenerarla de forma continua. Los tres sistemas energéticos no son compartimentos separados: funcionan al mismo tiempo y uno predomina según la intensidad y la duración del esfuerzo.
+
+### Sistema de fosfágenos
+Es el más rápido y el que menos dura. Utiliza ATP almacenado y fosfocreatina para regenerarlo. Predomina en esfuerzos muy breves y explosivos, como una repetición pesada o un salto. Se recupera en gran parte en uno a tres minutos de descanso.
+
+### Glucólisis
+La glucólisis degrada glucosa y produce ATP sin necesidad de oxígeno. Predomina en esfuerzos intensos de aproximadamente diez segundos a dos minutos, como una serie de 10 a 15 repeticiones o un sprint corto. Genera subproductos que contribuyen a la acidez y a la fatiga local.
+
+### Sistema oxidativo
+El sistema oxidativo utiliza oxígeno para degradar carbohidratos y grasas. Produce ATP más lentamente, pero puede sostener el esfuerzo durante mucho tiempo. Predomina en caminatas, trote suave y series largas con descansos cortos.
+
+### Cómo se combinan
+En una serie de sentadilla de 30 segundos, el sistema de fosfágenos aporta al inicio, la glucólisis toma el relevo y el sistema oxidativo participa en la recuperación entre series. El entrenamiento de fuerza no es "anaeróbico puro": el metabolismo aeróbico también sostiene la recuperación.
+
+### Implicación práctica
+Series muy cortas y pesadas dependen de fosfágenos y necesitan descansos más largos. Series de 10 a 15 repeticiones con descansos cortos acumulan metabolitos y generan más estrés local. Ninguno es mejor por sí solo: se elige según el objetivo.
+
+## Ejemplo práctico
+Un alumno quiere mejorar su press de banca y hace series de 15 repeticiones con 40 segundos de descanso. Se cansa mucho y la carga no sube. Para fuerza, se cambia a series de 4 a 6 repeticiones con 2 a 3 minutos de descanso, que permiten recuperar fosfágenos y mantener calidad. Para hipertrofia, se mantiene un rango medio con descansos de 1 a 2 minutos. El sistema energético no cambió, cambió la forma de dosificar el esfuerzo.
+
+## Cierre
+- Los tres sistemas funcionan a la vez y uno predomina.
+- Fosfágenos: esfuerzos muy breves y potentes.
+- Glucólisis: esfuerzos intensos de decenas de segundos a dos minutos.
+- Oxidativo: esfuerzos prolongados y recuperación.
+- La duración y el descanso deben corresponder al objetivo.
+@@FIN
+@@LECCION
+modulo: 3
+tema: 3
+orden: 1
+titulo: Hipertrofia y mecanotransducción
+duracion: 90
+objetivos: Explicar qué estímulos se asocian a la hipertrofia | Describir la mecanotransducción y el papel de la tensión mecánica | Diferenciar hipertrofia de fuerza y de daño muscular
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar por qué el músculo crece y qué papel tienen la tensión mecánica, el estrés metabólico y la recuperación. También podrás evitar la idea de que "más dolor significa más crecimiento".
+
+## Desarrollo
+### Qué es la hipertrofia
+La hipertrofia es el aumento del tamaño de la fibra muscular. Ocurre por un aumento de proteínas contráctiles y, con el tiempo, por la incorporación de nuevos núcleos que permiten sostener un volumen mayor de citoplasma. No es lo mismo que fuerza: la fuerza también mejora por coordinación nerviosa y por técnica.
+
+### Tensión mecánica
+El estímulo principal es la tensión mecánica. Las fibras detectan la deformación y la transmiten al interior celular mediante proteínas de la membrana y del citoesqueleto. Ese proceso se llama mecanotransducción. La señal activa rutas como mTOR, que promueven la síntesis de proteínas.
+
+La tensión depende de la carga, del número de fibras reclutadas y del tiempo bajo tensión. Una serie pesada con pocas repeticiones y una serie moderada cerca del fallo pueden generar tensión suficiente por caminos distintos.
+
+### Estrés metabólico y daño
+El estrés metabólico, asociado a la acumulación de subproductos y a la congestión, también se relaciona con la hipertrofia, aunque su contribución exacta sigue en estudio. El daño muscular no es un requisito: entrenar con dolor intenso y recuperación incompleta puede reducir el volumen total y empeorar el resultado.
+
+### El papel de la recuperación
+La síntesis de proteínas aumenta después del entrenamiento y se mantiene elevada durante horas. Dormir, comer suficiente proteína y respetar el descanso permiten que esa síntesis supere la degradación. Sin recuperación, el estímulo se convierte en fatiga acumulada.
+
+### Hipertrofia frente a fuerza
+Un programa de fuerza prioriza cargas altas y pocas repeticiones. Uno de hipertrofia busca suficiente tensión con volumen tolerable. Ambos se solapan, pero no son idénticos. Un atleta puede volverse más fuerte sin ganar mucho tamaño y viceversa.
+
+## Ejemplo práctico
+Dos alumnos entrenan el mismo grupo dos veces por semana. El primero hace 4 series de 6 repeticiones pesadas; el segundo, 3 series de 12 a 15 cerca del fallo. Ambos ganan masa muscular en 12 semanas, pero el primero mejora más en fuerza máxima y el segundo tolera más volumen. La diferencia no es "mejor o peor": es el estímulo dominante y el objetivo.
+
+## Cierre
+- La hipertrofia es crecimiento de la fibra, no solo del músculo visible.
+- La tensión mecánica es el estímulo principal.
+- El estrés metabólico colabora, pero no es obligatorio.
+- El daño muscular no es la meta.
+- Sin recuperación no hay adaptación.
+@@FIN
+@@LECCION
+modulo: 3
+tema: 4
+orden: 1
+titulo: Fatiga y recuperación
+duracion: 60
+objetivos: Distinguir fatiga central y periférica | Reconocer señales de fatiga acumulada | Aplicar estrategias de recuperación dentro del plan
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar de dónde viene la fatiga, cómo se manifiesta y qué hacer para que no se acumule hasta arruinar el programa.
+
+## Desarrollo
+### Fatiga central y periférica
+La fatiga periférica ocurre en el músculo: se agotan sustratos, se acumulan metabolitos y disminuye la capacidad de generar fuerza. La fatiga central ocurre en el sistema nervioso: baja el reclutamiento, empeora la coordinación y aumenta la percepción de esfuerzo.
+
+En la práctica se mezclan. Después de una serie pesada de sentadilla, las piernas fallan (periférica) y también cuesta concentrarse para la siguiente serie (central).
+
+### Fatiga aguda y acumulada
+La fatiga aguda aparece en una sesión y se resuelve con descanso. La fatiga acumulada se instala durante semanas de entrenamiento intenso sin suficiente recuperación. Se manifiesta como estancamiento, sueño irregular, irritabilidad, frecuencia cardíaca elevada en reposo o pérdida de motivación.
+
+### Qué la produce
+Contribuyen el volumen alto, la intensidad alta, el poco sueño, el estrés laboral, la restricción calórica y la falta de descanso entre sesiones. La carga total no es solo el entrenamiento: es todo lo que el cuerpo tiene que recuperar.
+
+### Estrategias
+- Dormir entre 7 y 9 horas.
+- Alternar semanas de carga y semanas de descarga.
+- Reducir volumen antes que intensidad cuando hay fatiga.
+- Mantener proteína y calorías suficientes.
+- Separar sesiones intensas del mismo grupo.
+- Usar autorregulación: si el rendimiento cae dos sesiones seguidas, ajustar.
+
+### Señales de alarma
+Dolor que no mejora con el descanso, lesiones repetidas, insomnio persistente o pérdida de peso no intencional requieren evaluación profesional. El entrenador ajusta la carga, no diagnostica.
+
+## Ejemplo práctico
+Un alumno lleva seis semanas subiendo volumen de sentadilla. En la quinta semana la carga se estanca, duerme peor y llega cansado a las sesiones. En lugar de añadir una serie más, se programa una semana de descarga con la misma técnica y la mitad del volumen. Al volver, recupera la carga anterior y supera su marca en dos semanas. La descarga no fue perder tiempo: fue permitir la adaptación.
+
+## Cierre
+- La fatiga tiene componentes centrales y periféricos.
+- La fatiga acumulada se detecta por tendencias, no por una sesión.
+- El sueño, la nutrición y la descarga son parte del plan.
+- Ante señales de alarma, se deriva a un profesional de la salud.
+@@FIN

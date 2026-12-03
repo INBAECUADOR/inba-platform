@@ -1,0 +1,172 @@
+@@MODULO 12
+@@LECCION
+modulo: 12
+tema: 1
+orden: 1
+titulo: Comunicación efectiva con el atleta
+duracion: 60
+objetivos: Aplicar escucha activa en una entrevista de entrenamiento | Dar retroalimentación clara y específica | Detectar cuándo la comunicación requiere derivación
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás conducir una conversación de entrenamiento con escucha activa, dar retroalimentación útil y reconocer los límites de tu rol.
+
+## Desarrollo
+### Escucha activa
+Escuchar no es esperar el turno para hablar. Es parafrasear lo que el alumno dijo, hacer preguntas abiertas y verificar que entendiste. "Entonces, lo que más te frustra es no poder entrenar los viernes, ¿es así?" evita muchos malentendidos.
+
+### Preguntas abiertas
+Las preguntas cerradas sirven para confirmar. Las abiertas sirven para explorar. "¿Cómo te sentiste esta semana?" produce más información que "¿todo bien?". "¿Qué te impidió completar la sesión?" produce más que "¿fallaste?".
+
+### Retroalimentación específica
+Una devolución útil describe lo observado, el efecto y la corrección. "Cuando bajas la barra, los codos se abren y el hombro se adelanta; prueba acercar el agarre dos centímetros" es más útil que "hazlo mejor".
+
+La retroalimentación debe llegar en el momento y en cantidad manejable. Tres correcciones a la vez abruman.
+
+### Comunicación de resultados
+Los resultados se explican con datos y sin promesas. "En cuatro semanas subiste 5 kg en sentadilla y mantuviste el peso" es verificable. "Vas a transformar tu cuerpo" no lo es.
+
+### Cuándo derivar
+Si el alumno habla de angustia intensa, atracones, obsesión con el peso o síntomas depresivos, el entrenador escucha y deriva. No diagnostica ni trata.
+
+## Ejemplo práctico
+Una alumna dice que "no puede" con el plan. En lugar de insistir, el entrenador pregunta qué parte le cuesta. Descubre que las sesiones de 90 minutos chocan con el cuidado de un familiar. Se rediseña el plan en sesiones de 45 minutos y mejora la adherencia. El problema no era falta de disciplina: era un plan que no escuchaba su contexto.
+
+## Cierre
+- Escucha activa es parafrasear y verificar.
+- Las preguntas abiertas producen información útil.
+- La retroalimentación describe, explica y corrige.
+- Los resultados se comunican con datos, sin promesas.
+- Ante señales de riesgo, se deriva.
+@@FIN
+@@LECCION
+modulo: 12
+tema: 2
+orden: 1
+titulo: Ética y límites profesionales
+duracion: 60
+objetivos: Aplicar los principios de consentimiento, confidencialidad y competencia | Identificar conflictos de interés | Actuar frente a una solicitud fuera del alcance profesional
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás aplicar los principios éticos básicos del entrenador y responder a solicitudes que superan su formación.
+
+## Desarrollo
+### Consentimiento informado
+Antes de evaluar o entrenar, el alumno debe saber qué se hará, para qué, qué riesgos existen y que puede retirarse. El consentimiento no es un formulario firmado y olvidado: es una conversación documentada.
+
+### Confidencialidad
+La información de salud, composición corporal y hábitos es privada. No se comparte en redes, grupos o conversaciones con otros clientes. Si se usa un caso con fines educativos, se anonimiza y se pide autorización.
+
+### Competencia y límites
+El entrenador actúa dentro de su formación. No diagnostica, no prescribe medicamentos ni dietas clínicas, no interpreta estudios médicos y no trata trastornos alimentarios. Cuando el caso lo supera, deriva.
+
+### Conflictos de interés
+Un patrocinador, una comisión por venta o un vínculo personal pueden influir en una recomendación. El conflicto se declara y, si impide actuar con objetividad, se aparta.
+
+### Solicitudes fuera del alcance
+Si un alumno pide un plan para una lesión diagnosticada, un protocolo de sustancias o una dieta para una enfermedad, la respuesta es la misma: no corresponde y se deriva. Explicar el motivo mantiene la confianza.
+
+### Documentación
+Registrar el consentimiento, las derivaciones y los cambios de plan protege al alumno y al profesional.
+
+## Ejemplo práctico
+Un cliente pide un plan para "curar" una tendinopatía diagnosticada. El entrenador explica que puede adaptar el entrenamiento dentro de lo que el médico autorice, pero no tratar la lesión. Le pide el alta o las indicaciones del profesional y coordina el plan con ellas. El cliente entiende el límite y la relación se fortalece.
+
+## Cierre
+- El consentimiento informado es una conversación documentada.
+- La confidencialidad protege datos y confianza.
+- Cada profesional actúa dentro de su formación.
+- Los conflictos de interés se declaran.
+- Derivar es una respuesta ética, no una derrota.
+@@FIN
+@@LECCION
+modulo: 12
+tema: 3
+orden: 1
+titulo: Registro y gestión profesional del servicio
+duracion: 60
+objetivos: Diseñar un registro simple de sesiones y resultados | Explicar las obligaciones básicas de protección de datos | Organizar presupuesto, contrato y cobro
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás llevar un registro profesional, proteger los datos del alumno y ordenar la parte administrativa del servicio.
+
+## Desarrollo
+### Qué registrar
+- Datos de contacto y consentimiento.
+- Objetivo y plan acordado.
+- Sesiones realizadas y ejercicios principales.
+- Cargas, repeticiones y molestias.
+- Derivaciones y cambios de plan.
+
+Un registro simple en una hoja de cálculo o en una libreta con columnas claras es suficiente para empezar. Lo importante es que sea consistente y privado.
+
+### Protección de datos
+La Ley Orgánica de Protección de Datos Personales de Ecuador establece obligaciones sobre el tratamiento de datos personales. En la práctica: recoger solo lo necesario, informar para qué se usa, guardar con acceso limitado y no compartir sin autorización.
+
+Los datos de salud son especialmente sensibles. No se envían por canales abiertos ni se publican.
+
+### Presupuesto y contrato
+El presupuesto debe incluir qué se ofrece, cuántas sesiones, duración, precio, forma de pago y política de cancelación. Un contrato simple evita malentendidos. No se prometen resultados que no dependen del entrenador.
+
+### Cobro y formalidad
+Definir fecha de pago, comprobante y consecuencias del retraso. La informalidad excesiva complica la relación y la contabilidad. Si el volumen crece, conviene asesorarse en materia tributaria.
+
+### Límites del servicio
+El contrato también aclara lo que no se incluye: dietas clínicas, diagnóstico, fisioterapia. Esa claridad protege a ambas partes.
+
+## Ejemplo práctico
+Un entrenador atiende a diez alumnos con notas en el móvil. Pierde el historial de dos y no recuerda qué les recomendó. Se pasa a una hoja con una pestaña por alumno, acceso con contraseña y copia de seguridad. En un mes puede comparar cargas y justificar decisiones. El cambio no fue tecnológico: fue profesional.
+
+## Cierre
+- Registra objetivo, sesiones, cargas y derivaciones.
+- Recoge solo los datos necesarios y protégelos.
+- El presupuesto y el contrato evitan malentendidos.
+- Aclara lo que no incluye el servicio.
+- La formalidad sostiene la confianza.
+@@FIN
+@@LECCION
+modulo: 12
+tema: 4
+orden: 1
+titulo: Formación continua y código de conducta personal
+duracion: 60
+objetivos: Diseñar un plan de formación continua realista | Redactar un código de conducta personal | Evaluar la propia práctica con criterios verificables
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás planificar tu actualización profesional y escribir un código de conducta que guíe tus decisiones cuando nadie está mirando.
+
+## Desarrollo
+### Por qué actualizarse
+La evidencia cambia. Lo que se enseñaba hace diez años puede haberse matizado. Un entrenador que no se actualiza repite errores con más confianza. La formación continua no es acumular certificados: es revisar prácticas.
+
+### Cómo elegir formación
+- ¿Tiene una base verificable o solo carisma?
+- ¿Cita fuentes y reconoce límites?
+- ¿Enseña a evaluar, no solo a copiar rutinas?
+- ¿Actualiza su contenido?
+- ¿Declara conflictos de interés?
+
+### Un plan realista
+Dos o tres fuentes por trimestre, una revisión de un tema por mes y un registro de lo aprendido. Menos cursos y más aplicación. La formación que no cambia una decisión no sirvió.
+
+### Código de conducta personal
+Un código breve con cinco o seis compromisos:
+- No recomendar sustancias prohibidas.
+- No prometer resultados que no controlo.
+- Derivar cuando el caso me supera.
+- Proteger los datos del alumno.
+- Declarar conflictos de interés.
+- Revisar mi práctica con datos.
+
+### Evaluación de la propia práctica
+Cada trimestre se revisan tres preguntas: ¿qué decisiones cambié por lo que aprendí?, ¿qué alumnos no progresaron y por qué?, ¿qué derivé y qué evité? Las respuestas valen más que un diploma en la pared.
+
+## Ejemplo práctico
+Un entrenador lleva cinco años con el mismo curso y la misma rutina. Se propone revisar un tema por mes y cambiar una decisión concreta. En el primer mes revisa el volumen semanal y ajusta dos planes. En el segundo revisa el sueño y añade un registro. Al final del trimestre tiene tres cambios verificables y dos alumnos que vuelven a progresar. La formación se midió por decisiones, no por horas.
+
+## Cierre
+- La evidencia cambia y la práctica debe revisarse.
+- Elige formación que enseñe a evaluar, no solo a copiar.
+- Un plan de dos o tres fuentes por trimestre es suficiente.
+- El código de conducta se escribe antes del conflicto.
+- Evalúa tu práctica por decisiones cambiadas, no por certificados.
+@@FIN

@@ -1,0 +1,133 @@
+@@MODULO 9
+@@LECCION
+modulo: 9
+tema: 1
+orden: 1
+titulo: Sueño: pilar de la recuperación
+duracion: 60
+objetivos: Explicar por qué el sueño afecta la recuperación y el rendimiento | Aplicar pautas de higiene del sueño | Reconocer cuándo derivar un problema de sueño
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar la relación entre sueño, recuperación y rendimiento, y dar pautas básicas sin convertirte en especialista en medicina del sueño.
+
+## Desarrollo
+### Qué ocurre mientras dormimos
+El sueño no es una pausa. Durante la noche se consolidan procesos de reparación, se regula el apetito y se estabiliza el sistema nervioso. La privación de sueño afecta la fuerza, la resistencia, la coordinación y la motivación.
+
+### Cuánto necesita un adulto
+La referencia general para adultos es de 7 a 9 horas. En deportistas con cargas altas, algunos autores sugieren ampliar ese margen. La cantidad importa, pero también la regularidad: acostarse y levantarse a la misma hora ayuda más que recuperar el fin de semana.
+
+### Higiene del sueño
+- Mantener un horario estable, incluso los fines de semana.
+- Evitar cafeína por la tarde.
+- Reducir pantallas y luz intensa antes de dormir.
+- Mantener la habitación oscura y fresca.
+- Evitar comidas muy copiosas y alcohol cerca de la hora de dormir.
+- Hacer actividad física regular, pero no intensa justo antes de acostarse.
+
+### Sueño y composición corporal
+La falta de sueño aumenta el hambre y reduce la saciedad. En un déficit calórico, dormir poco favorece la pérdida de masa magra y dificulta la adherencia. No es un detalle estético: es parte del resultado.
+
+### Cuándo derivar
+Ronquidos intensos con pausas respiratorias, insomnio persistente, somnolencia diurna incapacitante o sueño que no mejora con higiene requieren evaluación médica. El entrenador no diagnostica apnea ni prescribe fármacos.
+
+## Ejemplo práctico
+Un alumno duerme seis horas de lunes a viernes y intenta compensar el sábado. Refiere hambre constante y entrenamientos flojos. Se acuerda adelantar la hora de acostarse 30 minutos, limitar la cafeína después de las 14 y dejar el móvil fuera de la habitación. En tres semanas duerme casi siete horas y mejora la adherencia. No cambió el programa: cambió el contexto.
+
+## Cierre
+- El sueño es parte de la recuperación, no un extra.
+- La referencia para adultos es de 7 a 9 horas.
+- La regularidad importa tanto como la cantidad.
+- La falta de sueño afecta el apetito y la composición corporal.
+- Los problemas persistentes se derivan.
+@@FIN
+@@LECCION
+modulo: 9
+tema: 2
+orden: 1
+titulo: Estrés y carga total de la vida
+duracion: 45
+objetivos: Explicar qué es la carga total y por qué el entrenamiento no es el único estresor | Identificar fuentes de estrés que afectan la recuperación | Ajustar el plan según el contexto
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar por qué dos personas con el mismo programa responden distinto y cómo ajustar la carga cuando la vida fuera del gimnasio cambia.
+
+## Desarrollo
+### La carga total
+El cuerpo no distingue entre el estrés del entrenamiento y el estrés del trabajo, el estudio, el sueño o la familia. Todos consumen recursos de recuperación. La carga total es la suma de esas demandas.
+
+Un alumno puede tener un programa perfecto y no progresar porque duerme cinco horas, trabaja doce y está en un duelo. El problema no es el programa: es el contexto.
+
+### Estrés agudo y crónico
+El estrés agudo es puntual y suele resolverse. El estrés crónico se sostiene durante semanas y afecta el sueño, el apetito, la motivación y la recuperación. En ese contexto, añadir volumen suele empeorar la situación.
+
+### Cómo detectarlo
+- Rendimiento que cae sin cambio de programa.
+- Frecuencia cardíaca en reposo más alta de lo habitual.
+- Sueño fragmentado o insomnio.
+- Irritabilidad, falta de motivación o ansiedad.
+- Molestias musculares que no mejoran.
+
+Ninguna señal aislada confirma nada. Se interpretan juntas y en tendencia.
+
+### Ajustar sin abandonar
+Cuando la carga total sube, se puede mantener la frecuencia y reducir el volumen, acortar las sesiones, bajar la intensidad o cambiar temporalmente el objetivo. Entrenar no es todo o nada: es una dosis.
+
+### El papel del entrenador
+El entrenador no es psicólogo ni médico. Puede escuchar, ajustar el plan y recomendar apoyo profesional cuando el malestar es intenso o persistente.
+
+## Ejemplo práctico
+Una alumna prepara una competencia y cambia de trabajo. Durante tres semanas duerme menos y llega tarde a entrenar. En lugar de mantener el plan de cinco días, se pasa a tres sesiones full body y se conserva la fuerza en los básicos. Al estabilizarse el horario, se recupera el plan original. No se perdió el objetivo: se adaptó el camino.
+
+## Cierre
+- La carga total incluye entrenamiento, trabajo, sueño y vida personal.
+- El estrés crónico afecta la recuperación y el rendimiento.
+- Se detecta por tendencias, no por una señal aislada.
+- Ajustar el plan es parte de la profesionalidad.
+- El entrenador acompaña y deriva cuando hace falta.
+@@FIN
+@@LECCION
+modulo: 9
+tema: 3
+orden: 1
+titulo: Señales para ajustar el entrenamiento
+duracion: 45
+objetivos: Distinguir fatiga normal de sobrecarga | Aplicar una regla simple de ajuste | Reconocer cuándo suspender y derivar
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás decidir cuándo mantener, reducir o suspender el entrenamiento con base en señales observables.
+
+## Desarrollo
+### Fatiga normal
+Después de una sesión intensa es normal sentir cansancio, algo de dolor muscular y una ligera caída de rendimiento durante uno o dos días. Esa fatiga se resuelve con descanso, comida y sueño.
+
+### Sobrecarga
+La sobrecarga aparece cuando la fatiga se acumula durante semanas. Se ve en el rendimiento, no solo en la sensación. El alumno levanta menos, duerme peor, pierde motivación y tarda más en recuperarse.
+
+### Una regla simple
+Si el rendimiento cae en dos sesiones consecutivas del mismo ejercicio y el contexto no explica la caída, se reduce el volumen un 30 a 50 % durante una semana. Si no mejora, se revisa el sueño, la alimentación y el estrés. Si aun así no mejora, se deriva.
+
+### Señales para suspender
+- Dolor agudo o que aumenta durante el ejercicio.
+- Mareo, desmayo o dolor torácico.
+- Fiebre o infección activa.
+- Lesión que impide la técnica correcta.
+
+En estos casos no se "entrena a través del dolor". Se suspende y se consulta.
+
+### Señales para derivar
+Dolor que no mejora en dos semanas, pérdida de peso no intencional, insomnio persistente, cambios en el ciclo menstrual o síntomas depresivos requieren atención profesional.
+
+### El registro como apoyo
+Anotar carga, repeticiones, sueño y molestias permite ver patrones. Sin registro, la decisión se basa en la memoria del último entrenamiento.
+
+## Ejemplo práctico
+Un alumno baja 10 kg de carga en sentadilla durante dos sesiones seguidas. Duerme siete horas y come suficiente. Se reduce el volumen de pierna a la mitad durante una semana y se mantiene la técnica. Al volver, recupera la carga. Si hubiera añadido series para "compensar", habría prolongado la fatiga.
+
+## Cierre
+- La fatiga normal se resuelve en uno o dos días.
+- La sobrecarga se detecta por tendencia de rendimiento.
+- Ante una caída sostenida, reduce volumen antes que intensidad.
+- El dolor agudo y los síntomas sistémicos suspenden el entrenamiento.
+- Si no mejora, deriva.
+@@FIN

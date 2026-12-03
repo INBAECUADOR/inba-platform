@@ -1,0 +1,245 @@
+@@MODULO 4
+@@LECCION
+modulo: 4
+tema: 1
+orden: 1
+titulo: Torque y palancas en el ejercicio
+duracion: 60
+objetivos: Calcular el torque en una situación simple | Explicar cómo el brazo de momento cambia la dificultad | Ajustar la posición para modificar el énfasis muscular
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar por qué un ejercicio se siente más difícil en cierto ángulo y cómo la posición del cuerpo cambia la demanda muscular.
+
+## Desarrollo
+### Qué es el torque
+El torque es la capacidad de una fuerza para producir rotación alrededor de un eje. Se calcula multiplicando la fuerza por la distancia perpendicular entre la línea de acción de la fuerza y el eje. La unidad es el newton metro.
+
+En el cuerpo, el músculo aplica fuerza a través de un tendón y el hueso actúa como palanca. Cuanto mayor es el brazo de momento, mayor es el torque para la misma fuerza.
+
+### Palancas del cuerpo
+La mayoría de las articulaciones funcionan como palancas de tercera clase: la fuerza muscular se aplica entre el eje y la carga. Eso favorece la velocidad y el rango, pero exige más fuerza muscular para mover una carga externa.
+
+En una flexión de codo con mancuerna, el bíceps aplica fuerza cerca del codo y la carga está en la mano. El brazo de momento de la carga es largo, por eso el ejercicio se vuelve más difícil cuando el antebrazo está horizontal.
+
+### Punto de desventaja mecánica
+El punto donde el torque de la carga es mayor o donde el músculo tiene peor ventaja se conoce como punto de desventaja o sticking point. En el press de banca suele aparecer a medio recorrido. En la sentadilla, al salir del punto más bajo.
+
+Reconocerlo permite entrenar esa zona con variantes, pausas o cargas específicas.
+
+### Cambiar el énfasis
+La posición modifica el brazo de momento y la longitud muscular. Inclinar el banco cambia el énfasis del pectoral. Adelantar el tronco en una sentadilla cambia la demanda de cadera y rodilla. Elevar los pies en una flexión cambia el rango y la tensión.
+
+No existe una posición universalmente "correcta": existe la posición que corresponde al objetivo y a la anatomía de la persona.
+
+## Ejemplo práctico
+Un alumno hace elevaciones laterales con mancuernas y solo siente el hombro al inicio. Al analizar, el codo está casi recto y la mancuerna pasa lejos del cuerpo. Se flexiona ligeramente el codo y se inclina el tronco unos grados, lo que mantiene la tensión en el deltoides medio durante más recorrido. No se cambió el peso: se cambió el brazo de momento.
+
+## Cierre
+- Torque es fuerza por distancia perpendicular.
+- La mayoría de articulaciones funcionan como palancas de tercera clase.
+- El punto de desventaja explica dónde falla una repetición.
+- La posición cambia el énfasis muscular.
+- Ajusta la técnica al objetivo y a la anatomía.
+@@FIN
+@@LECCION
+modulo: 4
+tema: 2
+orden: 1
+titulo: Técnica: Sentadilla
+duracion: 45
+objetivos: Ejecutar una sentadilla con control de tronco y rodilla | Identificar errores frecuentes y sus correcciones | Adaptar la profundidad y la posición según la persona
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás enseñar una sentadilla segura y eficaz, corregir los errores más comunes y adaptar la variante a la movilidad de cada alumno.
+
+## Desarrollo
+### Preparación
+Coloca la barra sobre la espalda alta o media, según la variante. Aprieta los omóplatos y genera presión abdominal antes de descolgar. Los pies se separan aproximadamente al ancho de los hombros o algo más, con las puntas ligeramente hacia afuera.
+
+### Descenso
+Inicia con una flexión simultánea de cadera y rodilla. Mantén la columna neutra y el peso repartido en todo el pie. Las rodillas siguen la dirección de los pies; pueden avanzar por delante de los dedos sin que eso sea un error. Baja hasta donde puedas mantener el control y la columna estable.
+
+### Subida
+Empuja el suelo y extiende cadera y rodilla a la vez. Evita que la cadera suba antes que el pecho. Mantén la presión abdominal hasta pasar el punto de desventaja.
+
+### Errores frecuentes
+- Talones que se levantan: revisa movilidad de tobillo o cambia a una elevación temporal.
+- Rodillas que colapsan hacia adentro: reduce carga y trabaja abducción de cadera.
+- Columna que se redondea al bajar: limita profundidad y mejora control.
+- Mirada al techo y pérdida de neutro: mira al frente o ligeramente abajo.
+
+### Variantes
+La sentadilla trasera carga más la espalda. La frontal enfatiza el cuádriceps y el tronco. La goblet es útil para aprender el patrón con menos carga axial. La profundidad depende de la movilidad y del objetivo, no de una norma única.
+
+## Ejemplo práctico
+Una alumna no logra bajar por debajo de la paralela sin que los talones se despeguen. Se prueba una elevación de talón de dos centímetros y la sentadilla mejora de inmediato. Durante cuatro semanas se trabaja movilidad de tobillo y se mantiene la elevación. Después se retira y conserva la profundidad. La solución no fue "forzar la rodilla", fue dar el rango que faltaba.
+
+## Cierre
+- La barra se apoya con los omóplatos apretados y el core activo.
+- Cadera y rodilla descienden juntas.
+- Las rodillas pueden avanzar; deben seguir la línea de los pies.
+- La profundidad se adapta a la movilidad y al control.
+- Corrige la causa antes de añadir carga.
+@@FIN
+@@LECCION
+modulo: 4
+tema: 2
+orden: 2
+titulo: Técnica: Peso muerto rumano
+duracion: 45
+objetivos: Ejecutar una bisagra de cadera con columna neutra | Diferenciar peso muerto rumano de peso muerto convencional | Corregir errores de recorrido y de tensión
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás enseñar una bisagra de cadera con control y explicar por qué el peso muerto rumano enfatiza los isquiosurales y el glúteo.
+
+## Desarrollo
+### Qué es una bisagra
+La bisagra de cadera es un movimiento en el que la cadera va hacia atrás mientras el tronco se inclina y las rodillas se flexionan poco. Es distinta de la sentadilla, donde la rodilla se flexiona mucho más.
+
+### Preparación
+Sujeta la barra con las manos frente a los muslos, pies al ancho de cadera. Aprieta el core, mantén la columna neutra y desbloquea ligeramente las rodillas.
+
+### Descenso
+Lleva la cadera hacia atrás y deja que la barra baje pegada a las piernas. El tronco se inclina como una tabla, sin redondear la espalda. Detente cuando sientas estiramiento en los isquiosurales y ya no puedas mantener la columna neutra.
+
+### Subida
+Empuja la cadera hacia adelante y extiende el cuerpo. No hiperextiendas la espalda al final. La barra debe recorrer una línea vertical cerca del cuerpo.
+
+### Errores frecuentes
+- Convertirlo en sentadilla: demasiada flexión de rodilla y poco recorrido de cadera.
+- Redondear la espalda al bajar: reduce el rango y revisa la carga.
+- Barra separada del cuerpo: aumenta el torque en la columna.
+- Hiperextensión al final: termina en posición neutra, no arqueado.
+
+### Diferencia con el peso muerto convencional
+El convencional parte del suelo y exige más flexión de rodilla. El rumano parte de pie y se centra en la cadera. Ambos son útiles, pero no entrenan lo mismo.
+
+## Ejemplo práctico
+Un alumno hace peso muerto rumano con 80 kg, pero la barra se separa del cuerpo y la espalda se redondea en la parte baja. Se baja a 60 kg, se coloca la barra a ras de muslo y se marca el rango con un tope. En tres semanas recupera 80 kg con columna neutra y nota más trabajo en los isquiosurales. La carga bajó para que la técnica subiera.
+
+## Cierre
+- La bisagra lleva la cadera atrás con poca flexión de rodilla.
+- La barra se mantiene cerca del cuerpo.
+- El rango termina cuando se pierde la columna neutra.
+- No hiperextiendas al final.
+- Menos carga con técnica estable es más productivo que más carga con compensaciones.
+@@FIN
+@@LECCION
+modulo: 4
+tema: 2
+orden: 3
+titulo: Técnica: Press de banca
+duracion: 45
+objetivos: Ejecutar un press de banca con escápula estable | Ajustar agarre, codo y recorrido | Prevenir errores que sobrecargan el hombro
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás enseñar un press de banca estable, ajustar el agarre y el recorrido, y reconocer los errores que aumentan el riesgo en el hombro.
+
+## Desarrollo
+### Base y estabilidad
+Apoya los pies en el suelo y mantén los glúteos en el banco. Antes de descolgar la barra, retrae y deprime la escápula: lleva los omóplatos hacia abajo y hacia la columna. Esa base protege el hombro y da estabilidad.
+
+### Agarre
+El agarre suele ser algo más ancho que los hombros, sin llegar a una apertura excesiva. Un agarre demasiado estrecho aumenta el recorrido y la demanda del tríceps; uno demasiado ancho acorta el recorrido y puede incomodar el hombro.
+
+### Descenso y subida
+Baja la barra con control hacia la línea del pecho o ligeramente por debajo, según la variante. Los codos no se abren a 90 grados: un ángulo de aproximadamente 45 a 70 grados respecto al tronco suele ser más cómodo para el hombro. Empuja hasta extender los codos sin perder la escápula.
+
+### Errores frecuentes
+- Hombros adelantados y escápula suelta.
+- Rebote en el pecho.
+- Glúteos levantados del banco.
+- Codos completamente abiertos.
+- Barra que sube en diagonal hacia la cara.
+
+### Seguridad
+Con cargas altas, usa un compañero o barras de seguridad. No entrenes al fallo sin protección. Si aparece dolor en el hombro anterior, revisa técnica y consulta a un profesional si persiste.
+
+## Ejemplo práctico
+Un alumno levanta 70 kg pero siente pinchazos en el hombro. En video se ve que abre los codos casi 90 grados y pierde la retracción escapular. Se reduce a 50 kg, se corrige la base y se acerca el agarre dos centímetros. En cuatro semanas vuelve a 70 kg sin molestia. El problema no era la carga, era la posición.
+
+## Cierre
+- Retrae y deprime la escápula antes de bajar la barra.
+- Mantén los pies y los glúteos estables.
+- Codos a un ángulo cómodo, no completamente abiertos.
+- Controla el descenso y evita el rebote.
+- Usa protección con cargas altas.
+@@FIN
+@@LECCION
+modulo: 4
+tema: 2
+orden: 4
+titulo: Técnica: Remo y Jalón
+duracion: 45
+objetivos: Ejecutar un remo y un jalón con secuencia escapular correcta | Diferenciar el trabajo de dorsal y de bíceps | Corregir el uso de impulso
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás enseñar un remo y un jalón en los que la espalda haga el trabajo principal y el bíceps sea un colaborador, no el motor.
+
+## Desarrollo
+### La secuencia correcta
+En un remo o un jalón, el orden es escápula, brazo y codo. Primero se retrae y deprime la escápula, después el codo viaja hacia el cuerpo y solo al final se flexiona. Si el codo se flexiona primero, el dorsal pierde tensión.
+
+### Remo con barra
+Inclina el tronco con una bisagra de cadera, columna neutra y core activo. Lleva la barra hacia el abdomen bajo y junta los omóplatos al final. Evita balancear el tronco para ganar impulso.
+
+### Remo con mancuerna
+Apoya una rodilla y una mano en el banco. Mantén la espalda plana y lleva la mancuerna hacia la cadera, no hacia el hombro. El codo debe viajar cerca del cuerpo.
+
+### Jalón al pecho
+Siéntate con el tronco ligeramente inclinado hacia atrás y la escápula deprimida. Lleva la barra hacia la parte alta del pecho, no detrás del cuello. Controla la subida y no dejes que el peso tire de ti.
+
+### Errores frecuentes
+- Encoger los hombros en lugar de retraer la escápula.
+- Usar el impulso de la cadera en el remo.
+- Jalar con los codos antes que con la espalda.
+- Rango incompleto por demasiada carga.
+- Barra detrás del cuello en el jalón.
+
+## Ejemplo práctico
+Una alumna hace jalón con 45 kg y siente solo los brazos. Se baja a 35 kg, se le pide iniciar con la escápula y pensar en llevar los codos hacia los bolsillos. En la primera serie ya nota el dorsal. En dos semanas vuelve a 45 kg con mejor control y menos fatiga en el bíceps.
+
+## Cierre
+- Escápula primero, brazo después, codo al final.
+- La barra va hacia el abdomen o la cadera, no hacia el cuello.
+- Evita el impulso del tronco.
+- Menos carga con secuencia correcta entrena más la espalda.
+- El bíceps ayuda, pero no debe ser el motor.
+@@FIN
+@@LECCION
+modulo: 4
+tema: 3
+orden: 1
+titulo: Rango de movimiento: evidencia y aplicación
+duracion: 60
+objetivos: Explicar qué se entiende por rango completo y rango útil | Aplicar el rango adecuado según articulación y objetivo | Reconocer cuándo un rango parcial es una herramienta y cuándo un error
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás decidir qué rango de movimiento usar en cada ejercicio, sin caer en la idea de que "más rango siempre es mejor" ni en la de "solo importa la parte media".
+
+## Desarrollo
+### Rango completo y rango útil
+El rango completo es el recorrido que la articulación permite sin dolor ni compensaciones. El rango útil es el tramo donde el músculo sigue bajo tensión y puede controlar la carga. No siempre coinciden: en algunos ejercicios el final del recorrido descarga el músculo y en otros lo pone en elongación.
+
+### Qué dice la evidencia
+Las revisiones disponibles tienden a favorecer los rangos completos para la hipertrofia, especialmente cuando incluyen la posición de elongación. Sin embargo, el rango óptimo depende de la articulación, del ejercicio y de la persona. Un rango completo forzado con dolor no es mejor que un rango algo menor con control.
+
+### Rango y riesgo
+Ampliar el rango aumenta el brazo de momento y la tensión en el tejido. Eso puede ser productivo si la carga se ajusta, y riesgoso si se hace con demasiado peso. La progresión del rango debe ser gradual, como la progresión de la carga.
+
+### Cuándo usar parciales
+Los parciales pueden ser útiles para acumular volumen en una zona específica, para trabajar alrededor de una molestia o para reforzar el punto de desventaja. No reemplazan al rango completo como base del programa.
+
+### Cómo evaluarlo
+Observa si la persona compensa con la columna, si pierde control al final del recorrido o si el dolor aparece en un ángulo concreto. Ajusta el rango a lo que puede controlar hoy, no a lo que debería poder hacer.
+
+## Ejemplo práctico
+Un alumno hace press inclinado con mancuernas y baja hasta que los codos quedan muy por debajo del banco. Refiere molestia en el hombro. Se limita el descenso hasta donde mantiene la escápula estable y el dolor desaparece. Después de cuatro semanas de movilidad y control, recupera parte del rango sin molestia. El rango no se eliminó: se recuperó de forma progresiva.
+
+## Cierre
+- Rango completo no es sinónimo de forzar.
+- La evidencia favorece rangos amplios con control.
+- El rango útil depende del ejercicio y de la persona.
+- Los parciales son una herramienta, no la base.
+- Progresa el rango como progresas la carga.
+@@FIN

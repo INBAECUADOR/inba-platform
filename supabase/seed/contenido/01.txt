@@ -1,0 +1,120 @@
+@@MODULO 1
+@@LECCION
+modulo: 1
+tema: 1
+orden: 1
+titulo: ¿Qué es el culturismo natural?
+duracion: 60
+objetivos: Explicar qué es el culturismo y qué criterios se evalúan en tarima | Distinguir la condición natural de la apariencia física | Reconocer el marco normativo y ético de la competición
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar qué es el culturismo natural, qué se evalúa en una tarima y por qué la condición natural no se deduce del aspecto físico. También podrás responder dudas frecuentes de alumnos y clientes sin prometer lo que el reglamento no garantiza.
+
+## Desarrollo
+### Qué es el culturismo
+El culturismo es un deporte de presentación física. El atleta construye musculatura con entrenamiento de fuerza, planifica su alimentación y practica poses para mostrar el resultado ante un jurado. La evaluación combina varios criterios: masa muscular, proporción entre grupos, simetría, condición física y presentación escénica. El peso de cada criterio depende de la categoría y del reglamento vigente, no del gusto del entrenador.
+
+### Qué añade la palabra natural
+La palabra natural no describe un tipo de cuerpo. Describe una condición reglamentaria: el atleta compite sin sustancias prohibidas por la organización y se somete a sus controles y procedimientos. Una persona muy definida no es necesariamente natural, y una persona con más grasa corporal puede serlo. La apariencia no certifica nada.
+
+Conviene evitar dos errores frecuentes. El primero es prometer resultados naturales por el aspecto del cliente. El segundo es acusar a un competidor por su físico. La condición se acredita con reglas, documentación y controles, no con impresiones.
+
+### Criterios de evaluación
+- Muscularidad: cantidad y calidad de masa muscular visible.
+- Proporción: equilibrio entre tren superior e inferior y entre grupos musculares.
+- Simetría: correspondencia entre el lado derecho y el izquierdo.
+- Condición física: definición y separación muscular, sin comprometer la salud.
+- Presentación: control de poses, transiciones, actitud y dominio del escenario.
+
+### El marco ético
+Competir como natural implica aceptar reglas de elegibilidad, una política antidopaje y un código de conducta. El entrenador no decide quién es natural. Aplica el reglamento y consulta a la organización cuando hay dudas.
+
+## Ejemplo práctico
+Un alumno con 18 % de grasa corporal pregunta si puede competir en la categoría natural. La respuesta útil no es sí ni no. Primero se revisan la categoría, la edad, la experiencia y los requisitos de la convocatoria. Después se explica que la elegibilidad depende de la normativa y de los controles, no del porcentaje de grasa. Con esos datos se planifica una preparación de 16 a 24 semanas y se fija un control intermedio a las ocho semanas. Si el alumno basa su duda en lo que ve en redes sociales, se aclara que la apariencia no sustituye la verificación.
+
+## Cierre
+- El culturismo se juzga por muscularidad, proporción, simetría, condición y presentación.
+- Natural es una condición reglamentaria, no un aspecto físico.
+- El entrenador aplica el reglamento y no certifica la naturalidad de nadie.
+- Ante dudas de elegibilidad, se consulta a la organización antes de inscribir.
+
+Si puedes explicar estas cuatro ideas con tus palabras, estás listo para la siguiente lección.
+@@FIN
+@@LECCION
+modulo: 1
+tema: 2
+orden: 1
+titulo: Principios del entrenamiento
+duracion: 60
+objetivos: Explicar los principios que sostienen cualquier programa de entrenamiento | Aplicar sobrecarga progresiva y especificidad a un caso concreto | Reconocer cuándo la falta de progreso se debe a recuperación o adherencia
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar los principios que sostienen cualquier programa y usarlos para diagnosticar por qué un alumno no progresa. La meta no es memorizar una lista, sino decidir qué ajustar y en qué orden.
+
+## Desarrollo
+### Sobrecarga progresiva
+El cuerpo se adapta a una exigencia que aumenta de forma gradual. Esa exigencia puede crecer con más carga, más repeticiones, mejor técnica, más rango de movimiento o menos descanso. Sin sobrecarga no hay motivo para adaptarse, y con sobrecarga excesiva el organismo no alcanza a recuperarse.
+
+La progresión se planifica, no se improvisa. Un error común es subir peso cada semana aunque la técnica se deteriore. Otra forma de progresar es consolidar la misma carga con mejor control y una repetición más.
+
+### Especificidad
+El entrenamiento produce la adaptación que se le pide. Un programa de fuerza máxima no prepara igual que uno de hipertrofia, y ninguno de los dos prepara la puesta en escena. Si el objetivo es competir, el plan debe incluir entrenamiento de fuerza, práctica de poses y trabajo de condición física.
+
+### Individualización
+Dos personas con el mismo objetivo no responden igual. La edad, la experiencia, el historial de lesiones, el sueño, el trabajo y el tiempo disponible cambian la dosis tolerable. Copiar el plan de un atleta avanzado a un principiante suele terminar en abandono o lesión.
+
+### Consistencia y recuperación
+Los resultados se construyen con meses de trabajo repetido. La recuperación no es un lujo: es la fase en la que ocurre la adaptación. Dormir, comer y respetar los días de descanso forma parte del programa.
+
+### Adherencia y reversibilidad
+El mejor programa es el que la persona puede sostener. Un plan de seis días que el alumno cumple dos veces no funciona. Además, las adaptaciones se pierden si el estímulo desaparece, así que conviene diseñar temporadas con menos carga en lugar de abandonos totales.
+
+## Ejemplo práctico
+Una alumna hace sentadilla con 40 kg y 3 series de 8 repeticiones. Durante tres semanas completa las 8 repeticiones con técnica estable y una repetición en reserva. En la cuarta semana sube a 42,5 kg y baja a 3 series de 6. En la quinta mantiene 42,5 kg y busca 7 repeticiones. En la sexta intenta 8. Esa es sobrecarga progresiva medible: no cambia todo a la vez y registra cada sesión.
+
+Si en la cuarta semana no logra las 6 repeticiones con técnica aceptable, el problema puede ser recuperación, sueño o salto de carga demasiado grande. Se retrocede un paso antes de añadir más trabajo.
+
+## Cierre
+- La sobrecarga debe ser gradual y registrada.
+- El entrenamiento debe parecerse al objetivo.
+- La individualización evita lesiones y abandono.
+- Sin consistencia y recuperación no hay adaptación.
+- Un plan sostenible supera a un plan perfecto que no se cumple.
+@@FIN
+@@LECCION
+modulo: 1
+tema: 3
+orden: 1
+titulo: El papel del entrenador
+duracion: 60
+objetivos: Definir las funciones del entrenador dentro del proceso de preparación | Identificar los límites profesionales y las situaciones que exigen derivación | Distinguir entre educar, prescribir y diagnosticar
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás describir qué hace un entrenador, qué no le corresponde hacer y cómo derivar a otro profesional sin perder la relación con el alumno. Este límite protege al cliente y también al entrenador.
+
+## Desarrollo
+### Cuatro funciones centrales
+El entrenador evalúa, planifica, enseña y ajusta. Evaluar significa recoger información útil: historial, objetivos, disponibilidad, técnica y limitaciones. Planificar es convertir esa información en un programa con semanas y criterios de progreso. Enseñar es transmitir la técnica y el porqué de cada decisión. Ajustar es revisar resultados y corregir el rumbo.
+
+### Lo que no corresponde
+El entrenador no diagnostica enfermedades, no prescribe medicamentos, no interpreta exámenes médicos y no diseña dietas clínicas. Tampoco recomienda sustancias prohibidas ni sugiere protocolos de dopaje. Cuando el caso supera su formación, deriva.
+
+Derivar no es perder al cliente. Es parte del servicio profesional. Una derivación oportuna evita un problema de salud y refuerza la confianza.
+
+### Cómo se ve un límite en la práctica
+Un alumno cuenta que tiene dolor articular que aumenta con el press de banca. El entrenador puede ajustar la técnica, reducir el rango sin dolor y modificar la carga. Lo que no puede es decir que se trata de una tendinitis ni recetar antiinflamatorios. Ese caso se deriva a un médico o a un fisioterapeuta.
+
+### Comunicación y registro
+Cada decisión debe quedar registrada: qué se probó, qué funcionó y qué se derivó. Un registro simple evita repetir errores y permite explicar el proceso si el alumno cambia de profesional.
+
+## Ejemplo práctico
+Un cliente de 45 años quiere perder grasa y empieza a entrenar después de diez años de sedentarismo. El entrenador hace una entrevista, mide movilidad básica y acuerda tres sesiones semanales. En la cuarta semana el cliente menciona mareos al levantarse. El entrenador no diagnostica: suspende la progresión, recomienda consultar a un médico y mantiene el trabajo de técnica con cargas ligeras mientras llega la evaluación. La decisión queda registrada y el plan se retoma con información nueva.
+
+## Cierre
+- El entrenador evalúa, planifica, enseña y ajusta.
+- No diagnostica, no prescribe medicamentos ni dietas clínicas.
+- Deriva cuando el caso supera su formación.
+- Registra decisiones para dar continuidad y transparencia.
+
+Si un caso te genera duda, la respuesta profesional no es improvisar: es consultar y derivar.
+@@FIN

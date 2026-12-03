@@ -1,0 +1,219 @@
+@@MODULO 11
+@@LECCION
+modulo: 11
+tema: 1
+orden: 1
+titulo: Evaluación de categorías y reglamento
+duracion: 60
+objetivos: Explicar cómo se organizan las categorías en una competencia | Identificar los requisitos de elegibilidad que debe revisar el atleta | Ayudar a elegir categoría sin inventar reglas
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás orientar a un atleta en la elección de categoría y explicar qué documentos y requisitos debe confirmar con la organización.
+
+## Desarrollo
+### Por qué la categoría se decide con el reglamento
+Las categorías se organizan por criterios como sexo, edad, estatura, peso o nivel de experiencia, según la federación y el evento. No existe una lista universal. Lo que vale para una competencia puede no valer para otra, y el reglamento cambia con el tiempo.
+
+El entrenador no debe recitar categorías de memoria. Debe enseñar al atleta a leer la convocatoria vigente.
+
+### Qué revisar antes de inscribirse
+- Categoría y subcategoría disponibles.
+- Requisitos de edad y documentación.
+- Criterios de elegibilidad natural y controles.
+- Fecha límite de inscripción y costo.
+- Poses y criterios de juzgamiento de esa categoría.
+- Reglas de vestimenta, color de traje y accesorios.
+
+### Cómo ayudar a elegir
+La elección combina el objetivo del atleta, su estructura, su experiencia y el tiempo de preparación. Un atleta que recién empieza no necesita la categoría más exigente. Una persona con poca experiencia escénica necesita más semanas de práctica de poses.
+
+La decisión final es del atleta. El entrenador aporta información y un análisis honesto de riesgos.
+
+### Errores frecuentes
+- Inscribirse sin leer la convocatoria.
+- Asumir que la categoría de otro año se mantiene igual.
+- Elegir por lo que hizo un referente en redes.
+- Prometer un lugar en el podio antes de competir.
+
+## Ejemplo práctico
+Una alumna quiere competir en tres meses. Revisa la convocatoria y descubre que su categoría exige una pose adicional y una revisión de elegibilidad con documentación. El plan se ajusta: se añade práctica de esa pose y se reúne la documentación con dos semanas de margen. No se cambió el objetivo, se ajustó el calendario a las reglas reales.
+
+## Cierre
+- Las categorías dependen de la federación y del evento.
+- El reglamento vigente es la única fuente válida.
+- Revisa edad, documentación, elegibilidad, fechas y vestimenta.
+- La elección combina estructura, experiencia y tiempo.
+- No prometas resultados que no dependen de ti.
+@@FIN
+@@LECCION
+modulo: 11
+tema: 2
+orden: 1
+titulo: Posing: siete poses obligatorias
+duracion: 90
+objetivos: Ejecutar las poses básicas con control y alineación | Explicar qué busca el juez en cada pose | Adaptar la ejecución a la categoría y al reglamento
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás enseñar las poses básicas, corregir la alineación y explicar qué observa el juez en cada una. La lista exacta y el orden dependen de la categoría y del reglamento vigente.
+
+## Desarrollo
+### Antes de la pose
+La pose empieza en los pies. Una base estable permite controlar el resto del cuerpo. Después se ajusta la pelvis, se activa el core y se coloca la caja torácica. Sin esa base, la pose se ve forzada y el atleta se cansa antes.
+
+### Las poses más frecuentes
+En varias categorías masculinas se comparan siete poses: doble bíceps frontal, expansión dorsal frontal, lateral de pecho, doble bíceps posterior, expansión dorsal posterior, lateral de tríceps y abdominales con muslos. Algunas categorías añaden o sustituyen poses, y el orden puede variar. Confirma siempre la lista de tu categoría.
+
+### Qué observa el juez
+- Muscularidad y desarrollo general.
+- Proporción y simetría.
+- Condición física.
+- Control, respiración y presencia escénica.
+
+La pose no crea músculo: lo muestra. Si el atleta pierde la alineación por tensar demasiado, el juez ve menos, no más.
+
+### Errores frecuentes
+- Hombros elevados y cuello tenso.
+- Pelvis inclinada que rompe la línea.
+- Rodillas bloqueadas y respiración contenida.
+- Manos que tapan el torso.
+- Cambios de pose sin transición.
+
+### Cómo entrenar la pose
+Se practica frente a espejo y en video, con series cortas y descansos. Se trabaja la resistencia a la posición, la respiración y la capacidad de repetir la misma pose varias veces sin perder la línea.
+
+## Ejemplo práctico
+Un alumno ejecuta la doble bíceps frontal con los hombros subidos y la espalda arqueada. Se corrige primero la base: pies, pelvis y costillas. Después se baja la tensión del cuello y se busca la respiración. En video, la pose se ve más ancha y el atleta puede mantenerla 20 segundos sin perder la línea. El cambio no fue "posar más fuerte", fue posar con menos tensión innecesaria.
+
+## Cierre
+- La pose se construye desde los pies y la pelvis.
+- La lista de poses depende de la categoría y del reglamento.
+- El juez evalúa muscularidad, proporción, simetría, condición y presentación.
+- La tensión excesiva oculta en lugar de mostrar.
+- Practica con video y repite la pose sin perder la línea.
+@@FIN
+@@LECCION
+modulo: 11
+tema: 2
+orden: 2
+titulo: Transiciones y correcciones frecuentes
+duracion: 45
+objetivos: Diseñar transiciones fluidas entre poses | Corregir los errores más comunes de alineación | Ensayar la rutina con el tiempo real de competencia
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás construir transiciones limpias y corregir los errores que más puntos cuestan en tarima.
+
+## Desarrollo
+### Qué es una buena transición
+Una transición es el paso de una pose a otra sin perder la línea ni el control. No se trata de moverse rápido, sino de llegar a la siguiente pose con la base ya preparada. Una transición limpia transmite dominio y ahorra energía.
+
+### Cómo diseñarla
+Se elige el pie de apoyo, se define el orden de las poses y se marca el punto de llegada. Después se ensaya lento, luego a velocidad de competencia y finalmente con cansancio simulado. La respiración se coordina con el cambio.
+
+### Errores frecuentes
+- Cambiar de pose con los hombros subidos.
+- Girar sobre las rodillas en lugar de sobre los pies.
+- Perder la pelvis neutra al girar.
+- Mirar al suelo durante el cambio.
+- Llegar a la pose siguiente sin haber colocado la base.
+
+### Correcciones simples
+- Baja los hombros antes de girar.
+- Piensa en el pie que sostiene el giro.
+- Mantén las costillas abajo.
+- Mira al frente o al punto de referencia.
+- Repite la transición hasta que sea automática.
+
+### Ensayo con tiempo real
+La rutina se ensaya con la duración y el orden de la competencia. Si el atleta se cansa a los 30 segundos, necesita más resistencia específica o una rutina más eficiente. El ensayo también sirve para memorizar sin pensar.
+
+## Ejemplo práctico
+Una alumna pierde la línea al pasar de la expansión dorsal posterior al lateral de tríceps. En video se ve que gira sobre las rodillas y sube los hombros. Se marca el pie de giro y se practica la transición diez veces por sesión durante tres semanas. En el ensayo general la transición ya no rompe la pose. La corrección fue específica, no "posar más".
+
+## Cierre
+- La transición se diseña, no se improvisa.
+- La base se prepara antes de llegar a la pose.
+- Los errores suelen estar en pies, pelvis y hombros.
+- Ensaya a velocidad y duración de competencia.
+- La resistencia específica se entrena como cualquier otra capacidad.
+@@FIN
+@@LECCION
+modulo: 11
+tema: 3
+orden: 1
+titulo: Preparación competitiva: tres fases macro
+duracion: 90
+objetivos: Describir las fases de una preparación natural | Distribuir el tiempo y los objetivos de cada fase | Reconocer los riesgos de acortar la preparación
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás estructurar una preparación en fases con objetivos claros y explicar por qué el calendario no se negocia con la biología.
+
+## Desarrollo
+### Fase 1: base y desarrollo
+El objetivo es construir músculo y fuerza con un superávit pequeño o mantenimiento. Se trabaja la técnica, el volumen tolerable y la adherencia. Esta fase puede durar meses y no tiene sentido acortarla si el atleta aún está lejos de su potencial.
+
+### Fase 2: preparación
+El objetivo es reducir grasa y conservar masa muscular. El déficit es moderado, la proteína sube y el entrenamiento de fuerza se mantiene. Se añade trabajo de poses y se ajusta el cardio según la respuesta. Los controles son frecuentes: fuerza, peso, medidas y bienestar.
+
+### Fase 3: puesta a punto
+Las últimas semanas buscan llegar descansado y con la mejor condición posible. Se reduce el volumen, se mantiene la intensidad y se practica la rutina. Los cambios grandes se evitan: el cuerpo no responde bien a sorpresas cerca de la fecha.
+
+### Distribución del tiempo
+Una preparación natural razonable suele durar entre 16 y 24 semanas, según el punto de partida. Acortarla fuerza déficits agresivos y aumenta la pérdida de músculo. Alargarla sin control puede producir fatiga y problemas de salud.
+
+### Riesgos de acortar
+- Pérdida de masa muscular.
+- Fatiga, insomnio y caída del rendimiento.
+- Mayor riesgo de lesión.
+- Problemas hormonales y de estado de ánimo.
+- Llegar a la fecha sin haber practicado poses.
+
+## Ejemplo práctico
+Un atleta quiere competir en 12 semanas y está a 10 kg de su peso objetivo. El ritmo necesario sería agresivo. Se le presentan dos opciones: elegir un evento posterior o aceptar un resultado deportivo peor con más riesgo. El atleta decide esperar. La decisión no fue falta de ambición: fue planificación.
+
+## Cierre
+- La preparación tiene base, déficit y puesta a punto.
+- Cada fase tiene un objetivo distinto.
+- El tiempo se planifica según el punto de partida.
+- Acortar la preparación aumenta el riesgo.
+- La salud y la práctica de poses son parte del resultado.
+@@FIN
+@@LECCION
+modulo: 11
+tema: 4
+orden: 2
+titulo: Peak week: manipulación de carbohidratos, agua y sodio
+duracion: 60
+objetivos: Explicar qué se hace en una peak week y por qué es controvertido | Identificar los riesgos de la manipulación de agua y sodio | Delimitar cuándo se requiere supervisión médica
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar qué es la peak week, por qué no es una fórmula universal y por qué no debes aplicar protocolos de agua o sodio sin supervisión.
+
+## Desarrollo
+### Qué es la peak week
+La peak week es la última semana antes de competir. Algunos atletas ajustan carbohidratos, agua, sodio y entrenamiento para intentar llegar más definidos y con más volumen muscular. No existe un protocolo único y la evidencia sobre su eficacia es limitada.
+
+### Lo que se busca
+El objetivo es mejorar la apariencia sin comprometer la salud ni el rendimiento. En la práctica, muchos atletas solo reducen la fibra y el volumen de entrenamiento, mantienen la proteína y practican poses. Eso ya puede ser suficiente.
+
+### Manipulación de agua y sodio
+Cortar el agua o cargar sodio de forma extrema puede causar deshidratación, calambres, mareos, alteraciones del ritmo cardíaco y pérdida de rendimiento. En personas con condiciones cardíacas o renales, el riesgo es mayor. No es una práctica que un entrenador deba indicar sin supervisión médica.
+
+### Manipulación de carbohidratos
+La carga de carbohidratos puede aumentar el glucógeno y el volumen muscular, pero también el peso y la sensación de hinchazón. La respuesta es individual. Probar algo nuevo la semana de la competencia es una mala idea: lo que no se ensayó antes no se estrena en tarima.
+
+### Regla de seguridad
+Nada nuevo en la última semana. Si el atleta decide manipular agua o sodio, debe hacerlo con seguimiento médico y con un plan de emergencia. El entrenador no improvisa protocolos de riesgo.
+
+### Señales para detener
+Mareo, palpitaciones, calambres intensos, confusión, debilidad marcada o incapacidad para mantener la pose requieren atención inmediata y suspender la práctica.
+
+## Ejemplo práctico
+Un atleta planea cortar el agua tres días antes porque lo vio en un video. No lo ha probado nunca. Se le explica el riesgo y se propone una alternativa: mantener la hidratación normal, reducir la fibra y practicar la rutina. Llega a la competencia estable, sin calambres y con energía para posar. No tuvo una peak week "perfecta": tuvo una peak week segura.
+
+## Cierre
+- La peak week no tiene un protocolo universal.
+- La evidencia sobre su eficacia es limitada.
+- Manipular agua y sodio puede ser peligroso.
+- Nada nuevo se estrena la semana de la competencia.
+- Ante síntomas, se detiene y se consulta.
+@@FIN

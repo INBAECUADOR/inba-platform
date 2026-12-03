@@ -1,0 +1,246 @@
+@@MODULO 2
+@@LECCION
+modulo: 2
+tema: 1
+orden: 1
+titulo: Sistema musculoesquelético
+duracion: 60
+objetivos: Describir cómo se organiza el sistema musculoesquelético | Explicar la relación entre músculo, tendón y articulación | Identificar qué estructuras limitan el movimiento en un ejercicio
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás describir cómo se organiza el sistema musculoesquelético y usar esa base para entender por qué un ejercicio produce movimiento en una articulación y no en otra.
+
+## Desarrollo
+### Huesos, articulaciones y palancas
+El esqueleto es la estructura rígida que sostiene el cuerpo y transmite fuerzas. Las articulaciones son las uniones entre huesos y determinan qué movimientos son posibles. Una articulación como la rodilla permite flexión y extensión, pero no rotación amplia. Conocer ese límite evita pedirle al cuerpo algo que su diseño no permite.
+
+Los huesos funcionan como palancas. El músculo aplica fuerza en un punto y el movimiento ocurre alrededor de la articulación. Cuanto más lejos del eje se aplica la fuerza, mayor es el torque, un concepto que se desarrolla en el módulo de biomecánica.
+
+### El músculo esquelético
+El músculo esquelético está formado por fibras organizadas en haces. Cada fibra contiene miofibrillas con sarcómeros, la unidad donde interactúan actina y miosina. Cuando el sistema nervioso envía una señal, el calcio permite que esas proteínas se unan y generen tensión.
+
+Existen fibras de contracción lenta, más resistentes a la fatiga, y fibras de contracción rápida, con mayor capacidad de producir fuerza. La proporción varía entre personas y no determina por sí sola el resultado de un programa.
+
+### Tendones y tejido conectivo
+El tendón une el músculo al hueso y transmite la fuerza. También almacena y devuelve energía elástica en movimientos como el salto. El tejido conectivo necesita adaptación progresiva: aumentar cargas muy rápido puede superar su tolerancia antes que la del músculo.
+
+### Tipos de contracción
+- Concéntrica: el músculo se acorta y vence una resistencia.
+- Excéntrica: el músculo se alarga bajo tensión y frena el movimiento.
+- Isométrica: la longitud no cambia y se mantiene la posición.
+
+Las tres ocurren en una repetición. En una sentadilla, la bajada es excéntrica, la pausa abajo es isométrica y la subida es concéntrica.
+
+### Qué estructuras limitan el movimiento
+El rango de movimiento depende de la articulación, la longitud muscular, la flexibilidad del tejido conectivo y el control motor. Cuando falta rango, no siempre hay que estirar: a veces falta fuerza en el final del recorrido o control de la escápula.
+
+## Ejemplo práctico
+Un alumno no logra bajar el press de banca hasta el pecho. El entrenador revisa tres cosas antes de concluir que "le falta flexibilidad". Primero, si el agarre es demasiado estrecho. Segundo, si el codo y el hombro se mueven en un plano cómodo. Tercero, si puede controlar la escápula durante todo el recorrido. En este caso el problema era el agarre: al ampliarlo unos centímetros, el recorrido mejoró sin dolor. No era un problema de músculo acortado.
+
+## Cierre
+- El hueso es palanca; la articulación define el movimiento posible.
+- El músculo genera tensión y el tendón transmite la fuerza.
+- Concéntrica, excéntrica e isométrica coexisten en cada repetición.
+- Antes de estirar, revisa técnica, control y rango disponible.
+@@FIN
+@@LECCION
+modulo: 2
+tema: 2
+orden: 1
+titulo: Principales grupos musculares - Pecho, espalda, hombros
+duracion: 60
+objetivos: Identificar la función principal de pectoral, dorsal, deltoides y trapecio | Relacionar cada grupo con ejercicios de gimnasio | Detectar compensaciones frecuentes en press y jalones
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás nombrar los grupos musculares del tren superior, explicar qué movimiento produce cada uno y elegir ejercicios que realmente los trabajen.
+
+## Desarrollo
+### Pectoral
+El pectoral mayor mueve el brazo hacia el cuerpo (aducción), lo lleva hacia adelante (flexión) y lo rota internamente. Sus fibras superiores e inferiores tienen énfasis distintos. El press de banca, el press inclinado y las aperturas con mancuernas trabajan el grupo con diferentes ángulos.
+
+El pectoral no "sube" ni "baja" por sí solo. Lo que cambia con la inclinación es el énfasis relativo entre porciones, no la posibilidad de aislar una sola fibra.
+
+### Espalda
+El dorsal ancho extiende, aduce y rota internamente el brazo. Es el motor principal de los jalones y del remo cuando el codo viaja hacia el cuerpo. Los romboides y el trapecio medio participan en llevar la escápula hacia la columna (retracción). El erector espinal mantiene la columna estable en bisagras y sentadillas.
+
+Un error común es convertir el remo en un ejercicio de bíceps. Si el codo se flexiona antes de que la escápula se retraiga, el dorsal trabaja menos.
+
+### Hombros
+El deltoides tiene tres porciones. La anterior flexiona y rota internamente el brazo, la media lo separa del cuerpo (abducción) y la posterior lo extiende y rota externamente. El supraespinal ayuda a iniciar la abducción y el manguito rotador estabiliza la cabeza del húmero.
+
+El press militar trabaja sobre todo la porción anterior y media. Las elevaciones laterales enfatizan la media. El trabajo de rotadores externos no es opcional si el alumno pasa muchas horas en press.
+
+### Trapecio
+El trapecio superior eleva la escápula, el medio la retrae y el inferior ayuda a rotarla hacia arriba. Los tres deben coordinarse para levantar el brazo por encima de la cabeza sin que el hombro se acerque a la oreja.
+
+## Ejemplo práctico
+Una alumna se queja de que "no siente la espalda" en el jalón al pecho. En video se observa que inicia el movimiento con los codos y encoge los hombros. La corrección es simple: primero baja la escápula, después lleva el codo hacia el bolsillo del pantalón y solo al final flexiona el codo. Con esa secuencia empieza a notar el dorsal y puede reducir la carga sin perder estímulo.
+
+## Cierre
+- Pectoral: aducción y flexión del brazo.
+- Dorsal: extensión y aducción del brazo.
+- Deltoides: tres porciones con funciones distintas.
+- Trapecio: eleva, retrae y rota la escápula.
+- La secuencia escápula, brazo, codo cambia el músculo que hace el trabajo.
+@@FIN
+@@LECCION
+modulo: 2
+tema: 2
+orden: 2
+titulo: Principales grupos musculares - Piernas, glúteos, brazos
+duracion: 60
+objetivos: Identificar la función de cuádriceps, isquiosurales, glúteos y brazos | Elegir ejercicios según la función articular | Reconocer errores de selección en rutinas de pierna
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás explicar qué hace cada grupo del tren inferior y de los brazos, y elegir ejercicios en función del movimiento articular y no de la costumbre.
+
+## Desarrollo
+### Cuádriceps
+El cuádriceps está formado por el recto femoral y los vastos lateral, medial e intermedio. Su función principal es extender la rodilla. El recto femoral además flexiona la cadera, por eso participa más en movimientos que combinan ambas acciones.
+
+La sentadilla, la prensa y la extensión de rodilla trabajan el grupo con distintos niveles de carga y estabilidad. La sentadilla exige más control del tronco; la extensión aísla mejor la rodilla.
+
+### Isquiosurales
+Los isquiosurales son el bíceps femoral, el semitendinoso y el semimembranoso. Flexionan la rodilla y extienden la cadera. Esa doble función explica por qué el peso muerto rumano y la curl femoral no son intercambiables: uno enfatiza la cadera y el otro la rodilla.
+
+### Glúteos
+El glúteo mayor extiende y rota externamente la cadera. El glúteo medio separa el muslo del cuerpo y estabiliza la pelvis al caminar. Un programa que solo hace sentadilla trabaja el glúteo mayor, pero puede descuidar la abducción y la estabilidad lateral.
+
+### Brazos
+El bíceps braquial flexiona el codo y supina el antebrazo. El braquial también flexiona el codo y aporta grosor. El tríceps extiende el codo y su porción larga participa en la extensión del hombro. El antebrazo controla la muñeca y el agarre.
+
+Para el bíceps, un curl con supinación y otro martillo cubren funciones relacionadas pero no idénticas. Para el tríceps, las extensiones por encima de la cabeza ponen la porción larga en mayor elongación.
+
+### Selección con criterio
+Elegir ejercicios es elegir funciones. Si un alumno necesita fuerza de empuje de cadera, el peso muerto rumano y el hip thrust son más específicos que la extensión de rodilla. Si necesita hipertrofia del cuádriceps con poca carga axial, la prensa o la sentadilla con mancuernas pueden ser mejores opciones.
+
+## Ejemplo práctico
+Un alumno entrena pierna dos veces por semana con sentadilla, prensa y extensión de rodilla. Tiene buen cuádriceps, pero se cansa al correr y siente los isquios débiles. El plan se reequilibra: se mantiene la sentadilla, se añade peso muerto rumano y curl femoral, y se reduce una serie de extensión. En ocho semanas mejora la fuerza en el peso muerto rumano y refiere menos fatiga al correr. El cambio no fue "más volumen", fue mejor cobertura de funciones.
+
+## Cierre
+- Cuádriceps: extiende la rodilla.
+- Isquiosurales: flexionan la rodilla y extienden la cadera.
+- Glúteo mayor: extiende la cadera; glúteo medio: estabiliza la pelvis.
+- Bíceps: flexiona y supina; tríceps: extiende el codo.
+- Elige ejercicios por función, no por costumbre.
+@@FIN
+@@LECCION
+modulo: 2
+tema: 3
+orden: 1
+titulo: Planos y ejes anatómicos
+duracion: 60
+objetivos: Describir los tres planos y ejes del movimiento | Clasificar un ejercicio según el plano principal | Detectar ejercicios que no cubren todos los planos
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás describir los planos y ejes del movimiento y usarlos para revisar si un programa cubre todas las direcciones relevantes.
+
+## Desarrollo
+### Los tres planos
+El plano sagital divide el cuerpo en derecha e izquierda. En él ocurren la flexión y la extensión, como en la sentadilla, el peso muerto o el curl de bíceps.
+
+El plano frontal divide el cuerpo en delante y detrás. En él ocurren la abducción y la aducción, como en las elevaciones laterales o el jalón al pecho con codos abiertos.
+
+El plano transversal divide el cuerpo en arriba y abajo. En él ocurren las rotaciones, como el giro del tronco o la rotación externa del hombro.
+
+### Ejes y movimiento
+Cada plano tiene un eje perpendicular. El movimiento ocurre alrededor de ese eje. En el plano sagital, el eje es transversal y atraviesa el cuerpo de lado a lado. En el frontal, el eje es anteroposterior. En el transversal, el eje es vertical.
+
+Esta relación ayuda a explicar por qué un ejercicio puede parecer "el mismo" pero trabajar distinto: cambiar el plano cambia el eje y la demanda muscular.
+
+### Movimientos combinados
+La mayoría de los ejercicios no ocurren en un solo plano. El press de banca combina flexión y aducción del brazo. La sentadilla combina flexión de cadera, rodilla y tobillo con una ligera rotación. El análisis por planos es una herramienta, no una camisa de fuerza.
+
+### Cobertura del programa
+Un programa completo suele incluir empujes y tracciones en el plano sagital, abducción y aducción en el frontal, y algo de rotación controlada en el transversal. Si todo el plan es sagital, el atleta puede verse fuerte en lo que entrena y frágil en lo que evita.
+
+## Ejemplo práctico
+Un alumno entrena press de banca, sentadilla, peso muerto y curl de bíceps. Todo su plan es sagital. Al revisar su historial, aparece dolor al lanzar una pelota o al hacer un movimiento lateral rápido. Se añaden elevaciones laterales, remo con codos abiertos y trabajo de rotación externa con banda. No se trata de "hacer más", sino de cubrir direcciones que el plan ignoraba.
+
+## Cierre
+- Sagital: flexión y extensión.
+- Frontal: abducción y aducción.
+- Transversal: rotación.
+- Cada plano tiene un eje perpendicular.
+- Un plan solo sagital deja huecos en la cobertura.
+@@FIN
+@@LECCION
+modulo: 2
+tema: 4
+orden: 1
+titulo: La escápula y sus movimientos
+duracion: 60
+objetivos: Nombrar los movimientos de la escápula | Explicar su papel en los movimientos por encima de la cabeza | Corregir un press y un jalón con control escapular
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás describir los movimientos de la escápula y aplicar ese control a los ejercicios de empuje y tracción. La escápula es la base móvil del hombro: si no se mueve bien, el brazo compensa.
+
+## Desarrollo
+### Los movimientos
+- Elevación: la escápula sube, como al encoger los hombros.
+- Depresión: baja, como al llevar los hombros hacia los bolsillos.
+- Protracción: se aleja de la columna, como al empujar una puerta.
+- Retracción: se acerca a la columna, como al juntar los omóplatos.
+- Rotación hacia arriba: el ángulo inferior gira hacia afuera, necesaria para levantar el brazo.
+- Rotación hacia abajo: el movimiento inverso, presente al bajar el brazo con control.
+
+### Por qué importa
+El hombro es la articulación con mayor movilidad del cuerpo y depende de la escápula para tener estabilidad. Cuando la escápula no rota hacia arriba, el brazo no alcanza la vertical sin compensar con la columna o con el hombro.
+
+En el press por encima de la cabeza, la escápula debe rotar hacia arriba mientras el brazo sube. En el jalón, debe bajar y retraerse antes de que el codo se flexione.
+
+### Músculos que la mueven
+El trapecio superior eleva, el medio retrae y el inferior ayuda a rotar hacia arriba. El serrato anterior protrae y participa en la rotación hacia arriba. Los romboides retraen y rotan hacia abajo. El equilibrio entre estos grupos es más útil que fortalecer solo uno.
+
+### Errores frecuentes
+- Encoger los hombros en el press militar y perder rango.
+- Iniciar el jalón con los codos y no con la escápula.
+- Hacer remo con la columna en flexión y la escápula bloqueada.
+- Ignorar el serrato y quedarse con un hombro "adelantado".
+
+## Ejemplo práctico
+Un alumno no puede levantar los brazos por encima de la cabeza sin arquear la espalda. En la evaluación se observa que eleva los hombros y no rota la escápula. Se trabaja durante cuatro semanas con elevaciones controladas, serrato con banda y press en pared. Al mejorar la rotación escapular, el press militar gana rango y la espalda deja de compensar. No fue un problema de "hombro rígido", fue falta de control escapular.
+
+## Cierre
+- La escápula se eleva, deprime, protrae, retrae y rota.
+- Su rotación hacia arriba es imprescindible para levantar el brazo.
+- El serrato, el trapecio y los romboides deben trabajar coordinados.
+- Revisa la escápula antes de culpar a la flexibilidad del hombro.
+@@FIN
+@@LECCION
+modulo: 2
+tema: 5
+orden: 1
+titulo: Agonistas, antagonistas y estabilizadores
+duracion: 60
+objetivos: Distinguir agonista, antagonista, sinergista y estabilizador | Aplicar los conceptos al análisis de un ejercicio | Diseñar un par de ejercicios equilibrado
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás clasificar el papel de cada músculo en un movimiento y usar esa clasificación para equilibrar un programa.
+
+## Desarrollo
+### Agonista
+El agonista es el músculo que produce el movimiento principal. En un curl de bíceps, el bíceps braquial es agonista de la flexión del codo. En una sentadilla, el cuádriceps y el glúteo mayor son agonistas de la extensión de rodilla y cadera.
+
+### Antagonista
+El antagonista produce el movimiento opuesto. En el curl, el tríceps es antagonista. En la extensión de rodilla, los isquiosurales son antagonistas. Esto no significa que estén "en contra": su relajación controlada permite que el movimiento ocurra con fluidez.
+
+### Sinergista
+El sinergista ayuda al agonista sin ser el motor principal. En el press de banca, el tríceps y el deltoides anterior colaboran con el pectoral. En el remo, el bíceps ayuda, pero el motor principal es la espalda.
+
+### Estabilizador
+El estabilizador mantiene una posición para que el agonista trabaje. En la sentadilla, el core y los erectores estabilizan la columna. En el press con mancuernas, el manguito rotador estabiliza la cabeza del húmero.
+
+### Equilibrio en el programa
+Un plan que solo entrena agonistas acumula desequilibrios. Si todas las semanas hay press de banca y nunca remo, el tren superior empuja más de lo que tracciona. La proporción exacta depende del objetivo, pero la regla práctica es cubrir ambos lados del movimiento.
+
+## Ejemplo práctico
+Un alumno hace press de banca tres veces por semana y remo una vez. Refiere molestia en el hombro anterior. Al revisar el plan, el volumen de empuje duplica el de tracción. Se iguala el volumen de remo y se añade trabajo de rotadores externos. En seis semanas la molestia disminuye y el press no pierde fuerza. El cambio no fue "descansar el hombro", fue equilibrar la demanda.
+
+## Cierre
+- Agonista: produce el movimiento.
+- Antagonista: produce el movimiento opuesto.
+- Sinergista: ayuda al agonista.
+- Estabilizador: mantiene la posición.
+- Equilibra empuje y tracción, y no descuides la estabilidad.
+@@FIN

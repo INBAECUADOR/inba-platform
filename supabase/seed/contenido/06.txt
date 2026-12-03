@@ -1,0 +1,169 @@
+@@MODULO 6
+@@LECCION
+modulo: 6
+tema: 1
+orden: 1
+titulo: Entrevista inicial completa
+duracion: 60
+objetivos: Diseñar una entrevista inicial que recoja la información necesaria | Detectar señales que requieren evaluación médica previa | Convertir la información en decisiones de programación
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás conducir una entrevista inicial ordenada, distinguir los datos que cambian el plan de los que solo decoran la ficha y detectar cuándo derivar antes de entrenar.
+
+## Desarrollo
+### Por qué la entrevista define el programa
+Un plan no empieza en la hoja de ejercicios. Empieza con información: qué quiere la persona, qué hizo antes, cuánto tiempo tiene, qué le duele y qué equipo tiene disponible. Sin esos datos, cualquier programa es una suposición.
+
+### Bloques de la entrevista
+1. Objetivo y plazo: qué quiere lograr y para cuándo.
+2. Historial de entrenamiento: experiencia, ejercicios conocidos, lesiones previas.
+3. Salud y medicación: condiciones diagnosticadas, molestias actuales, autorización médica cuando corresponda.
+4. Disponibilidad: días, duración de sesión, horario y viajes.
+5. Equipamiento: gimnasio, casa, material disponible.
+6. Alimentación y sueño: hábitos generales, sin prescribir dietas.
+7. Preferencias y barreras: qué disfruta, qué evita y por qué.
+
+### Preguntas que abren información
+En lugar de preguntar "¿tienes alguna lesión?", conviene preguntar "¿hay algún movimiento que te moleste o que evites?". En lugar de "¿comes bien?", conviene preguntar "¿cómo es un día habitual de comidas?". Las preguntas concretas producen respuestas útiles.
+
+### Señales para derivar
+Dolor torácico, desmayos, mareos con el esfuerzo, dolor articular que aumenta, pérdida de peso no intencional o una condición cardíaca conocida requieren evaluación médica antes de un programa intenso. El entrenador no diagnostica ni autoriza: deriva.
+
+### Convertir datos en decisiones
+Si el alumno tiene tres días y 45 minutos, el plan no puede tener cinco sesiones de 90 minutos. Si tiene dolor lumbar al peso muerto, se elige una variante con menos carga axial. La entrevista no es un trámite: es el primer acto de programación.
+
+## Ejemplo práctico
+Una persona de 38 años quiere "tonificar" y tiene dos días disponibles. En la entrevista aparece que duerme cinco horas, trabaja de pie y tiene molestia lumbar al estar mucho tiempo sentada. El plan se diseña con dos sesiones full body de 45 minutos, énfasis en bisagra de cadera y core, y una pauta de sueño. No se promete un cambio en cuatro semanas: se fija un control a las seis.
+
+## Cierre
+- La entrevista recoge objetivo, historial, salud, tiempo, equipo y hábitos.
+- Las preguntas concretas producen información útil.
+- Las señales de alarma se derivan, no se gestionan con entrenamiento.
+- Los datos deben cambiar el plan, no solo llenar la ficha.
+- Sin plazo y sin contexto, el objetivo no es medible.
+@@FIN
+@@LECCION
+modulo: 6
+tema: 2
+orden: 1
+titulo: Estructura de planificación
+duracion: 90
+objetivos: Construir una sesión con calentamiento, parte principal y cierre | Organizar un microciclo semanal coherente | Equilibrar volumen, frecuencia y recuperación
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás armar una sesión y una semana completas, con orden, dosificación y criterios de ajuste.
+
+## Desarrollo
+### La sesión
+Una sesión útil tiene tres partes. El calentamiento prepara articulaciones, eleva la temperatura y ensaya el movimiento. La parte principal contiene los ejercicios que buscan el objetivo. El cierre baja la intensidad y deja registro de lo hecho.
+
+El calentamiento no es estiramiento pasivo de veinte minutos. Es movimiento progresivo: movilidad dinámica, activación y series de aproximación con carga creciente.
+
+### Orden de los ejercicios
+Lo más exigente va primero, cuando hay más energía y control. Después se colocan los accesorios. Si un ejercicio es prioritario para el objetivo, no se deja para el final cuando la técnica ya se deterioró.
+
+### El microciclo
+Un microciclo es la organización de una semana. Debe incluir los grupos musculares con la frecuencia prevista, dejar al menos un día de descanso o trabajo ligero y respetar el calendario real del alumno. Un plan de cuatro días que se convierte en dos no es un plan de cuatro días.
+
+### Volumen y recuperación
+El volumen semanal se reparte según la frecuencia. Si un grupo se entrena dos veces, cada sesión lleva la mitad. Si se entrena una vez, la sesión puede ser más larga, pero la calidad cae al final. Para la mayoría, dos sesiones por grupo son un buen equilibrio.
+
+### Progresión dentro de la estructura
+La estructura no cambia cada semana. Cambian las variables: carga, repeticiones, series o rango. Mantener los ejercicios estables permite comparar y progresar. Cambiar todo el plan cada lunes impide saber qué funcionó.
+
+### Un ejemplo de semana
+Lunes: tren superior con empuje y tracción. Martes: pierna con sentadilla y bisagra. Jueves: tren superior con tracción y hombro. Viernes: pierna con bisagra y accesorios. Miércoles y fin de semana: descanso o caminata.
+
+## Ejemplo práctico
+Un alumno quiere entrenar cinco días, pero solo puede cuatro. Se diseña un plan de cuatro sesiones con dos estímulos por grupo. La quinta sesión queda como opcional de movilidad. A las seis semanas cumple el 90 % de las sesiones. Un plan de cinco días que no se cumple habría producido menos resultado.
+
+## Cierre
+- Calentamiento, parte principal y cierre tienen funciones distintas.
+- Lo prioritario va primero.
+- El microciclo debe caber en la vida real.
+- Reparte el volumen según la frecuencia.
+- Mantén la estructura y progresa las variables.
+@@FIN
+@@LECCION
+modulo: 6
+tema: 3
+orden: 1
+titulo: Progresión sin fallo obligatorio
+duracion: 60
+objetivos: Diseñar una progresión basada en RIR | Aplicar la doble progresión a un ejercicio | Reconocer cuándo el fallo aporta y cuándo solo acumula fatiga
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás planificar semanas de progresión sin depender del fallo en cada serie, y explicar por qué esa decisión mejora la consistencia.
+
+## Desarrollo
+### El problema del fallo diario
+Llegar al fallo en todas las series produce fatiga y alarga la recuperación. En una semana con varios ejercicios, esa fatiga se acumula y reduce la calidad de las sesiones siguientes. El fallo puede ser una herramienta puntual, no una norma.
+
+### RIR como brújula
+Trabajar con 1 a 3 repeticiones en reserva permite mantener la tensión sin destruir la sesión. En la práctica, el alumno termina la serie sabiendo que podría hacer una o dos repeticiones más con la misma técnica.
+
+### Doble progresión
+Se define un rango, por ejemplo 8 a 12 repeticiones. El alumno empieza con un peso que le permite 8 con RIR 2. Cada semana intenta sumar una repetición. Cuando completa 12 en todas las series, sube el peso y vuelve a 8. Es simple, medible y sostenible.
+
+### Progresión por series
+Otra opción es añadir una serie cada una o dos semanas hasta llegar al volumen objetivo, y luego mantener. Es útil cuando la carga ya es alta y el margen de repeticiones es pequeño.
+
+### Cuándo usar el fallo
+En la última serie de un aislamiento seguro, para calibrar el esfuerzo o en una prueba puntual. No en todos los ejercicios ni en todas las semanas.
+
+### Ajuste por contexto
+Si el alumno durmió mal o está en déficit calórico, mantener la carga es progresar en consistencia. La progresión no es solo añadir peso: es sostener el estímulo cuando el contexto empeora.
+
+## Ejemplo práctico
+Una alumna hace press militar con 25 kg y 8 repeticiones. Durante tres semanas sube a 9, 10 y 11 repeticiones. En la cuarta llega a 12 con RIR 2 y sube a 27,5 kg, volviendo a 8. En la quinta semana duerme mal y se queda en 8. No retrocede: consolida. En la sexta vuelve a 9. La progresión no fue lineal, pero fue medible.
+
+## Cierre
+- El fallo diario acumula fatiga innecesaria.
+- RIR 1 a 3 permite entrenar con calidad.
+- La doble progresión es simple y verificable.
+- Añadir series es otra forma de progresar.
+- Sostener el estímulo en semanas difíciles también es progresar.
+@@FIN
+@@LECCION
+modulo: 6
+tema: 4
+orden: 1
+titulo: Periodización y ajustes según respuesta
+duracion: 60
+objetivos: Elegir un modelo de periodización según el caso | Definir puntos de control y criterios de ajuste | Documentar cambios para evaluar su efecto
+---CONTENIDO---
+## Objetivo
+Al terminar esta lección podrás elegir un modelo de planificación y establecer controles que permitan corregir el rumbo con datos, no con impresiones.
+
+## Desarrollo
+### Elegir el modelo
+La periodización lineal sirve para objetivos con fecha y para principiantes que necesitan orden. La periodización por bloques sirve cuando hay fases claras, por ejemplo una preparación de competencia. La autorregulación sirve cuando el contexto cambia mucho y se necesita flexibilidad.
+
+No hay que elegir un modelo para siempre. Un alumno puede empezar con lineal y pasar a autorregulado cuando acumula experiencia.
+
+### Puntos de control
+Un punto de control es una fecha en la que se revisan datos. Puede ser cada cuatro semanas. Se miran medidas de proceso, como sesiones completadas y sueño, y medidas de resultado, como carga, repeticiones o perímetros. No se decide con una sola medición.
+
+### Criterios de ajuste
+- Si el rendimiento sube y la recuperación es buena, mantener o progresar.
+- Si el rendimiento se estanca y la fatiga es alta, descargar.
+- Si el rendimiento se estanca y la fatiga es baja, aumentar estímulo.
+- Si aparece dolor, ajustar la variante y derivar si persiste.
+- Si la adherencia cae, simplificar el plan.
+
+### Documentar
+Registrar qué se cambió y por qué permite evaluar el efecto. Sin registro, el ajuste se convierte en una sucesión de opiniones. Una hoja simple con fecha, cambio y resultado es suficiente.
+
+### La fecha de competencia
+Si hay competencia, el plan se organiza hacia atrás. Se define la fecha, se reservan las últimas semanas para puesta a punto y se evita introducir cambios grandes cerca del evento.
+
+## Ejemplo práctico
+Un alumno planea competir en 20 semanas. Se dividen en tres bloques: acumulación, intensificación y puesta a punto. Cada cuatro semanas hay un control. En la semana 12 el peso baja más rápido de lo previsto y la fuerza cae; se reduce el déficit y se mantiene el volumen. El ajuste se registra y se revisa en el control siguiente. La planificación no se rompió: se corrigió con datos.
+
+## Cierre
+- El modelo se elige según objetivo, experiencia y contexto.
+- Los puntos de control permiten decidir con datos.
+- Progresar, descargar o simplificar son respuestas válidas.
+- Documenta cada cambio para saber si funcionó.
+- Cerca de la competencia, evita cambios grandes.
+@@FIN
