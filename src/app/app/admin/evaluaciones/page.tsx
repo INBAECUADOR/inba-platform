@@ -103,8 +103,8 @@ export default async function AdminEvaluacionesPage() {
       )}
 
       <p className="text-xs text-muted-foreground">
-        Las preguntas se califican automáticamente al entregar el intento. La edición de evaluaciones desde el panel está
-        pendiente.{' '}
+        Cada evaluación debe tener un mínimo de 20 preguntas, solo de opción múltiple y verdadero/falso. La calificación
+        es automática al entregar el intento. La edición de evaluaciones desde el panel está pendiente.{' '}
         <Link href="/app/admin" className="text-primary hover:underline">
           Volver al panel
         </Link>

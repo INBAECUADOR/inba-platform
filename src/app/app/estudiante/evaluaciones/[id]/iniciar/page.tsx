@@ -187,7 +187,7 @@ export default function IniciarEvaluacionPage({ params }: { params: { id: string
           )}
         </div>
         <p className="text-sm text-muted-foreground">
-          Las respuestas abiertas se evalúan automáticamente por conceptos clave. Puedes enviar el intento una sola vez.
+          Todas las preguntas son de opción múltiple o verdadero/falso y se califican automáticamente al entregar.
         </p>
       </header>
 
