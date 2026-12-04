@@ -492,7 +492,7 @@ Se acordó **mantener Next.js y mejorar la plataforma real**. No se convierte a 
 
 ## 14. Etapa 4: corrección de la experiencia de evaluación
 
-**Estado:** TERMINADO y PROBADO en local contra la base de producción; despliegue pendiente.
+**Estado:** TERMINADO, PROBADO y DESPLEGADO en producción.
 
 ### Qué se corrigió
 
@@ -535,6 +535,7 @@ Se acordó **mantener Next.js y mejorar la plataforma real**. No se convierte a 
 | Validación SQL (PGlite) | 256/258; los 2 fallos son extensiones no soportadas por el validador |
 | Type-check | Sin errores |
 | Build de Next.js | Correcto |
+| Render en producción | Verificado: lista, previa, cronómetro, progreso, reanudación y resultado |
 
 ### Limitación conocida
 
@@ -552,4 +553,4 @@ Se acordó **mantener Next.js y mejorar la plataforma real**. No se convierte a 
 
 ---
 
-*Auditoría y etapas 2, 3 y 4 realizadas con la cuenta de estudiante de prueba, no con datos reales. Los cambios de contenido se aplicaron a producción y se verificaron en la interfaz; la Etapa 4 está probada en local contra la base de producción y pendiente de despliegue.*
+*Auditoría y etapas 2, 3 y 4 realizadas con la cuenta de estudiante de prueba, no con datos reales. Los cambios se aplicaron a producción y se verificaron en la interfaz; la Etapa 4 quedó desplegada y probada en `https://inba-platform.vercel.app`.*
