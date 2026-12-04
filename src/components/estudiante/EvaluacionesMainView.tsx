@@ -59,14 +59,9 @@ function TabButton({ label, count, isActive, onClick }: { label: string, count: 
 function StatsGrid({ evaluacion }: { evaluacion: Evaluation }) {
   const ahora = new Date()
   const fechaFin = evaluacion.fecha_fin ? new Date(evaluacion.fecha_fin) : null
-  const fechaInicio = evaluacion.fecha_inicio ? new Date(evaluacion.fecha_inicio) : null
-  const estaDisponible = (!fechaInicio || fechaInicio <= ahora) && (!fechaFin || fechaFin >= ahora)
   const tiempoRestante = fechaFin ? Math.max(0, Math.ceil((fechaFin.getTime() - ahora.getTime()) / (1000 * 60 * 60 * 24))) : null
-  const intentos = evaluacion.intentos || []
   const intentosUsados = evaluacion.intentos_usados || 0
-  const mejorNota = evaluacion.mejor_nota || 0
-  const aprobado = mejorNota !== null && mejorNota >= 70
-  const puedeIntentar = (evaluacion.intentos_permitidos === 0 || intentosUsados < evaluacion.intentos_permitidos) && (!fechaFin || fechaFin >= ahora)
+  const mejorNota = evaluacion.mejor_nota
 
   return (
     <div className="grid gap-4 md:grid-cols-3">
@@ -79,7 +74,7 @@ function StatsGrid({ evaluacion }: { evaluacion: Evaluation }) {
       <div className="space-y-1">
         <p className="text-sm font-medium text-muted-foreground">Mejor nota</p>
         <p className="text-2xl font-bold text-foreground">
-          {mejorNota !== null ? mejorNota.toFixed(1) + ' / 100' : '—'}
+          {typeof mejorNota === 'number' ? mejorNota.toFixed(1) + ' / 100' : '—'}
         </p>
       </div>
       <div className="space-y-1">
@@ -106,7 +101,11 @@ function TimeLimit({ evaluacion }: { evaluacion: Evaluation }) {
         </span>
       </div>
       <div className="flex items-center gap-2 text-sm text-muted-foreground">
-        <span>Ponderación: {evaluacion.ponderacion}%</span>
+        <span>
+          {evaluacion.ponderacion > 0
+            ? `Ponderación: ${evaluacion.ponderacion}%`
+            : 'Aprueba con 70/100'}
+        </span>
       </div>
     </div>
   )
@@ -119,7 +118,7 @@ function ActionButtons({ evaluacion, estaDisponible, puedeIntentar, intentosUsad
   intentosUsados: number, 
   aprobado: boolean 
 }) {
-  const mejorNota = evaluacion.mejor_nota || 0
+  const mejorNota = evaluacion.mejor_nota
   const fechaFin = evaluacion.fecha_fin ? new Date(evaluacion.fecha_fin) : null
   const ahora = new Date()
 
@@ -129,12 +128,12 @@ function ActionButtons({ evaluacion, estaDisponible, puedeIntentar, intentosUsad
         <>
           <Badge variant="success" className="flex-1 justify-center">
             <svg className="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-            Aprobado con {mejorNota ? mejorNota.toFixed(1) : '0'}%
+            Aprobado con {typeof mejorNota === 'number' ? mejorNota.toFixed(1) : '—'}%
           </Badge>
           <Link href={'/app/estudiante/evaluaciones/' + evaluacion.id + '/resultado'}>
             <Button variant="outline" className="gap-2">
               <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-              Ver certificado
+              Ver resultado
             </Button>
           </Link>
         </>
@@ -213,9 +212,9 @@ function EvaluationCard({ evaluacion }: { evaluacion: Evaluation }) {
   const estaDisponible = (!fechaInicio || fechaInicio <= ahora) && (!fechaFin || fechaFin >= ahora)
   const intentos = evaluacion.intentos || []
   const intentosUsados = evaluacion.intentos_usados || 0
-  const mejorNota = evaluacion.mejor_nota || 0
-  const aprobado = mejorNota !== null && mejorNota >= 70
-  const puedeIntentar = (evaluacion.intentos_permitidos === 0 || intentosUsados < evaluacion.intentos_permitidos) && (!fechaFin || fechaFin >= ahora)
+  const mejorNota = evaluacion.mejor_nota
+  const aprobado = typeof mejorNota === 'number' && mejorNota >= 70
+  const puedeIntentar = (evaluacion.intentos_permitidos === 0 || intentosUsados < evaluacion.intentos_permitidos) && estaDisponible
 
   return (
     <article key={evaluacion.id} className="card-inba overflow-hidden">
@@ -239,8 +238,12 @@ function EvaluationCard({ evaluacion }: { evaluacion: Evaluation }) {
           </div>
           <div className="flex items-center gap-3 flex-shrink-0">
             <div className="text-right">
-              <p className="text-2xl font-bold text-foreground">{evaluacion.ponderacion}%</p>
-              <p className="text-xs text-muted-foreground">Ponderación</p>
+              <p className="text-2xl font-bold text-foreground">
+                {evaluacion.ponderacion > 0 ? `${evaluacion.ponderacion}%` : '70'}
+              </p>
+              <p className="text-xs text-muted-foreground">
+                {evaluacion.ponderacion > 0 ? 'Ponderación' : 'Nota mínima'}
+              </p>
             </div>
             {aprobado && (
               <Badge variant="success" className="text-lg px-3 py-1">
@@ -260,7 +263,7 @@ function EvaluationCard({ evaluacion }: { evaluacion: Evaluation }) {
           intentosUsados={intentosUsados} 
           aprobado={aprobado} 
         />
-        <AttemptsList intentos={intentos} mejorNota={mejorNota} aprobado={aprobado} />
+        <AttemptsList intentos={intentos} mejorNota={mejorNota ?? null} aprobado={aprobado} />
       </div>
     </article>
   )
@@ -272,12 +275,12 @@ function EmptyState({ activeTab }: { activeTab: 'disponibles' | 'completadas' | 
       <ClipboardCheck className="h-16 w-16 text-muted-foreground/50 mx-auto mb-4" />
       <h2 className="text-2xl font-bold text-foreground mb-2">
         {activeTab === 'disponibles' ? 'No hay evaluaciones disponibles' :
-         activeTab === 'calificadas' ? 'No hay evaluaciones por calificar' :
+         activeTab === 'calificadas' ? 'No hay evaluaciones no aprobadas' :
          'No hay evaluaciones aprobadas'}
       </h2>
       <p className="text-muted-foreground max-w-md mx-auto">
         {activeTab === 'disponibles' ? 'Cuando hay evaluaciones disponibles aparecerán aquí.' :
-         activeTab === 'calificadas' ? 'Las evaluaciones que has entregado y están pendientes de calificación aparecerán aquí.' :
+         activeTab === 'calificadas' ? 'Las evaluaciones que has intentado y aún no apruebas aparecerán aquí.' :
          'Las evaluaciones que has aprobado aparecerán aquí.'}
       </p>
     </div>
@@ -305,8 +308,8 @@ export function EvaluacionesMainView({ evaluaciones, evaluacionesFiltradas, acti
               const estaDisponible = (!fechaInicio || fechaInicio <= new Date()) && (!fechaFin || fechaFin >= new Date())
               const intentos = e.intentos || []
               const intentosUsados = e.intentos_usados || 0
-              const mejorNota = e.mejor_nota || 0
-              const aprobado = (mejorNota !== null && mejorNota !== undefined) && mejorNota >= 70
+              const mejorNota = e.mejor_nota
+              const aprobado = typeof mejorNota === 'number' && mejorNota >= 70
               const puedeIntentar = (e.intentos_permitidos === 0 || intentosUsados < e.intentos_permitidos) && estaDisponible
               return estaDisponible && puedeIntentar && !aprobado
             }).length}
@@ -314,8 +317,8 @@ export function EvaluacionesMainView({ evaluaciones, evaluacionesFiltradas, acti
             onClick={() => setActiveTab('disponibles')}
           />
           <TabButton
-            label="Por calificar"
-            count={evaluaciones.filter(e => (e.intentos || []).length > 0 && (e.mejor_nota || 0) < 70).length}
+            label="No aprobadas"
+            count={evaluaciones.filter(e => (e.intentos || []).length > 0 && !(typeof e.mejor_nota === 'number' && e.mejor_nota >= 70)).length}
             isActive={activeTab === 'calificadas'}
             onClick={() => setActiveTab('calificadas')}
           />

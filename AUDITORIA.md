@@ -488,4 +488,68 @@ Se acordó **mantener Next.js y mejorar la plataforma real**. No se convierte a 
 
 ---
 
-*Auditoría y etapas 2 y 3 realizadas con la cuenta de estudiante de prueba, no con datos reales. Los cambios de contenido se aplicaron a producción y se verificaron en la interfaz.*
+---
+
+## 14. Etapa 4: corrección de la experiencia de evaluación
+
+**Estado:** TERMINADO y PROBADO en local contra la base de producción; despliegue pendiente.
+
+### Qué se corrigió
+
+- **C3 — fechas y tiempo en servidor.** Las rutas `POST /api/evaluaciones/[id]/iniciar` y `POST /api/evaluaciones/[id]/entregar` validan `fecha_inicio`, `fecha_fin`, el tiempo límite y la propiedad del intento. El SQL canónico también quedó corregido para cuando se pueda aplicar el DDL.
+- **C4 — abrir no consume intento.** Entrar a la evaluación ya no crea un intento. La pantalla previa muestra las reglas y el botón "Comenzar evaluación"; solo entonces se crea el intento y arranca el cronómetro.
+- **C4 — reanudación y autoguardado.** Si el estudiante recarga o cierra la pestaña, al volver se le ofrece "Continuar intento" y se restauran sus respuestas desde `localStorage`. El cronómetro sigue corriendo desde `iniciado_at`, no desde la recarga.
+- **C4 — progreso e indicador.** La pantalla activa muestra "Intento X de Y", el tiempo restante y una barra de progreso con las preguntas respondidas. Al llegar a cero se entrega automáticamente con lo respondido.
+- **C4 — intentos vencidos.** Un intento `en_curso` que superó el tiempo límite se cierra con nota 0 y no puede reanudarse indefinidamente.
+- **I1 — badges de curso y módulo.** Las tarjetas muestran el curso y el módulo correctos, contemplando que Supabase devuelva la relación como objeto o como arreglo.
+- **I2 — botón engañoso.** "Ver certificado" pasó a "Ver resultado", que es lo que realmente abre.
+- **I3 — mejor nota, ponderación y pestaña.** Sin intentos, la mejor nota muestra "—" en lugar de 0.0. La ponderación 0 % se muestra como "Nota mínima 70". La pestaña "Por calificar" pasó a "No aprobadas", que es lo que realmente lista.
+- **I4 — detalle del mejor intento.** La página de resultado usa el intento calificado con la mejor nota, no el último. Si aún no hay calificados, muestra el entregado o el que está en curso.
+- **I5 — intentos atascados en "entregado".** Las preguntas objetivas sin respuesta ahora valen 0 y el intento se califica al entregar. Solo las preguntas abiertas quedan pendientes de revisión docente.
+
+### Cómo funciona ahora
+
+- La UI de evaluación llama a las rutas API; no crea ni califica intentos directamente desde el navegador.
+- Las rutas usan el cliente de servicio de solo servidor (`createAdminClient()`) y verifican la sesión con el cliente de cookies.
+- El SQL canónico incluye la misma lógica (fechas, gracia de 2 minutos, objetivas sin respuesta = 0) en `iniciar_intento` y `entregar_intento`.
+
+### Verificación
+
+| Prueba | Resultado |
+|---|---|
+| Abrir la evaluación no crea intento | Verificado |
+| Pantalla previa con reglas y confirmación | Verificado |
+| Cronómetro e indicador "Intento 1 de 3" | Verificado |
+| Barra de progreso | Verificado |
+| Autoguardado en `localStorage` | Verificado |
+| Reanudación tras recargar y respuesta restaurada | Verificado |
+| Autoenvío al llegar el cronómetro a cero | Verificado: intento calificado con 0 |
+| Entrega después del tiempo límite | Rechazada con 409 |
+| Inicio con `fecha_fin` vencida | Rechazado con 409 |
+| Intento objetivo sin respuestas | Calificado con 0, 0 pendientes |
+| Intento con 20/20 correctas | Calificado con 100 |
+| Detalle del mejor intento (#2 con 100) | Verificado |
+| Badges de curso y módulo | Verificados |
+| "Ver resultado" en lugar de "Ver certificado" | Verificado |
+| Mejor nota sin intentos muestra "—" | Verificado |
+| Validación SQL (PGlite) | 256/258; los 2 fallos son extensiones no soportadas por el validador |
+| Type-check | Sin errores |
+| Build de Next.js | Correcto |
+
+### Limitación conocida
+
+- No se pudo aplicar el DDL ni reemplazar los RPC en producción porque no hay token de acceso a la base. Las rutas API cubren el flujo real de la interfaz; el SQL canónico ya está corregido para aplicarse cuando exista acceso.
+
+### Archivos
+
+- `src/app/api/evaluaciones/[id]/iniciar/route.ts`: inicio y reanudación con validación de fechas y tiempo.
+- `src/app/api/evaluaciones/[id]/entregar/route.ts`: entrega y calificación objetiva en servidor.
+- `src/app/app/estudiante/evaluaciones/[id]/iniciar/page.tsx`: pantalla previa, cronómetro, autoguardado, progreso y autoenvío.
+- `src/app/app/estudiante/evaluaciones/page.tsx`: relaciones, mejor nota y datos de las tarjetas.
+- `src/components/estudiante/EvaluacionesMainView.tsx`: badges, pestañas y textos.
+- `src/app/app/estudiante/evaluaciones/[id]/resultado/page.tsx`: detalle del mejor intento.
+- `supabase/complete_deployment.sql`: `iniciar_intento` y `entregar_intento` corregidos.
+
+---
+
+*Auditoría y etapas 2, 3 y 4 realizadas con la cuenta de estudiante de prueba, no con datos reales. Los cambios de contenido se aplicaron a producción y se verificaron en la interfaz; la Etapa 4 está probada en local contra la base de producción y pendiente de despliegue.*

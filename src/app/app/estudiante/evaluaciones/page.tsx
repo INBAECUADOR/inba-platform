@@ -34,6 +34,11 @@ interface Attempt {
   nota_final: number | null
 }
 
+function first<T>(value: T | T[] | null | undefined): T | null {
+  if (!value) return null
+  return Array.isArray(value) ? value[0] ?? null : value
+}
+
 function LoadingView() {
   return (
     <div className="container-inba py-8">
@@ -91,7 +96,7 @@ export default function EvaluacionesPage() {
           curso_id,
           ponderacion,
           cursos!inner(nombre),
-          modulos!inner(nombre)
+          modulos(nombre)
         `)
         .in('curso_id', cursoIds)
         .eq('estado', 'publicado')
@@ -109,14 +114,23 @@ export default function EvaluacionesPage() {
         attemptsByEval[attempt.evaluacion_id].push(attempt)
       })
 
-      const evaluacionesConIntentos = (evaluacionesData || []).map(evaluacion => ({
-        ...evaluacion,
-        modulo_nombre: evaluacion.modulos?.[0]?.nombre || null,
-        curso_nombre: evaluacion.cursos?.[0]?.nombre || '',
-        intentos: attemptsByEval[evaluacion.id] || [],
-        mejor_nota: attemptsByEval[evaluacion.id]?.reduce((max, a) => Math.max(max, a.nota_final || 0), 0) || null,
-        intentos_usados: attemptsByEval[evaluacion.id]?.length || 0,
-      }))
+      const evaluacionesConIntentos = (evaluacionesData || []).map(evaluacion => {
+        const intentos = attemptsByEval[evaluacion.id] ?? []
+        const notas = intentos
+          .map((intento) => (intento.nota_final === null ? null : Number(intento.nota_final)))
+          .filter((nota): nota is number => typeof nota === 'number' && !Number.isNaN(nota))
+
+        return {
+          ...evaluacion,
+          modulo_nombre:
+            first(evaluacion.modulos as { nombre: string } | { nombre: string }[] | null)?.nombre ?? null,
+          curso_nombre:
+            first(evaluacion.cursos as { nombre: string } | { nombre: string }[] | null)?.nombre ?? '',
+          intentos,
+          mejor_nota: notas.length > 0 ? Math.max(...notas) : null,
+          intentos_usados: intentos.length,
+        }
+      })
 
       setEvaluaciones(evaluacionesConIntentos)
       setLoading(false)
@@ -133,8 +147,8 @@ export default function EvaluacionesPage() {
       const estaDisponible = (!fechaInicio || fechaInicio <= now) && (!fechaFin || fechaFin >= now)
       const intentos = evaluacion.intentos || []
       const intentosUsados = evaluacion.intentos_usados || 0
-      const mejorNota = evaluacion.mejor_nota || 0
-      const aprobado = mejorNota !== null && mejorNota >= 70
+      const mejorNota = evaluacion.mejor_nota
+      const aprobado = typeof mejorNota === 'number' && mejorNota >= 70
       const puedeIntentar = (evaluacion.intentos_permitidos === 0 || intentosUsados < evaluacion.intentos_permitidos) && estaDisponible
 
       switch (activeTab) {

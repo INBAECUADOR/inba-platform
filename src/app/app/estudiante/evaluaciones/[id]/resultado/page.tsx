@@ -61,15 +61,25 @@ export default async function ResultadoEvaluacionPage({ params }: { params: { id
     .order('numero_intento', { ascending: false })
 
   const rows = (intentos ?? []) as unknown as IntentoRow[]
-  const ultimo = rows[0] ?? null
-  const notas = rows.map((row) => row.nota_final).filter((n): n is number => typeof n === 'number')
-  const mejorNota = notas.length > 0 ? Math.max(...notas) : null
+  const calificados = rows.filter(
+    (row): row is IntentoRow & { nota_final: number } =>
+      row.estado === 'calificado' && typeof row.nota_final === 'number',
+  )
+  const mejorIntento = calificados.slice().sort((a, b) => b.nota_final - a.nota_final)[0] ?? null
+  const mejorNota = mejorIntento?.nota_final ?? null
   const aprobado = mejorNota !== null && mejorNota >= 70
-  const pendiente = rows.some((row) => row.estado === 'entregado')
+  const pendiente = calificados.length === 0 && rows.some((row) => row.estado === 'entregado')
+  const intentoDetalle =
+    mejorIntento ??
+    rows.find((row) => row.estado === 'entregado') ??
+    rows.find((row) => row.estado === 'en_curso') ??
+    rows[0] ??
+    null
+  const esMejorIntento = Boolean(mejorIntento && intentoDetalle && intentoDetalle.id === mejorIntento.id)
 
   let detalle: DetalleRespuesta[] = []
-  if (ultimo) {
-    const { data } = await supabase.rpc('obtener_resultado_intento', { p_intento_id: ultimo.id })
+  if (intentoDetalle) {
+    const { data } = await supabase.rpc('obtener_resultado_intento', { p_intento_id: intentoDetalle.id })
     const resultado = data as unknown as ResultadoIntento | null
     detalle = resultado?.respuestas ?? []
 
@@ -125,7 +135,9 @@ export default async function ResultadoEvaluacionPage({ params }: { params: { id
               <CheckCircle className="h-12 w-12 text-green-600" aria-hidden="true" />
               <p className="text-xl font-semibold text-foreground">Evaluación aprobada</p>
               <p className="text-4xl font-bold text-primary">{formatNota(mejorNota)}</p>
-              <p className="text-sm text-muted-foreground">Mejor nota de {rows.length} intento(s)</p>
+              <p className="text-sm text-muted-foreground">
+                Mejor nota de {calificados.length} intento(s) calificado(s)
+              </p>
             </>
           ) : (
             <>
@@ -182,7 +194,9 @@ export default async function ResultadoEvaluacionPage({ params }: { params: { id
         <section className="space-y-4" aria-label="Detalle de respuestas">
           <h2 className="flex items-center gap-2 text-xl font-bold text-foreground">
             <Award className="h-5 w-5 text-primary" aria-hidden="true" />
-            Detalle de tu último intento
+            {esMejorIntento
+              ? `Detalle de tu mejor intento (#${intentoDetalle?.numero_intento})`
+              : `Detalle del intento #${intentoDetalle?.numero_intento}`}
           </h2>
           {detalle.map((item, index) => {
             const correcta = typeof item.obtenido === 'number' && item.obtenido >= item.puntaje

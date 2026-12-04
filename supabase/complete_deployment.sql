@@ -2661,19 +2661,32 @@ DECLARE
   v_permitidos smallint;
   v_matricula uuid;
   v_intento uuid;
+  v_iniciado timestamptz;
   v_usados integer;
+  v_siguiente smallint;
+  v_fecha_inicio timestamptz;
+  v_fecha_fin timestamptz;
+  v_limite integer;
 BEGIN
   IF v_uid IS NULL THEN
     RAISE EXCEPTION 'Debes iniciar sesion';
   END IF;
 
-  SELECT curso_id, COALESCE(intentos_permitidos, 1)
-    INTO v_curso, v_permitidos
+  SELECT curso_id, COALESCE(intentos_permitidos, 1), fecha_inicio, fecha_fin, tiempo_limite_minutos
+    INTO v_curso, v_permitidos, v_fecha_inicio, v_fecha_fin, v_limite
   FROM evaluaciones
   WHERE id = p_evaluacion_id AND estado = 'publicado';
 
   IF v_curso IS NULL THEN
     RAISE EXCEPTION 'Evaluacion no disponible';
+  END IF;
+
+  IF v_fecha_inicio IS NOT NULL AND NOW() < v_fecha_inicio THEN
+    RAISE EXCEPTION 'La evaluacion aun no esta abierta';
+  END IF;
+
+  IF v_fecha_fin IS NOT NULL AND NOW() > v_fecha_fin THEN
+    RAISE EXCEPTION 'La evaluacion ya cerro';
   END IF;
 
   SELECT id INTO v_matricula
@@ -2686,17 +2699,32 @@ BEGIN
     RAISE EXCEPTION 'No tienes matricula activa en este curso';
   END IF;
 
-  SELECT id INTO v_intento
+  SELECT id, iniciado_at INTO v_intento, v_iniciado
   FROM intentos_evaluacion
   WHERE evaluacion_id = p_evaluacion_id AND matricula_id = v_matricula AND estado = 'en_curso'
   ORDER BY iniciado_at DESC
   LIMIT 1;
 
   IF v_intento IS NOT NULL THEN
-    RETURN v_intento;
+    -- Un intento abierto que ya supero el tiempo limite se cierra con 0 para
+    -- que no pueda reanudarse indefinidamente.
+    IF v_limite IS NOT NULL
+       AND v_iniciado IS NOT NULL
+       AND NOW() > v_iniciado + (v_limite || ' minutes')::interval THEN
+      UPDATE intentos_evaluacion
+        SET estado = 'calificado',
+            entregado_at = NOW(),
+            calificado_at = NOW(),
+            nota_final = 0
+        WHERE id = v_intento;
+      v_intento := NULL;
+    ELSE
+      RETURN v_intento;
+    END IF;
   END IF;
 
-  SELECT count(*) INTO v_usados
+  SELECT count(*), COALESCE(MAX(numero_intento), 0) + 1
+    INTO v_usados, v_siguiente
   FROM intentos_evaluacion
   WHERE evaluacion_id = p_evaluacion_id AND matricula_id = v_matricula;
 
@@ -2705,7 +2733,7 @@ BEGIN
   END IF;
 
   INSERT INTO intentos_evaluacion (evaluacion_id, matricula_id, numero_intento, estado)
-  VALUES (p_evaluacion_id, v_matricula, (v_usados + 1)::smallint, 'en_curso')
+  VALUES (p_evaluacion_id, v_matricula, v_siguiente, 'en_curso')
   RETURNING id INTO v_intento;
 
   RETURN v_intento;
@@ -2824,6 +2852,9 @@ DECLARE
   v_uid uuid := auth.uid();
   v_eval uuid;
   v_estado text;
+  v_iniciado timestamptz;
+  v_limite integer;
+  v_fecha_fin timestamptz;
   v_total numeric := 0;
   v_obtenido numeric := 0;
   v_pendientes integer := 0;
@@ -2840,10 +2871,11 @@ BEGIN
     RAISE EXCEPTION 'Debes iniciar sesion';
   END IF;
 
-  SELECT i.evaluacion_id, i.estado
-    INTO v_eval, v_estado
+  SELECT i.evaluacion_id, i.estado, i.iniciado_at, e.tiempo_limite_minutos, e.fecha_fin
+    INTO v_eval, v_estado, v_iniciado, v_limite, v_fecha_fin
   FROM intentos_evaluacion i
   JOIN matriculas m ON m.id = i.matricula_id
+  JOIN evaluaciones e ON e.id = i.evaluacion_id
   WHERE i.id = p_intento_id AND m.user_id = v_uid;
 
   IF v_eval IS NULL THEN
@@ -2852,6 +2884,17 @@ BEGIN
 
   IF v_estado <> 'en_curso' THEN
     RAISE EXCEPTION 'Este intento ya fue entregado';
+  END IF;
+
+  IF v_fecha_fin IS NOT NULL AND NOW() > v_fecha_fin THEN
+    RAISE EXCEPTION 'La evaluacion ya cerro';
+  END IF;
+
+  -- Dos minutos de gracia para absorber la latencia del autoenvio.
+  IF v_limite IS NOT NULL
+     AND v_iniciado IS NOT NULL
+     AND NOW() > v_iniciado + (v_limite || ' minutes')::interval + interval '2 minutes' THEN
+    RAISE EXCEPTION 'El tiempo limite de la evaluacion ya vencio';
   END IF;
 
   DELETE FROM respuestas WHERE intento_id = p_intento_id;
@@ -2890,6 +2933,12 @@ BEGIN
       END IF;
     END IF;
 
+    -- Las preguntas objetivas sin respuesta o con una opcion invalida valen 0.
+    -- Solo las preguntas abiertas quedan pendientes de revision docente.
+    IF v_puntaje IS NULL AND v_pregunta.tipo IN ('opcion_multiple', 'verdadero_falso') THEN
+      v_puntaje := 0;
+    END IF;
+
     IF v_puntaje IS NULL THEN
       v_pendientes := v_pendientes + 1;
     ELSE
@@ -2907,7 +2956,7 @@ BEGIN
 
   SELECT count(*) INTO v_total_preguntas FROM preguntas WHERE evaluacion_id = v_eval;
 
-  IF v_pendientes > 0 OR v_respondidas = 0 THEN
+  IF v_pendientes > 0 THEN
     UPDATE intentos_evaluacion
       SET estado = 'entregado', entregado_at = NOW()
       WHERE id = p_intento_id;
@@ -3098,6 +3147,9 @@ DECLARE
   v_uid uuid := auth.uid();
   v_eval uuid;
   v_estado text;
+  v_iniciado timestamptz;
+  v_limite integer;
+  v_fecha_fin timestamptz;
   v_total numeric := 0;
   v_obtenido numeric := 0;
   v_pendientes integer := 0;
@@ -3114,10 +3166,11 @@ BEGIN
     RAISE EXCEPTION 'Debes iniciar sesion';
   END IF;
 
-  SELECT i.evaluacion_id, i.estado
-    INTO v_eval, v_estado
+  SELECT i.evaluacion_id, i.estado, i.iniciado_at, e.tiempo_limite_minutos, e.fecha_fin
+    INTO v_eval, v_estado, v_iniciado, v_limite, v_fecha_fin
   FROM intentos_evaluacion i
   JOIN matriculas m ON m.id = i.matricula_id
+  JOIN evaluaciones e ON e.id = i.evaluacion_id
   WHERE i.id = p_intento_id AND m.user_id = v_uid;
 
   IF v_eval IS NULL THEN
@@ -3126,6 +3179,17 @@ BEGIN
 
   IF v_estado <> 'en_curso' THEN
     RAISE EXCEPTION 'Este intento ya fue entregado';
+  END IF;
+
+  IF v_fecha_fin IS NOT NULL AND NOW() > v_fecha_fin THEN
+    RAISE EXCEPTION 'La evaluacion ya cerro';
+  END IF;
+
+  -- Dos minutos de gracia para absorber la latencia del autoenvio.
+  IF v_limite IS NOT NULL
+     AND v_iniciado IS NOT NULL
+     AND NOW() > v_iniciado + (v_limite || ' minutes')::interval + interval '2 minutes' THEN
+    RAISE EXCEPTION 'El tiempo limite de la evaluacion ya vencio';
   END IF;
 
   DELETE FROM respuestas WHERE intento_id = p_intento_id;
@@ -3165,6 +3229,12 @@ BEGIN
       END IF;
     END IF;
 
+    -- Las preguntas objetivas sin respuesta o con una opcion invalida valen 0.
+    -- Solo las preguntas abiertas quedan pendientes de revision docente.
+    IF v_puntaje IS NULL AND v_pregunta.tipo IN ('opcion_multiple', 'verdadero_falso') THEN
+      v_puntaje := 0;
+    END IF;
+
     IF v_puntaje IS NULL THEN
       v_pendientes := v_pendientes + 1;
     ELSE
@@ -3182,7 +3252,7 @@ BEGIN
 
   SELECT count(*) INTO v_total_preguntas FROM preguntas WHERE evaluacion_id = v_eval;
 
-  IF v_pendientes > 0 OR v_respondidas = 0 THEN
+  IF v_pendientes > 0 THEN
     UPDATE intentos_evaluacion
       SET estado = 'entregado', entregado_at = NOW()
       WHERE id = p_intento_id;
