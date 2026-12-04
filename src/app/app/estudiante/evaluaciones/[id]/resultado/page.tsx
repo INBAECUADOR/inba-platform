@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound, redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
+import { createAdminClient } from '@/lib/supabase/admin'
 import { formatDateTime, formatNota } from '@/utils/format'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
@@ -24,6 +25,7 @@ interface DetalleRespuesta {
   obtenido: number | null
   respuesta: string | null
   esperada: string | null
+  explicacion?: string | null
 }
 
 interface ResultadoIntento {
@@ -70,6 +72,26 @@ export default async function ResultadoEvaluacionPage({ params }: { params: { id
     const { data } = await supabase.rpc('obtener_resultado_intento', { p_intento_id: ultimo.id })
     const resultado = data as unknown as ResultadoIntento | null
     detalle = resultado?.respuestas ?? []
+
+    // La función SQL puede no devolver la explicación en despliegues antiguos.
+    // En ese caso se completa desde el servidor, sin exponer opciones ni la
+    // clave de servicio al navegador.
+    if (detalle.length > 0 && detalle.some((item) => !item.explicacion)) {
+      const admin = createAdminClient()
+      const { data: preguntas } = await admin
+        .from('preguntas')
+        .select('enunciado, explicacion')
+        .eq('evaluacion_id', params.id)
+
+      const explicaciones = new Map(
+        (preguntas ?? []).map((pregunta) => [pregunta.enunciado as string, pregunta.explicacion as string | null]),
+      )
+
+      detalle = detalle.map((item) => ({
+        ...item,
+        explicacion: item.explicacion ?? explicaciones.get(item.pregunta) ?? null,
+      }))
+    }
   }
 
   return (
@@ -157,7 +179,8 @@ export default async function ResultadoEvaluacionPage({ params }: { params: { id
       )}
 
       {detalle.length > 0 && (
-        <section className="space-y-4" aria-label="Detalle de respuestas">          <h2 className="flex items-center gap-2 text-xl font-bold text-foreground">
+        <section className="space-y-4" aria-label="Detalle de respuestas">
+          <h2 className="flex items-center gap-2 text-xl font-bold text-foreground">
             <Award className="h-5 w-5 text-primary" aria-hidden="true" />
             Detalle de tu último intento
           </h2>
@@ -176,6 +199,12 @@ export default async function ResultadoEvaluacionPage({ params }: { params: { id
                     <p className="text-sm text-muted-foreground">
                       <span className="font-medium text-foreground">Respuesta esperada: </span>
                       {item.esperada}
+                    </p>
+                  )}
+                  {item.explicacion && (
+                    <p className="rounded-md bg-muted/60 p-3 text-sm text-muted-foreground">
+                      <span className="font-medium text-foreground">Retroalimentación: </span>
+                      {item.explicacion}
                     </p>
                   )}
                   <Badge variant={correcta ? 'default' : 'secondary'}>

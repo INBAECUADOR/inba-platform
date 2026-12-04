@@ -169,6 +169,8 @@ const rows = await db.query(`
   UNION ALL SELECT 'lecciones', count(*) FROM lecciones
   UNION ALL SELECT 'roles', count(*) FROM roles
   UNION ALL SELECT 'evaluaciones', count(*) FROM evaluaciones
+  UNION ALL SELECT 'preguntas', count(*) FROM preguntas
+  UNION ALL SELECT 'opciones_respuesta', count(*) FROM opciones_respuesta
   UNION ALL SELECT 'paginas_contenido', count(*) FROM paginas_contenido
   UNION ALL SELECT 'noticias', count(*) FROM noticias
 `).catch((e) => ({ rows: [{ t: 'error', n: e.message }] }))
@@ -177,6 +179,52 @@ console.log(`Archivo: ${file}`)
 console.log(`Sentencias: ${stmts.length} | OK: ${ok} | Fallidas: ${failures.length}`)
 console.log('Objetos:', JSON.stringify(counts.rows[0]))
 console.log('Semillas:', JSON.stringify(rows.rows))
+
+const banco = await db.query(`
+  SELECT m.orden,
+         count(*) FILTER (WHERE q.tipo = 'opcion_multiple') AS mc,
+         count(*) FILTER (WHERE q.tipo = 'verdadero_falso') AS vf,
+         count(*) FILTER (WHERE q.tipo = 'verdadero_falso' AND EXISTS (
+           SELECT 1 FROM opciones_respuesta o
+           WHERE o.pregunta_id = q.id AND o.es_correcta AND o.texto = 'Verdadero'
+         )) AS vf_true,
+         count(*) FILTER (WHERE q.tipo = 'opcion_multiple' AND EXISTS (
+           SELECT 1 FROM opciones_respuesta o
+           WHERE o.pregunta_id = q.id AND o.es_correcta AND o.orden = 1
+         )) AS pos_a,
+         count(*) FILTER (WHERE q.tipo = 'opcion_multiple' AND EXISTS (
+           SELECT 1 FROM opciones_respuesta o
+           WHERE o.pregunta_id = q.id AND o.es_correcta AND o.orden = 2
+         )) AS pos_b,
+         count(*) FILTER (WHERE q.tipo = 'opcion_multiple' AND EXISTS (
+           SELECT 1 FROM opciones_respuesta o
+           WHERE o.pregunta_id = q.id AND o.es_correcta AND o.orden = 3
+         )) AS pos_c,
+         count(*) FILTER (WHERE q.tipo = 'opcion_multiple' AND EXISTS (
+           SELECT 1 FROM opciones_respuesta o
+           WHERE o.pregunta_id = q.id AND o.es_correcta AND o.orden = 4
+         )) AS pos_d
+  FROM preguntas q
+  JOIN evaluaciones e ON e.id = q.evaluacion_id
+  JOIN modulos m ON m.id = e.modulo_id
+  GROUP BY m.orden
+  ORDER BY m.orden
+`).catch(() => ({ rows: [] }))
+
+if (banco.rows.length) {
+  console.log('Banco por módulo (MC/VF, VF verdaderas, correctas en A/B/C/D):')
+  for (const r of banco.rows) {
+    console.log(`  M${r.orden}: ${r.mc}/${r.vf}, VF true=${r.vf_true}, posiciones ${r.pos_a}/${r.pos_b}/${r.pos_c}/${r.pos_d}`)
+  }
+  const dobles = await db.query(`
+    SELECT count(*) AS n FROM (
+      SELECT pregunta_id FROM opciones_respuesta
+      GROUP BY pregunta_id
+      HAVING count(*) FILTER (WHERE es_correcta) <> 1
+    ) x
+  `).catch(() => ({ rows: [{ n: '?' }] }))
+  console.log(`Preguntas sin exactamente una opción correcta: ${dobles.rows[0].n}`)
+}
 
 if (failures.length) {
   console.log('\n=== FALLOS ===')

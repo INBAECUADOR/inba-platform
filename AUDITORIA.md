@@ -87,7 +87,9 @@ Además, la duración declarada va de 30 a 90 minutos por lección, incoherente 
 
 ### C2. Las evaluaciones tienen un sesgo explotable
 
-**Evidencia:** análisis de las 240 preguntas (144 de opción múltiple y 96 de verdadero/falso).
+**Estado:** corregido en la Etapa 3. El banco nuevo tiene 0 preguntas donde la correcta sea la opción más larga, 3 correctas por cada posición A/B/C/D en cada módulo, 4 verdaderas y 4 falsas por módulo, y explicación con el módulo a repasar en las 240 preguntas.
+
+**Evidencia original:** análisis de las 240 preguntas (144 de opción múltiple y 96 de verdadero/falso).
 
 - La respuesta correcta es **la opción más larga en 97 de 144** preguntas (67 %).
 - Distribución de la posición correcta: **A = 75, B = 64, C = 5, D = 0**.
@@ -121,7 +123,9 @@ Además, la duración declarada va de 30 a 90 minutos por lección, incoherente 
 
 ### C5. La retroalimentación explicativa no llega al estudiante
 
-**Evidencia:** `obtener_resultado_intento` devuelve `pregunta`, `respuesta`, `esperada` y `obtenido`, pero **no devuelve `explicacion`**. La página de resultado (`resultado/page.tsx:159-190`) solo muestra la respuesta correcta y los puntos.
+**Estado:** corregido en la Etapa 3. La página de resultado muestra la retroalimentación de cada respuesta y el módulo a repasar. La explicación se obtiene del servidor; la clave de servicio nunca llega al navegador.
+
+**Evidencia original:** `obtener_resultado_intento` devuelve `pregunta`, `respuesta`, `esperada` y `obtenido`, pero **no devuelve `explicacion`**. La página de resultado (`resultado/page.tsx:159-190`) solo muestra la respuesta correcta y los puntos.
 
 - No se explica por qué la respuesta es correcta.
 - No se explica por qué las otras opciones son incorrectas.
@@ -429,10 +433,59 @@ Se acordó **mantener Next.js y mejorar la plataforma real**. No se convierte a 
 - `scripts/apply-lecciones.mjs`: aplica el contenido a Supabase con la clave de servicio.
 - `src/content/biblioteca.ts`: bibliografía corregida.
 
-### Pendiente para la Etapa 3
+---
 
-Las 240 preguntas siguen con el sesgo detectado (97/144 correctas son la opción más larga; A=75, B=64, C=5, D=0). La retroalimentación explicativa aún no se muestra al estudiante. Eso corresponde a la Etapa 3.
+## 13. Etapa 3: banco de 240 preguntas y retroalimentación
+
+**Estado:** banco aplicado y PROBADO en producción; interfaz desplegada y verificada.
+
+### Qué se hizo
+
+- Se reescribieron las **240 preguntas**: 20 por módulo, 12 de opción múltiple y 8 de verdadero/falso.
+- Cada pregunta tiene **una sola respuesta correcta** y distractores plausibles.
+- La opción correcta rota de posición: **3 correctas en A, 3 en B, 3 en C y 3 en D por módulo** (36 por letra en el curso).
+- Verdadero/falso equilibrado: **4 verdaderas y 4 falsas por módulo** (48/48 en el curso).
+- Se etiquetó el nivel de cada pregunta en `dificultad`: recordar, aplicar o analizar.
+- Se redujo el sesgo de longitud: **0 de 144** preguntas de opción múltiple tienen la correcta como única opción más larga.
+- Las 240 explicaciones indican el módulo a repasar con la frase "Repasa el Módulo N: ...".
+- Se eliminaron las preguntas duplicadas entre módulos.
+- La página de resultado muestra, por cada respuesta, la respuesta del estudiante, la respuesta esperada, la puntuación y la retroalimentación con el módulo a repasar.
+
+### Verificación
+
+| Prueba | Resultado |
+|---|---|
+| Preguntas en producción | 240 |
+| Opciones en producción | 768 |
+| Distribución por módulo | 12 MC + 8 VF en los 12 módulos |
+| Correctas por posición en cada módulo | 3/3/3/3 |
+| Verdadero/falso por módulo | 4 verdaderas y 4 falsas |
+| Preguntas sin exactamente una correcta | 0 |
+| Preguntas sin explicación con módulo | 0 |
+| Validación SQL (PGlite) | 256/258; los 2 fallos son extensiones no soportadas por el validador |
+| Calificación 20/20 | 100, estado `calificado`, 0 pendientes |
+| Calificación 0/20 | 0, estado `calificado`, 0 pendientes |
+| Calificación 14/20 | 70, estado `calificado`, 0 pendientes |
+| Type-check | Sin errores |
+| Build de Next.js | Correcto |
+| Render en producción | Verificado en la página de resultado del Módulo 1 |
+
+### Archivos
+
+- `supabase/seed/evaluaciones/01.mjs` a `12.mjs`: fuente editable del banco.
+- `supabase/seed/020_evaluaciones_equilibradas.sql`: seed idempotente generado.
+- `supabase/complete_deployment.sql`: incluye el bloque 020 al final y la explicación en `obtener_resultado_intento`.
+- `scripts/build-evaluaciones.mjs`: genera el SQL desde los módulos.
+- `scripts/apply-evaluaciones.mjs`: aplica el banco a Supabase por REST con la clave de servicio.
+- `src/lib/supabase/admin.ts`: cliente de solo servidor para leer explicaciones sin exponer la clave.
+- `src/app/app/estudiante/evaluaciones/[id]/resultado/page.tsx`: muestra la retroalimentación.
+
+### Observaciones
+
+- El banco conserva preguntas de refuerzo sobre los mismos temas en opción múltiple y verdadero/falso. No son duplicados literales: cada una evalúa un hecho distinto del mismo módulo.
+- La distribución de niveles es 116 de recordar, 71 de aplicar y 53 de analizar. Es una certificación con base de conocimiento amplia; las preguntas aplicadas y de análisis se concentran en los módulos de técnica, programación, nutrición y ética.
+- Para aplicar un cambio futuro del banco hay que ejecutar `node scripts/build-evaluaciones.mjs` y luego `node scripts/apply-evaluaciones.mjs --env-file=<archivo>`. El seed es idempotente por la descripción de la evaluación.
 
 ---
 
-*Auditoría y Etapa 2 realizadas con la cuenta de estudiante de prueba, no con datos reales. Los cambios de contenido se aplicaron a producción y se verificaron en la interfaz.*
+*Auditoría y etapas 2 y 3 realizadas con la cuenta de estudiante de prueba, no con datos reales. Los cambios de contenido se aplicaron a producción y se verificaron en la interfaz.*
